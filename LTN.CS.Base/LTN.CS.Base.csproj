@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F1B89BF8-6920-4A22-A69D-6E6009C52FD2}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LTN.CS.Base</RootNamespace>
+    <AssemblyName>LTN.CS.Base</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Logging, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.3.4.1\lib\net40\Common.Logging.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Common.Logging.Core, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.Core.3.4.1\lib\net40\Common.Logging.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="edtFTPnet">
+      <HintPath>..\MyLib\edtFTPnet.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.11.0.2\lib\net40\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Spring.Aop, Version=2.0.0.40001, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MyLib\Spring.Aop.dll</HintPath>
+    </Reference>
+    <Reference Include="Spring.Core, Version=2.0.0.40001, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MyLib\Spring.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdviceLog\LogAdviceAttribute.cs" />
+    <Compile Include="AdviceLog\LogAfterAdvice.cs" />
+    <Compile Include="AdviceLog\LogAroundAdvice.cs" />
+    <Compile Include="AdviceLog\LogBeforeAdvice.cs" />
+    <Compile Include="AdviceLog\LogPointAttribute.cs" />
+    <Compile Include="AdviceLog\LogThrowAdvice.cs" />
+    <Compile Include="BaseComm\BaseEntity.cs" />
+    <Compile Include="BaseComm\BaseUserEntity.cs" />
+    <Compile Include="Common\BoolConverter.cs" />
+    <Compile Include="Common\DateTimeConverter.cs" />
+    <Compile Include="Common\DecimalConverter.cs" />
+    <Compile Include="Common\NullToEmptyStringResolver.cs" />
+    <Compile Include="Common\NullToEmptyStringValueProvider.cs" />
+    <Compile Include="CustomFrm\BaseUI_ReQuery.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CustomFrm\BaseUI_ReQuery.designer.cs">
+      <DependentUpon>BaseUI_ReQuery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomFrm\GuideFlyoutPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CustomFrm\GuideFlyoutPanel.designer.cs">
+      <DependentUpon>GuideFlyoutPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomFrm\MyFrmAbout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomFrm\MySplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomFrm\MySplashScreen.designer.cs">
+      <DependentUpon>MySplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomFrm\MySplashScreenForDataWait.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomFrm\MySplashScreenForDataWait.designer.cs">
+      <DependentUpon>MySplashScreenForDataWait.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomFrm\MySplashScreenForWait.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomFrm\MySplashScreenForWait.designer.cs">
+      <DependentUpon>MySplashScreenForWait.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ERPAPI\ERPAuthticationUtil.cs" />
+    <Compile Include="CoreForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CoreForm.designer.cs">
+      <DependentUpon>CoreForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\EnumStringEditor.cs" />
+    <Compile Include="Helper\GToolStrip.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Helper\GToolStripRender.cs" />
+    <Compile Include="Helper\MD5Helper.cs" />
+    <Compile Include="Helper\MyAssemblyHelper.cs" />
+    <Compile Include="Helper\MyByteConvertHelper.cs" />
+    <Compile Include="Helper\MyDateTimeHelper.cs" />
+    <Compile Include="Helper\MyFTPOptHelper.cs" />
+    <Compile Include="Helper\MyHttpHelper.cs" />
+    <Compile Include="Helper\MyJsonHelper.cs" />
+    <Compile Include="Helper\MyMessageDxUtil.cs" />
+    <Compile Include="Helper\MyNumberHelper.cs" />
+    <Compile Include="Helper\MyProcessHelper.cs" />
+    <Compile Include="Helper\MyResourceManagerPool.cs" />
+    <Compile Include="Helper\MySerialPortHelper.cs" />
+    <Compile Include="Helper\MySessionHelper.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CustomFrm\BaseUI_ReQuery.resx">
+      <DependentUpon>BaseUI_ReQuery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomFrm\GuideFlyoutPanel.resx">
+      <DependentUpon>GuideFlyoutPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomFrm\MyFrmAbout.resx">
+      <DependentUpon>MyFrmAbout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomFrm\MySplashScreen.resx">
+      <DependentUpon>MySplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomFrm\MySplashScreenForDataWait.resx">
+      <DependentUpon>MySplashScreenForDataWait.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomFrm\MySplashScreenForWait.resx">
+      <DependentUpon>MySplashScreenForWait.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CoreForm.resx">
+      <DependentUpon>CoreForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helper\GToolStrip.resx">
+      <DependentUpon>GToolStrip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maps\Common.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LTN.CS.Core\LTN.CS.Core.csproj">
+      <Project>{4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5}</Project>
+      <Name>LTN.CS.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

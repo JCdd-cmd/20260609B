@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="NEWIM_ErpMaterielInfoHis" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_NEWIM_ErpMaterielInfoHis" class="NEWIM_ErpMaterielInfoHis">
+			<result property="I_AutoId" column="I_AutoId" dbType="Int"/>
+			<result property="I_ErpId" column="I_ErpId" dbType="VarChar"/>
+			<result property="C_MaterielCode" column="C_MaterielCode" dbType="VarChar"/>
+			<result property="C_MaterielName" column="C_MaterielName"/>
+			<result property="C_UpMaterielCode" column="C_UpMaterielCode" dbType="Varchar"/>
+			<result property="C_UpMaterielName" column="C_UpMaterielName"/>
+		</resultMap>
+	</resultMaps>
+	
+
+	<statements>
+
+		
+
+		<select id="NEWIM_ErpMaterielInfoHis.QueryByMaterielName" resultMap="Select_NEWIM_ErpMaterielInfoHis" parameterClass="string">
+			SELECT TOP 1
+			a.I_AutoId
+			, a.I_ErpId
+			, a.C_MaterielCode
+			,a.C_MaterielName
+			, a.C_UpMaterielCode
+			, a.C_UpMaterielName
+			FROM NEWIM_ErpMaterielInfoHis a
+			where a.C_MaterielName = #value#
+			order by I_AutoId DESC
+		</select>
+
+
+
+		
+	</statements>
+
+
+
+</sqlMap>

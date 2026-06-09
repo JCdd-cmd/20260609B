@@ -1,0 +1,270 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="CAR_AUTHORIZATION_MAIN"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+
+	<!-- 添加类型别名 -->
+	<alias>
+		<typeAlias alias="AuthContition2" type="LTN.CS.BLEntities.Common.AuthContition2, LTN.CS.BLEntities"/>
+	</alias>
+
+
+	<resultMaps>
+		<resultMap  id="Select_CAR_AUTHORIZATION_MAIN" class="CAR_AUTHORIZATION_MAIN">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="METERIALNAME" column="METERIALNAME" dbType="VarChar"/>
+			<result property="ISWASHCAR" column="ISWASHCAR" dbType="int"/>
+			<result property="WASHTIME" column="WASHTIME"/>
+			<result property="WASHADDRESS" column="WASHADDRESS" dbType="int"/>
+			<result property="AUTHORIZATIONSTARTTIME" column="AUTHORIZATIONSTARTTIME"/>
+			<result property="AUTHORIZATIONENDTIME" column="AUTHORIZATIONENDTIME"/>
+			<result property="AUTHORIZATIONCARNO" column="AUTHORIZATIONCARNO" dbType="Varchar"  nullValue="-1"/>
+			<result property="AUTHORIZATIONCARID" column="AUTHORIZATIONCARID" dbType="VarChar"/>
+			<result property="AUTHORIZATIONSTATUS" column="AUTHORIZATIONSTATUS" dbType="int"/>
+			<result property="CONTRACTNO" column="CONTRACTNO" dbType="VarChar"/>
+			<result property="CONTRACTID" column="CONTRACTID" dbType="VarChar"/>
+			<result property="BUSSINESSTYPE" column="BUSSINESSTYPE" dbType="int"/>
+			<result property="PASTAUTHORIZATION" column="PASTAUTHORIZATION" dbType="VarChar"/>
+			<result property="INTISACTIVE" column="INTISACTIVE" dbType="int"/>
+			<result property="INTISDELETE" column="INTISDELETE" dbType="int"/>
+			<result property="CREATEUSERID" column="CREATEUSERID" dbType="int"/>
+			<result property="CREATETIME" column="CREATETIME"/>
+			<result property="UPDATEUSERID" column="UPDATEUSERID" />
+			<result property="UPDATETIME" column="UPDATETIME"/>
+			<result property="AUTHORIZAITONTYPE" column="AUTHORIZAITONTYPE" dbType="int"/>
+			<result property="CARTYPE" column="CARTYPE" dbType="int"/>
+			<result property="INOUTSTATUS" column="INOUTSTATUS" dbType="int"/>
+			<result property="ISFINISHEDWASH" column="ISFINISHEDWASH" dbType="int"/>
+			<result property="AUTHORIZATIONNO" column="AUTHORIZATIONNO"/>
+			<result property="REASONS" column="REASONS"/>
+			<result property="DISPATCH_REL" column="DISPATCH_REL"/>
+
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+
+		<insert id="CAR_AUTHORIZATION_MAIN.Insert" parameterClass="CAR_AUTHORIZATION_MAIN">
+			<selectKey property="ID" type="pre" resultClass="int">
+				select  CAR_AUTHORIZATION_MAIN_ID.NEXTVAL as ID from dual
+			</selectKey>
+			INSERT INTO CAR_AUTHORIZATION_MAIN (
+			ID
+			,METERIALNAME
+			,ISWASHCAR
+			,WASHTIME
+			,WASHADDRESS
+			,AUTHORIZATIONSTARTTIME
+			,AUTHORIZATIONENDTIME
+			,AUTHORIZATIONCARNO
+			,AUTHORIZATIONCARID
+			,AUTHORIZATIONSTATUS
+			,CONTRACTNO
+			,CONTRACTID
+			,BUSSINESSTYPE
+			,PASTAUTHORIZATION
+			,INTISACTIVE
+			,INTISDELETE
+			,CREATEUSERID
+			,CREATETIME
+			,UPDATEUSERID
+			,UPDATETIME
+			,AUTHORIZAITONTYPE
+			,CARTYPE
+			,INOUTSTATUS
+			,ISFINISHEDWASH
+			,AUTHORIZATIONNO
+			,REASONS
+			) VALUES (
+			#ID#
+			,#METERIALNAME#
+			,#ISWASHCAR#
+			,#WASHTIME#
+			,#WASHADDRESS#
+			,#AUTHORIZATIONSTARTTIME#
+			,#AUTHORIZATIONENDTIME#
+			,#AUTHORIZATIONCARNO#
+			,#AUTHORIZATIONCARID#
+			,#AUTHORIZATIONSTATUS#
+			,#CONTRACTNO#
+			,#CONTRACTID#
+			,#BUSSINESSTYPE#
+			,#PASTAUTHORIZATION#
+			,#INTISACTIVE#
+			,#INTISDELETE#
+			,#CREATEUSERID#
+			,SYSDATE
+			,#UPDATEUSERID#
+			,SYSDATE
+			,#AUTHORIZAITONTYPE#
+			,#CARTYPE#
+			,#INOUTSTATUS#
+			,#ISFINISHEDWASH#
+			,#AUTHORIZATIONNO#
+			,#REASONS#
+			)
+		</insert>
+
+		<select id="CAR_AUTHORIZATION_MAIN.QueryByAuthorization" resultMap="Select_CAR_AUTHORIZATION_MAIN" parameterClass="string">
+			SELECT
+			a.ID
+			, a.METERIALNAME
+			, a.ISWASHCAR
+			,a.WASHTIME
+			, a.WASHADDRESS
+			, a.AUTHORIZATIONSTARTTIME
+			, a.AUTHORIZATIONENDTIME
+			, a.AUTHORIZATIONCARNO
+			, a.AUTHORIZATIONCARID
+			,a.AUTHORIZATIONSTATUS
+			,a.CONTRACTNO
+			,a.CONTRACTID
+			,a.BUSSINESSTYPE
+			,a.PASTAUTHORIZATION
+			,a.INTISACTIVE
+			,a.INTISDELETE
+			,a.CREATEUSERID
+			,a.CREATETIME
+			,a.UPDATEUSERID
+			,a.UPDATETIME
+			,a.AUTHORIZAITONTYPE
+			,a.CARTYPE
+			,a.INOUTSTATUS
+			,a.ISFINISHEDWASH
+			,a.AUTHORIZATIONNO
+			,a.REASONS
+			,a.DISPATCH_REL
+			FROM CAR_AUTHORIZATION_MAIN a
+			where a.AUTHORIZATIONCARNO = #value# and a.AUTHORIZATIONSTATUS=1
+		</select>
+
+
+
+		<select id="CAR_AUTHORIZATION_MAIN.QueryTopByAuthorization" resultMap="Select_CAR_AUTHORIZATION_MAIN" parameterClass="string">
+			SELECT
+			ID
+			,METERIALNAME
+			,ISWASHCAR
+			,WASHTIME
+			,WASHADDRESS
+			,AUTHORIZATIONSTARTTIME
+			,AUTHORIZATIONENDTIME
+			,AUTHORIZATIONCARNO
+			,AUTHORIZATIONCARID
+			,AUTHORIZATIONSTATUS
+			,CONTRACTNO
+			,CONTRACTID
+			,BUSSINESSTYPE
+			,PASTAUTHORIZATION
+			,INTISACTIVE
+			,INTISDELETE
+			,CREATEUSERID
+			,CREATETIME
+			,UPDATEUSERID
+			,UPDATETIME
+			,AUTHORIZAITONTYPE
+			,CARTYPE
+			,INOUTSTATUS
+			,ISFINISHEDWASH
+			,AUTHORIZATIONNO
+			,REASONS
+			,DISPATCH_REL
+			FROM
+			(select * from  CAR_AUTHORIZATION_MAIN where  AUTHORIZATIONCARNO like '%$value$%' order by CREATETIME desc )
+			where rownum =1
+		</select>
+
+
+
+		<select id="CAR_AUTHORIZATION_MAIN.QueryById" resultMap="Select_CAR_AUTHORIZATION_MAIN" parameterClass="string">
+			SELECT
+			a.ID
+			, a.METERIALNAME
+			, a.ISWASHCAR
+			,a.WASHTIME
+			, a.WASHADDRESS
+			, a.AUTHORIZATIONSTARTTIME
+			, a.AUTHORIZATIONENDTIME
+			, a.AUTHORIZATIONCARNO
+			, a.AUTHORIZATIONCARID
+			,a.AUTHORIZATIONSTATUS
+			,a.CONTRACTNO
+			,a.CONTRACTID
+			,a.BUSSINESSTYPE
+			,a.PASTAUTHORIZATION
+			,a.INTISACTIVE
+			,a.INTISDELETE
+			,a.CREATEUSERID
+			,a.CREATETIME
+			,a.UPDATEUSERID
+			,a.UPDATETIME
+			,a.AUTHORIZAITONTYPE
+			,a.CARTYPE
+			,a.INOUTSTATUS
+			,a.ISFINISHEDWASH
+			,a.AUTHORIZATIONNO
+			,a.REASONS
+			,a.DISPATCH_REL
+			FROM CAR_AUTHORIZATION_MAIN a
+			where a.ID = #value#
+			order by a.ID desc
+		</select>
+
+		<!---根据时间查物料-->
+		<select id="CAR_AUTHORIZATION_MAIN.QueryByCarNoAndTime" resultMap="Select_CAR_AUTHORIZATION_MAIN" parameterClass="AuthContition2">
+
+
+			SELECT * FROM (
+			SELECT
+			a.ID,
+			a.METERIALNAME,
+			a.ISWASHCAR,
+			a.WASHTIME,
+			a.WASHADDRESS,
+			a.AUTHORIZATIONSTARTTIME,
+			a.AUTHORIZATIONENDTIME,
+			a.AUTHORIZATIONCARNO,
+			a.AUTHORIZATIONCARID,
+			a.AUTHORIZATIONSTATUS,
+			a.CONTRACTNO,
+			a.CONTRACTID,
+			a.BUSSINESSTYPE,
+			a.PASTAUTHORIZATION,
+			a.INTISACTIVE,
+			a.INTISDELETE,
+			a.CREATEUSERID,
+			a.CREATETIME,
+			a.UPDATEUSERID,
+			a.UPDATETIME,
+			a.AUTHORIZAITONTYPE,
+			a.CARTYPE,
+			a.INOUTSTATUS,
+			a.ISFINISHEDWASH,
+			a.AUTHORIZATIONNO,
+			a.REASONS,
+			a.DISPATCH_REL,
+			ROW_NUMBER() OVER (ORDER BY AUTHORIZATIONSTARTTIME DESC) as rn
+			FROM CAR_AUTHORIZATION_MAIN a
+			WHERE AUTHORIZATIONSTARTTIME &lt;= #BillTime#
+			AND AUTHORIZATIONENDTIME >=  #BillTime#
+			AND AUTHORIZATIONCARNO = #CarNo#
+			)
+			WHERE rn = 1
+
+		</select>
+
+
+
+		<update id="CAR_AUTHORIZATION_MAIN.Update" parameterClass="CAR_AUTHORIZATION_MAIN">
+			UPDATE CAR_AUTHORIZATION_MAIN SET
+			INOUTSTATUS = #INOUTSTATUS#
+			,AUTHORIZATIONSTATUS=#AUTHORIZATIONSTATUS#
+			,UPDATETIME=#UPDATETIME#
+			WHERE
+			ID= #ID#
+		</update>
+	</statements>
+
+
+
+</sqlMap>

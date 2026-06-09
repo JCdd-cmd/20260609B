@@ -1,0 +1,2 @@
+2025-08-09 11:53:12,070 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-08-09 11:54:07,606 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".

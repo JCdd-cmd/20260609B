@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8EE6DA1A-DFCF-4991-89B1-735D96E385F3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LTN.CS.Resource</RootNamespace>
+    <AssemblyName>LTN.CS.Resource</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>
+    </DocumentationFile>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Win32Resource>
+    </Win32Resource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DicCommon\MyDicConfiguration.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AppContext\Images.resx" />
+    <EmbeddedResource Include="AppContext\MyEnumResource.resx" />
+    <EmbeddedResource Include="AppContext\MyEnumResource.es.resx" />
+    <EmbeddedResource Include="AppContext\MyDicResource.resx" />
+    <EmbeddedResource Include="AppContext\MyDicResource.es.resx" />
+    <EmbeddedResource Include="AppContext\MyResource.es.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AppContext\MyResource.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpringConfig\Main.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="SpringConfig\Module_Base.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpringConfig\Test\Test.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpringConfig\AppContext.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="DataSourceConfig\DataBase.config">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyBatisConfig\providers.config" />
+    <EmbeddedResource Include="MyBatisConfig\sqlMapMain.config">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <EmbeddedResource Include="MyBatisConfig\sqlMapBaseDB.config">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\Icon\权限查询.ico" />
+    <Content Include="Resources\Icon\警报器.ico" />
+    <Content Include="Resources\Icon\设备高清.ico" />
+    <Content Include="Resources\Icon\车辆信息记录.ico" />
+    <Content Include="Resources\Image\about.jpg" />
+    <Content Include="Resources\Image\DemoSplashScreen.png" />
+    <Content Include="Resources\Image\JHLogo.png" />
+    <Content Include="Resources\Image\LRP.png" />
+    <Content Include="Resources\Image\Requery.png" />
+    <Content Include="Resources\Image\videoform.png" />
+    <Content Include="Resources\Image\上位机报警器管理.png" />
+    <Content Include="Resources\Image\上位机控制器.png" />
+    <Content Include="Resources\Image\上位机注册.png" />
+    <Content Include="Resources\Image\修改密码.png" />
+    <Content Include="Resources\Image\字典明细管理.png" />
+    <Content Include="Resources\Image\审核流程配置主细档.png" />
+    <Content Include="Resources\Image\审核管理.png" />
+    <Content Include="Resources\Image\数据字典主档.png" />
+    <Content Include="Resources\Image\服务用户管理.png" />
+    <Content Include="Resources\Image\服务管理.png" />
+    <Content Include="Resources\Image\服务群组管理.png" />
+    <Content Include="Resources\Image\权限查询.png" />
+    <Content Include="Resources\Image\测试.png" />
+    <Content Include="Resources\Image\用户管理.png" />
+    <Content Include="Resources\Image\监控设备管理.png" />
+    <Content Include="Resources\Image\程序集管理.png" />
+    <Content Include="Resources\Image\群组用户管理.png" />
+    <Content Include="Resources\Image\群组管理.png" />
+    <Content Include="Resources\Image\菜单分组服务.png" />
+    <Content Include="Resources\Image\菜单组管理.png" />
+    <Content Include="Resources\Image\菜单页管理.png" />
+    <Content Include="Resources\Image\警报器.png" />
+    <Content Include="Resources\Image\设备状态监控.png" />
+    <Content Include="Resources\Image\设备高清.png" />
+    <Content Include="Resources\Image\车牌识别设备管理.png" />
+    <Content Include="Resources\Image\车辆信息记录.png" />
+    <EmbeddedResource Include="MyBatisConfig\sqlMapORA.config">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="Resources\报警器.ico" />
+    <None Include="Resources\警报器.png" />
+    <None Include="Resources\设备高清.png" />
+    <EmbeddedResource Include="SpringConfig\Module_BL.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LTN.CS.Core\LTN.CS.Core.csproj">
+      <Project>{4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5}</Project>
+      <Name>LTN.CS.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

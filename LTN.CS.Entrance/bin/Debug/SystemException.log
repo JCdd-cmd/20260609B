@@ -1,0 +1,1498 @@
+2021-02-04 21:42:08发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 元素 命名空间“http://www.springframework.net”中的“objects”。 不能包含文本。应为可能元素的列表: 命名空间“http://www.springframework.net”中的“import, alias, object”。  以及 命名空间“##other”中的任意元素。 (E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectDefinitionStoreException: Line 151 in XML document from assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] violates the schema.  元素 命名空间“http://www.springframework.net”中的“objects”。 不能包含文本。应为可能元素的列表: 命名空间“http://www.springframework.net”中的“import, alias, object”。  以及 命名空间“##other”中的任意元素。 ---> System.Xml.Schema.XmlSchemaValidationException: 元素 命名空间“http://www.springframework.net”中的“objects”。 不能包含文本。应为可能元素的列表: 命名空间“http://www.springframework.net”中的“import, alias, object”。  以及 命名空间“##other”中的任意元素。
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.HandleValidation(Object sender, ValidationEventArgs args)
+   在 System.Xml.Schema.XmlSchemaValidator.SendValidationEvent(XmlSchemaValidationException e, XmlSeverityType severity)
+   在 System.Xml.Schema.XmlSchemaValidator.SendValidationEvent(String code, String[] args)
+   在 System.Xml.Schema.XmlSchemaValidator.ValidateText(String elementStringValue, XmlValueGetter elementValueGetter)
+   在 System.Xml.Schema.XmlSchemaValidator.ValidateText(XmlValueGetter elementValue)
+   在 System.Xml.XsdValidatingReader.ProcessReaderEvent()
+   在 System.Xml.XsdValidatingReader.Read()
+   在 System.Xml.XmlLoader.LoadNode(Boolean skipOverWhitespace)
+   在 System.Xml.XmlLoader.LoadDocSequence(XmlDocument parentDoc)
+   在 System.Xml.XmlLoader.Load(XmlDocument doc, XmlReader reader, Boolean preserveWhitespace)
+   在 System.Xml.XmlDocument.Load(XmlReader reader)
+   在 Spring.Util.ConfigXmlDocument.Load(XmlReader reader)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.LoadObjectDefinitions(IResource resource)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String location)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String[] locations)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(XmlObjectDefinitionReader objectDefinitionReader)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(DefaultListableObjectFactory objectFactory)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.RefreshObjectFactory()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+
+
+2021-02-04 21:42:30发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 元素 命名空间“http://www.springframework.net”中的“objects”。 不能包含文本。应为可能元素的列表: 命名空间“http://www.springframework.net”中的“import, alias, object”。  以及 命名空间“##other”中的任意元素。 (E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectDefinitionStoreException: Line 151 in XML document from assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] violates the schema.  元素 命名空间“http://www.springframework.net”中的“objects”。 不能包含文本。应为可能元素的列表: 命名空间“http://www.springframework.net”中的“import, alias, object”。  以及 命名空间“##other”中的任意元素。 ---> System.Xml.Schema.XmlSchemaValidationException: 元素 命名空间“http://www.springframework.net”中的“objects”。 不能包含文本。应为可能元素的列表: 命名空间“http://www.springframework.net”中的“import, alias, object”。  以及 命名空间“##other”中的任意元素。
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.HandleValidation(Object sender, ValidationEventArgs args)
+   在 System.Xml.Schema.XmlSchemaValidator.SendValidationEvent(XmlSchemaValidationException e, XmlSeverityType severity)
+   在 System.Xml.Schema.XmlSchemaValidator.SendValidationEvent(String code, String[] args)
+   在 System.Xml.Schema.XmlSchemaValidator.ValidateText(String elementStringValue, XmlValueGetter elementValueGetter)
+   在 System.Xml.Schema.XmlSchemaValidator.ValidateText(XmlValueGetter elementValue)
+   在 System.Xml.XsdValidatingReader.ProcessReaderEvent()
+   在 System.Xml.XsdValidatingReader.Read()
+   在 System.Xml.XmlLoader.LoadNode(Boolean skipOverWhitespace)
+   在 System.Xml.XmlLoader.LoadDocSequence(XmlDocument parentDoc)
+   在 System.Xml.XmlLoader.Load(XmlDocument doc, XmlReader reader, Boolean preserveWhitespace)
+   在 System.Xml.XmlDocument.Load(XmlReader reader)
+   在 Spring.Util.ConfigXmlDocument.Load(XmlReader reader)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.LoadObjectDefinitions(IResource resource)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String location)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String[] locations)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(XmlObjectDefinitionReader objectDefinitionReader)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(DefaultListableObjectFactory objectFactory)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.RefreshObjectFactory()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+
+
+2021-02-04 21:43:44发生系统异常。
+System.DllNotFoundException: 无法加载 DLL“ice_ipcsdk.dll”: 找不到指定的模块。 (异常来自 HRESULT:0x8007007E)。
+   在 LTN.CS.BLHardSDK.HvDevSDK.HVIPCSDK.ICE_IPCSDK_Init()
+   在 LTN.CS.BLHardSDK.HvDevSDK.HvDeviceImpl.conncet(String ip, Int32 channletype, String CaptureType) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.BLHardSDK\HvDevSDK\HvDeviceImpl.cs:行号 111
+   在 LTN.CS.BLForm.BaseForm.MainForm.Connect(IHvDevice hvdevice, String ip, Int32 type, String CaptureType) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 1106
+   在 LTN.CS.BLForm.BaseForm.MainForm.getvedios() 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 1064
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 367
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2021-06-01 11:22:23发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': No object named 'PMEntityModule' is defined : Cannot find definition for object [PMEntityModule] (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForNGMORA' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 47' : Can't resolve reference to object 'PMEntityModule' while setting 'constructor argument with name list[0]'. ---> Spring.Objects.Factory.NoSuchObjectDefinitionException: No object named 'PMEntityModule' is defined : Cannot find definition for object [PMEntityModule]
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Config.ManagedList.Resolve(String objectName, IObjectDefinition definition, String propertyName, ManagedCollectionElementResolver resolver)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.ResolveConstructorArguments(String objectName, RootObjectDefinition definition, ObjectWrapper wrapper, ConstructorArgumentValues cargs, ConstructorArgumentValues resolvedValues)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.GetConstructorInstantiationInfo(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-01 13:48:32发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Object name 'DOOR_AREA_MSG_Service' is already used in this file (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectDefinitionStoreException: Failed parsing object definition '<object name="DOOR_AREA_MSG_Service" type="LTN.CS.BLService.DO.Implement.DOOR_AREA_MSG_ServiceImpl, LTN.CS.BLService" singleton="false" xmlns="http://www.springframework.net"><property name="MainDao" ref="DOOR_AREA_MSGDao"></property></object>' ---> Spring.Objects.FatalObjectException: Object name 'DOOR_AREA_MSG_Service' is already used in this file
+   在 Spring.Objects.Factory.Xml.XmlReaderContext.ReportFatalException(XmlNode node, String message)
+   在 Spring.Objects.Factory.Xml.ObjectDefinitionParserHelper.Error(String message, XmlElement element)
+   在 Spring.Objects.Factory.Xml.ObjectDefinitionParserHelper.CheckNameUniqueness(String objectName, List`1 aliases, XmlElement element)
+   在 Spring.Objects.Factory.Xml.ObjectDefinitionParserHelper.ParseObjectDefinitionElement(XmlElement element, IObjectDefinition containingDefinition)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ProcessObjectDefinition(XmlElement element, ObjectDefinitionParserHelper helper)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ProcessObjectDefinition(XmlElement element, ObjectDefinitionParserHelper helper)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ParseDefaultElement(XmlElement element, ObjectDefinitionParserHelper helper)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ParseObjectDefinitions(XmlElement root, ObjectDefinitionParserHelper helper)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.RegisterObjectDefinitions(XmlDocument doc, XmlReaderContext readerContext)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.RegisterObjectDefinitions(XmlDocument doc, IResource resource)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.LoadObjectDefinitions(IResource resource)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String location)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String[] locations)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(XmlObjectDefinitionReader objectDefinitionReader)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(DefaultListableObjectFactory objectFactory)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.RefreshObjectFactory()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-03 10:50:30发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 未能从程序集“LTN.CS.BLService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”中加载类型“LTN.CS.BLService.GI.Implement.GI_Cars_Guard_UpperPCServiceImpl”。 (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : Initialization of object failed : Cannot resolve type [LTN.CS.BLService.GI.Implement.GI_Cars_Guard_UpperPCServiceImpl, LTN.CS.BLService] for object with name 'GI_Cars_Guard_UpperPCService' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 198 ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [LTN.CS.BLService.GI.Implement.GI_Cars_Guard_UpperPCServiceImpl, LTN.CS.BLService] for object with name 'GI_Cars_Guard_UpperPCService' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 198 ---> System.TypeLoadException: 未能从程序集“LTN.CS.BLService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”中加载类型“LTN.CS.BLService.GI.Implement.GI_Cars_Guard_UpperPCServiceImpl”。
+   在 System.Reflection.RuntimeAssembly.GetType(RuntimeAssembly assembly, String name, Boolean throwOnError, Boolean ignoreCase, ObjectHandleOnStack type)
+   在 System.Reflection.RuntimeAssembly.GetType(String name, Boolean throwOnError, Boolean ignoreCase)
+   在 Spring.Core.TypeResolution.TypeResolver.LoadTypeDirectlyFromAssembly(TypeAssemblyHolder typeInfo)
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-03 10:51:19发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': ContractDescription“IUC_Comm_Contracts”有零个操作；协定必须至少有一个操作。 (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'serverApp_UC_Comm_Contracts' : FactoryObject threw exception on object creation. ---> System.InvalidOperationException: ContractDescription“IUC_Comm_Contracts”有零个操作；协定必须至少有一个操作。
+   在 System.ServiceModel.Description.ContractDescription.EnsureInvariants()
+   在 System.ServiceModel.Description.ServiceEndpoint.EnsureInvariants()
+   在 System.ServiceModel.Channels.ServiceChannelFactory.BuildChannelFactory(ServiceEndpoint serviceEndpoint, Boolean useActiveAutoClose)
+   在 System.ServiceModel.ChannelFactory.CreateFactory()
+   在 System.ServiceModel.ChannelFactory.OnOpening()
+   在 System.ServiceModel.Channels.CommunicationObject.Open(TimeSpan timeout)
+   在 System.ServiceModel.ChannelFactory.EnsureOpened()
+   在 System.ServiceModel.ChannelFactory`1.CreateChannel(EndpointAddress address, Uri via)
+   在 System.ServiceModel.ChannelFactory`1.CreateChannel()
+   在 Spring.ServiceModel.ChannelFactoryObject`1.GetObject()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectFromFactoryObject(IFactoryObject factory, String objectName, RootObjectDefinition rod)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectFromFactoryObject(IFactoryObject factory, String objectName, RootObjectDefinition rod)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectForInstance(Object instance, String name, String canonicalName, RootObjectDefinition rod)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-03 16:01:54发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Object name 'DOOR_CARS_RECORD_FINISHED_Service' is already used in this file (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectDefinitionStoreException: Failed parsing object definition '<object name="DOOR_CARS_RECORD_FINISHED_Service" type="LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl, LTN.CS.BLService" singleton="false" xmlns="http://www.springframework.net"><property name="MainDao" ref="DOOR_CARS_RECORD_FINISHEDDao"></property></object>' ---> Spring.Objects.FatalObjectException: Object name 'DOOR_CARS_RECORD_FINISHED_Service' is already used in this file
+   在 Spring.Objects.Factory.Xml.XmlReaderContext.ReportFatalException(XmlNode node, String message)
+   在 Spring.Objects.Factory.Xml.ObjectDefinitionParserHelper.Error(String message, XmlElement element)
+   在 Spring.Objects.Factory.Xml.ObjectDefinitionParserHelper.CheckNameUniqueness(String objectName, List`1 aliases, XmlElement element)
+   在 Spring.Objects.Factory.Xml.ObjectDefinitionParserHelper.ParseObjectDefinitionElement(XmlElement element, IObjectDefinition containingDefinition)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ProcessObjectDefinition(XmlElement element, ObjectDefinitionParserHelper helper)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ProcessObjectDefinition(XmlElement element, ObjectDefinitionParserHelper helper)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ParseDefaultElement(XmlElement element, ObjectDefinitionParserHelper helper)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.ParseObjectDefinitions(XmlElement root, ObjectDefinitionParserHelper helper)
+   在 Spring.Objects.Factory.Xml.DefaultObjectDefinitionDocumentReader.RegisterObjectDefinitions(XmlDocument doc, XmlReaderContext readerContext)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.RegisterObjectDefinitions(XmlDocument doc, IResource resource)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.LoadObjectDefinitions(IResource resource)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String location)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String[] locations)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(XmlObjectDefinitionReader objectDefinitionReader)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(DefaultListableObjectFactory objectFactory)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.RefreshObjectFactory()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-04 14:56:22发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 'DoorService' node cannot be resolved for the specified context [LTN.CS.BLForm.BaseForm.MainForm, Text: 江苏金恒JH4N平台]. (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : Initialization of object failed : 'DoorService' node cannot be resolved for the specified context [LTN.CS.BLForm.BaseForm.MainForm, Text: 江苏金恒JH4N平台]. ---> Spring.Core.InvalidPropertyException: 'DoorService' node cannot be resolved for the specified context [LTN.CS.BLForm.BaseForm.MainForm, Text: 江苏金恒JH4N平台].
+   在 Spring.Expressions.PropertyOrFieldNode.InitializeNode(Object context)
+   在 Spring.Expressions.PropertyOrFieldNode.Set(Object context, EvaluationContext evalContext, Object newValue)
+   在 Spring.Expressions.BaseNode.SetValue(Object context, Object newValue)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValue(IExpression propertyExpression, Object val)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValue(PropertyValue pv)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValues(IPropertyValues propertyValues, Boolean ignoreUnknown)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValues(IPropertyValues pvs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-05 15:10:04发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : '5' constructor arguments specified but no matching constructor found in object 'PM_Bill_CarsDao' (hint: specify argument indexes, names, or types to avoid ambiguities).
+ while resolving 'Bill_Cars_Service' to 'PM_Bill_Cars_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 74'
+ while resolving 'MainDao' to 'PM_Bill_CarsDao' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 66' (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : '5' constructor arguments specified but no matching constructor found in object 'PM_Bill_CarsDao' (hint: specify argument indexes, names, or types to avoid ambiguities).
+ while resolving 'Bill_Cars_Service' to 'PM_Bill_Cars_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 74'
+ while resolving 'MainDao' to 'PM_Bill_CarsDao' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 66'
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-05 15:13:17发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : '5' constructor arguments specified but no matching constructor found in object 'PM_Bill_CarsDao' (hint: specify argument indexes, names, or types to avoid ambiguities).
+ while resolving 'Bill_Cars_Service' to 'PM_Bill_Cars_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 73'
+ while resolving 'MainDao' to 'PM_Bill_CarsDao' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 65' (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : '5' constructor arguments specified but no matching constructor found in object 'PM_Bill_CarsDao' (hint: specify argument indexes, names, or types to avoid ambiguities).
+ while resolving 'Bill_Cars_Service' to 'PM_Bill_Cars_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 73'
+ while resolving 'MainDao' to 'PM_Bill_CarsDao' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 65'
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-05 15:15:07发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : '5' constructor arguments specified but no matching constructor found in object 'PM_Bill_CarsDao' (hint: specify argument indexes, names, or types to avoid ambiguities).
+ while resolving 'Bill_Cars_Service' to 'PM_Bill_Cars_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 73'
+ while resolving 'MainDao' to 'PM_Bill_CarsDao' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 65' (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : '5' constructor arguments specified but no matching constructor found in object 'PM_Bill_CarsDao' (hint: specify argument indexes, names, or types to avoid ambiguities).
+ while resolving 'Bill_Cars_Service' to 'PM_Bill_Cars_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 73'
+ while resolving 'MainDao' to 'PM_Bill_CarsDao' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 65'
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-08 08:40:20发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 'LogicService' node cannot be resolved for the specified context [LTN.CS.BLForm.BaseForm.MainForm, Text: 江苏金恒JH4N平台]. (E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : Initialization of object failed : 'LogicService' node cannot be resolved for the specified context [LTN.CS.BLForm.BaseForm.MainForm, Text: 江苏金恒JH4N平台]. ---> Spring.Core.InvalidPropertyException: 'LogicService' node cannot be resolved for the specified context [LTN.CS.BLForm.BaseForm.MainForm, Text: 江苏金恒JH4N平台].
+   在 Spring.Expressions.PropertyOrFieldNode.InitializeNode(Object context)
+   在 Spring.Expressions.PropertyOrFieldNode.Set(Object context, EvaluationContext evalContext, Object newValue)
+   在 Spring.Expressions.BaseNode.SetValue(Object context, Object newValue)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValue(IExpression propertyExpression, Object val)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValue(PropertyValue pv)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValues(IPropertyValues propertyValues, Boolean ignoreUnknown)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValues(IPropertyValues pvs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-08 09:15:55发生系统异常。
+System.ArgumentNullException: 值不能为 null。
+参数名: source
+   在 System.Linq.Enumerable.Where[TSource](IEnumerable`1 source, Func`2 predicate)
+   在 LTN.CS.BLForm.BaseForm.MainForm.GetAllMonitoringDevice(Int32 PastId) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 171
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 128
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2021-06-08 13:49:37发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.barButtonItem5_ItemClick(Object sender, ItemClickEventArgs e) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 1194
+   在 DevExpress.XtraBars.BarItem.OnClick(BarItemLink link)
+   在 DevExpress.XtraBars.BarButtonItem.OnClick(BarItemLink link)
+   在 DevExpress.XtraBars.BarItemLink.OnLinkClick()
+   在 DevExpress.XtraBars.BarButtonItemLink.OnLinkClick()
+   在 DevExpress.XtraBars.BarItemLink.OnLinkAction(BarLinkAction action, Object actionArgs)
+   在 DevExpress.XtraBars.BarButtonItemLink.OnLinkAction(BarLinkAction action, Object actionArgs)
+   在 DevExpress.XtraBars.ViewInfo.BarSelectionInfo.ClickLink(BarItemLink link)
+   在 DevExpress.XtraBars.ViewInfo.BarSelectionInfo.UnPressLink(BarItemLink link)
+   在 DevExpress.XtraBars.Ribbon.Handler.BaseRibbonHandler.OnUnPressItem(DXMouseEventArgs e, RibbonHitInfo hitInfo)
+   在 DevExpress.XtraBars.Ribbon.Handler.BaseRibbonHandler.OnUnPress(DXMouseEventArgs e, RibbonHitInfo hitInfo)
+   在 DevExpress.XtraBars.Ribbon.Handler.RibbonHandler.OnUnPress(DXMouseEventArgs e, RibbonHitInfo hitInfo)
+   在 DevExpress.XtraBars.Ribbon.Handler.BaseRibbonHandler.OnMouseUp(DXMouseEventArgs e)
+   在 DevExpress.XtraBars.Ribbon.Handler.RibbonHandler.OnMouseUp(DXMouseEventArgs e)
+   在 DevExpress.XtraBars.Ribbon.RibbonControl.OnMouseUp(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 DevExpress.Utils.Controls.ControlBase.WndProc(Message& m)
+   在 DevExpress.XtraBars.Ribbon.RibbonControl.WndProc(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   在 DevExpress.Utils.Drawing.Helpers.NativeMethods.UnsafeNativeMethods.DefSubclassProc(IntPtr hWnd, IntPtr Msg, IntPtr wParam, IntPtr lParam)
+   在 DevExpress.Utils.Drawing.Helpers.Win32SubclasserFactory.Win32Subclasser.SubClassProcInner(IntPtr hWnd, IntPtr Msg, IntPtr wParam, IntPtr lParam, IntPtr uIdSubclass, IntPtr dwRefData)
+   在 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   在 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   在 System.Windows.Forms.Application.Run(Form mainForm)
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 140
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 169
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2021-06-30 13:26:09发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessCommAlarm_ITSPlate(NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 282
+   在 LTN.CS.BLForm.BaseForm.MainForm.MSgCallback(Int32 lCommand, NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 253
+
+
+2021-06-30 15:51:10发生系统异常。
+System.IO.FileNotFoundException: 未能加载文件或程序集“LTN.CS.BLForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”或它的某一个依赖项。系统找不到指定的文件。
+文件名:“LTN.CS.BLForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath)
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+   在 System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   在 System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   在 Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+=== 预绑定状态信息 ===
+日志: DisplayName = LTN.CS.BLForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+ (Fully-specified)
+日志: Appbase = file:///E:/项目/东方特钢远程集中计量/02.开发库/06.源代码/02.正式代码/门岗上位机/上位机/LTN.CS_MSSQL/JH4N-New/JH4N/LTN.CS.Entrance/bin/Debug/
+日志: 初始 PrivatePath = NULL
+调用程序集: LTN.CS.Entrance, Version=1.0.0.5, Culture=neutral, PublicKeyToken=null。
+===
+日志: 此绑定从 default 加载上下文开始。
+日志: 正在使用应用程序配置文件: E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.vshost.exe.Config
+日志: 使用主机配置文件: 
+日志: 使用 C:\Windows\Microsoft.NET\Framework\v4.0.30319\config\machine.config 的计算机配置文件。
+日志: 此时没有为引用应用策略(私有、自定义、分部或基于位置的程序集绑定)。
+日志: 尝试下载新的 URL file:///E:/项目/东方特钢远程集中计量/02.开发库/06.源代码/02.正式代码/门岗上位机/上位机/LTN.CS_MSSQL/JH4N-New/JH4N/LTN.CS.Entrance/bin/Debug/LTN.CS.BLForm.DLL。
+日志: 尝试下载新的 URL file:///E:/项目/东方特钢远程集中计量/02.开发库/06.源代码/02.正式代码/门岗上位机/上位机/LTN.CS_MSSQL/JH4N-New/JH4N/LTN.CS.Entrance/bin/Debug/LTN.CS.BLForm/LTN.CS.BLForm.DLL。
+日志: 尝试下载新的 URL file:///E:/项目/东方特钢远程集中计量/02.开发库/06.源代码/02.正式代码/门岗上位机/上位机/LTN.CS_MSSQL/JH4N-New/JH4N/LTN.CS.Entrance/bin/Debug/LTN.CS.BLForm.EXE。
+日志: 尝试下载新的 URL file:///E:/项目/东方特钢远程集中计量/02.开发库/06.源代码/02.正式代码/门岗上位机/上位机/LTN.CS_MSSQL/JH4N-New/JH4N/LTN.CS.Entrance/bin/Debug/LTN.CS.BLForm/LTN.CS.BLForm.EXE。
+
+
+
+2021-06-30 15:52:03发生系统异常。
+System.IO.IOException: 文件“C:\抓拍图片\20210630155157.jpg”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 LTN.CS.BLForm.BaseForm.MainForm.CaptureInPhoto(LoginInfoForCapture Capture) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 815
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 157
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2021/8/7 16:21:05发生系统异常。
+System.IO.FileLoadException: 未能加载文件或程序集“Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed”或它的某一个依赖项。找到的程序集清单定义与程序集引用不匹配。 (异常来自 HRESULT:0x80131040)
+文件名:“Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed”
+   在 LTN.CS.BLForm.BaseForm.MainForm.CaptureInPhoto(LoginInfoForCapture Capture)
+   在 LTN.CS.BLForm.BaseForm.MainForm.DelCarAuthorzationAndSaverCarRecordForMainAuthorization(String CarNo, String _Channel, String _PlateColor) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 508
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessCommAlarm_ITSPlate(NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 309
+   在 LTN.CS.BLForm.BaseForm.MainForm.MSgCallback(Int32 lCommand, NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 264
+
+=== 预绑定状态信息 ===
+日志: DisplayName = Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed
+ (Fully-specified)
+日志: Appbase = file:///D:/开发项目/东方特钢远程集中计量/02.开发库/06.源代码/02.正式代码/门岗上位机/上位机/LTN.CS_MSSQL/JH4N-New/JH4N/LTN.CS.Entrance/bin/Debug/
+日志: 初始 PrivatePath = NULL
+调用程序集: LTN.CS.BLForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null。
+===
+日志: 此绑定从 default 加载上下文开始。
+日志: 正在使用应用程序配置文件: D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config
+日志: 使用主机配置文件: 
+日志: 使用 C:\Windows\Microsoft.NET\Framework\v4.0.30319\config\machine.config 的计算机配置文件。
+日志: 策略后引用: Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed
+日志: 尝试下载新的 URL file:///D:/开发项目/东方特钢远程集中计量/02.开发库/06.源代码/02.正式代码/门岗上位机/上位机/LTN.CS_MSSQL/JH4N-New/JH4N/LTN.CS.Entrance/bin/Debug/Newtonsoft.Json.DLL。
+警告: 比较程序集名称时发生不匹配: 主版本
+错误: 未能完成程序集的安装(hr = 0x80131040)。探测终止。
+
+
+
+2021/9/9 10:10:02发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 未能从程序集“LTN.CS.BLDao, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”中加载类型“LTN.CS.BLDao.DO.Implement.CM_CarExceptionInfo_DaoImpl”。 (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 188' : Initialization of object failed : Cannot resolve type [LTN.CS.BLDao.DO.Implement.CM_CarExceptionInfo_DaoImpl, LTN.CS.BLDao] for object with name 'CM_CarExceptionInfo_Dao' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 73
+ while resolving 'ExceptionInfoService' to 'CM_CarExceptionInfo_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 144' ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [LTN.CS.BLDao.DO.Implement.CM_CarExceptionInfo_DaoImpl, LTN.CS.BLDao] for object with name 'CM_CarExceptionInfo_Dao' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 73 ---> System.TypeLoadException: 未能从程序集“LTN.CS.BLDao, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”中加载类型“LTN.CS.BLDao.DO.Implement.CM_CarExceptionInfo_DaoImpl”。
+   在 System.Reflection.RuntimeAssembly.GetType(RuntimeAssembly assembly, String name, Boolean throwOnError, Boolean ignoreCase, ObjectHandleOnStack type)
+   在 System.Reflection.RuntimeAssembly.GetType(String name, Boolean throwOnError, Boolean ignoreCase)
+   在 Spring.Core.TypeResolution.TypeResolver.LoadTypeDirectlyFromAssembly(TypeAssemblyHolder typeInfo)
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/9/27 13:42:59发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Could not load type from string value 'LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities'. (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForDBMain' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 10' : Initialization of object failed : Cannot resolve type [LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities] for object with name 'AliasModule' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 82 ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities] for object with name 'AliasModule' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 82 ---> System.TypeLoadException: Could not load type from string value 'LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities'.
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Config.ManagedList.Resolve(String objectName, IObjectDefinition definition, String propertyName, ManagedCollectionElementResolver resolver)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.ResolveConstructorArguments(String objectName, RootObjectDefinition definition, ObjectWrapper wrapper, ConstructorArgumentValues cargs, ConstructorArgumentValues resolvedValues)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.GetConstructorInstantiationInfo(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/9/27 13:44:26发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Could not load type from string value 'LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities'. (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForDBMain' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 10' : Initialization of object failed : Cannot resolve type [LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities] for object with name 'AliasModule' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 82 ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities] for object with name 'AliasModule' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 82 ---> System.TypeLoadException: Could not load type from string value 'LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities'.
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Config.ManagedList.Resolve(String objectName, IObjectDefinition definition, String propertyName, ManagedCollectionElementResolver resolver)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.ResolveConstructorArguments(String objectName, RootObjectDefinition definition, ObjectWrapper wrapper, ConstructorArgumentValues cargs, ConstructorArgumentValues resolvedValues)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.GetConstructorInstantiationInfo(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/9/27 13:45:45发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Could not load type from string value 'LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities'. (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForDBMain' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 10' : Initialization of object failed : Cannot resolve type [LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities] for object with name 'AliasModule' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 82 ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities] for object with name 'AliasModule' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 82 ---> System.TypeLoadException: Could not load type from string value 'LTN.CS.BaseEntities.Domain.AliasModule,LTN.CS.BaseEntities'.
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Config.ManagedList.Resolve(String objectName, IObjectDefinition definition, String propertyName, ManagedCollectionElementResolver resolver)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.ResolveConstructorArguments(String objectName, RootObjectDefinition definition, ObjectWrapper wrapper, ConstructorArgumentValues cargs, ConstructorArgumentValues resolvedValues)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.GetConstructorInstantiationInfo(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/9/27 13:48:41发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': No object named 'AliasModule' is defined : Cannot find definition for object [AliasModule] (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForDBMain' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 10' : Can't resolve reference to object 'AliasModule' while setting 'constructor argument with name list[0]'. ---> Spring.Objects.Factory.NoSuchObjectDefinitionException: No object named 'AliasModule' is defined : Cannot find definition for object [AliasModule]
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Config.ManagedList.Resolve(String objectName, IObjectDefinition definition, String propertyName, ManagedCollectionElementResolver resolver)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.ResolveConstructorArguments(String objectName, RootObjectDefinition definition, ObjectWrapper wrapper, ConstructorArgumentValues cargs, ConstructorArgumentValues resolvedValues)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.GetConstructorInstantiationInfo(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/9/27 14:17:25发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Could not load type from string value 'LTN.CS.BaseService.BM.Implement.BM_Advice_LogServiceImpl, LTN.CS.BaseService'. (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'DataMapDaoAroundAdvice' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 93' : Initialization of object failed : Cannot resolve type [LTN.CS.BaseService.BM.Implement.BM_Advice_LogServiceImpl, LTN.CS.BaseService] for object with name 'BM_Advice_LogService' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 159 ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [LTN.CS.BaseService.BM.Implement.BM_Advice_LogServiceImpl, LTN.CS.BaseService] for object with name 'BM_Advice_LogService' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 159 ---> System.TypeLoadException: Could not load type from string value 'LTN.CS.BaseService.BM.Implement.BM_Advice_LogServiceImpl, LTN.CS.BaseService'.
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/9/27 14:18:58发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': No object named 'BM_Advice_LogService' is defined : Cannot find definition for object [BM_Advice_LogService] (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'DataMapDaoAroundAdvice' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 93' : Can't resolve reference to object 'BM_Advice_LogService' while setting 'LogWriteService'. ---> Spring.Objects.Factory.NoSuchObjectDefinitionException: No object named 'BM_Advice_LogService' is defined : Cannot find definition for object [BM_Advice_LogService]
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/9/27 14:30:55发生系统异常。
+Spring.Objects.Factory.NoSuchObjectDefinitionException: No object named 'MainForm' is defined : Cannot find definition for object [MainForm]
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/10/20 16:08:21发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': No object named 'CM_WZCarsInfo_Service' is defined : Cannot find definition for object [CM_WZCarsInfo_Service] (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 16' : Can't resolve reference to object 'CM_WZCarsInfo_Service' while setting 'WZCarsInfo_Service'. ---> Spring.Objects.Factory.NoSuchObjectDefinitionException: No object named 'CM_WZCarsInfo_Service' is defined : Cannot find definition for object [CM_WZCarsInfo_Service]
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/10/20 16:08:59发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': No object named 'CM_WZCarsInfo_Service' is defined : Cannot find definition for object [CM_WZCarsInfo_Service] (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 16' : Can't resolve reference to object 'CM_WZCarsInfo_Service' while setting 'WZCarsInfo_Service'. ---> Spring.Objects.Factory.NoSuchObjectDefinitionException: No object named 'CM_WZCarsInfo_Service' is defined : Cannot find definition for object [CM_WZCarsInfo_Service]
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/10/20 16:12:16发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 未能从程序集“LTN.CS.BLDao, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”中加载类型“LTN.CS.BLDao.DO.Implement.CM_WZCarsInfo_DaoImpl”。 (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error thrown by a dependency of object 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 16' : Initialization of object failed : Cannot resolve type [LTN.CS.BLDao.DO.Implement.CM_WZCarsInfo_DaoImpl, LTN.CS.BLDao] for object with name 'CM_WZCarsInfo_Dao' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 74
+ while resolving 'WZCarsInfo_Service' to 'CM_WZCarsInfo_Service' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 158' ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [LTN.CS.BLDao.DO.Implement.CM_WZCarsInfo_DaoImpl, LTN.CS.BLDao] for object with name 'CM_WZCarsInfo_Dao' defined in assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] line 74 ---> System.TypeLoadException: 未能从程序集“LTN.CS.BLDao, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null”中加载类型“LTN.CS.BLDao.DO.Implement.CM_WZCarsInfo_DaoImpl”。
+   在 System.Reflection.RuntimeAssembly.GetType(RuntimeAssembly assembly, String name, Boolean throwOnError, Boolean ignoreCase, ObjectHandleOnStack type)
+   在 System.Reflection.RuntimeAssembly.GetType(String name, Boolean throwOnError, Boolean ignoreCase)
+   在 Spring.Core.TypeResolution.TypeResolver.LoadTypeDirectlyFromAssembly(TypeAssemblyHolder typeInfo)
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveReference(IObjectDefinition definition, String name, String argumentName, RuntimeObjectReference reference)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolvePropertyValue(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.ObjectDefinitionValueResolver.ResolveValueIfNecessary(String name, IObjectDefinition definition, String argumentName, Object argumentValue)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2021/11/9 15:49:29发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 未能从程序集“Spring.Services, Version=2.0.1.40000, Culture=neutral, PublicKeyToken=65e474d141e25e07”中加载类型“Spring.ServiceModel.ChannelFactoryObject`2”。 (D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Core.CannotLoadObjectTypeException: Cannot resolve type [Spring.ServiceModel.ChannelFactoryObject<LTN.CS.BLContracts.UC.IUC_Comm_Contracts, LTN.CS.BLContracts>, Spring.Services] for object with name 'serverApp_UC_Comm_Contracts' defined in  ---> System.TypeLoadException: 未能从程序集“Spring.Services, Version=2.0.1.40000, Culture=neutral, PublicKeyToken=65e474d141e25e07”中加载类型“Spring.ServiceModel.ChannelFactoryObject`2”。
+   在 System.Reflection.RuntimeAssembly.GetType(RuntimeAssembly assembly, String name, Boolean throwOnError, Boolean ignoreCase, ObjectHandleOnStack type)
+   在 System.Reflection.RuntimeAssembly.GetType(String name, Boolean throwOnError, Boolean ignoreCase)
+   在 Spring.Core.TypeResolution.TypeResolver.LoadTypeDirectlyFromAssembly(TypeAssemblyHolder typeInfo)
+   在 Spring.Core.TypeResolution.TypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Core.TypeResolution.GenericTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.CachedTypeResolver.Resolve(String typeName)
+   在 Spring.Core.TypeResolution.TypeResolutionUtils.ResolveType(String typeName)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinition.ResolveObjectType()
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.ResolveObjectType(RootObjectDefinition rod, String objectName)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 102
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 168
+
+
+2024/10/30 13:30:51发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.CheckInRecordForSecondRec(String CarNo) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 1414
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 162
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2024/11/5 8:44:07发生系统异常。
+System.ObjectDisposedException: 无法访问已释放的对象。
+对象名:“MainForm”。
+   在 System.Windows.Forms.Control.CreateHandle()
+   在 System.Windows.Forms.Form.CreateHandle()
+   在 DevExpress.XtraEditors.XtraForm.CreateHandle()
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.CreateHandle()
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.ContainerControl.FocusActiveControlInternal()
+   在 System.Windows.Forms.Form.SetVisibleCore(Boolean value)
+   在 DevExpress.XtraEditors.XtraForm.SetVisibleCore(Boolean value)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.SetVisibleCore(Boolean value)
+   在 System.Windows.Forms.Control.set_Visible(Boolean value)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   在 System.Windows.Forms.Application.Run(Form mainForm)
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 140
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 171
+
+
+2025/1/19 10:52:55发生系统异常。
+System.ArgumentNullException: 值不能为 null。
+参数名: source
+   在 System.Linq.Enumerable.Where[TSource](IEnumerable`1 source, Func`2 predicate)
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessInCarNo(String CarNo, String CarColor) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 879
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 162
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/3/11 17:26:35发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': PropertyAccessExceptionsException (1 errors); nested PropertyAccessExceptions are: 
+[Spring.Core.TypeMismatchException: Cannot convert property value of type [CompositionAopProxy_8844c8a088d94eda98887610a0ad3da4] to required type [LTN.CS.BLService.DO.Interface.IDOOR_SHOWINFO_Service] for property 'openInfo_Service'., Inner Exception: Spring.Core.TypeMismatchException: Cannot convert property value of type [CompositionAopProxy_8844c8a088d94eda98887610a0ad3da4] to required type [LTN.CS.BLService.DO.Interface.IDOOR_SHOWINFO_Service] for property 'openInfo_Service'.
+   在 Spring.Core.TypeConversion.TypeConversionUtils.ConvertValueIfNecessary(Type requiredType, Object newValue, String propertyName)] (E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'MainForm' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_Base.xml] line 16' : Error setting property values: PropertyAccessExceptionsException (1 errors); nested PropertyAccessExceptions are: 
+[Spring.Core.TypeMismatchException: Cannot convert property value of type [CompositionAopProxy_8844c8a088d94eda98887610a0ad3da4] to required type [LTN.CS.BLService.DO.Interface.IDOOR_SHOWINFO_Service] for property 'openInfo_Service'., Inner Exception: Spring.Core.TypeMismatchException: Cannot convert property value of type [CompositionAopProxy_8844c8a088d94eda98887610a0ad3da4] to required type [LTN.CS.BLService.DO.Interface.IDOOR_SHOWINFO_Service] for property 'openInfo_Service'.
+   在 Spring.Core.TypeConversion.TypeConversionUtils.ConvertValueIfNecessary(Type requiredType, Object newValue, String propertyName)] ---> Spring.Objects.PropertyAccessExceptionsException: PropertyAccessExceptionsException (1 errors); nested PropertyAccessExceptions are: 
+[Spring.Core.TypeMismatchException: Cannot convert property value of type [CompositionAopProxy_8844c8a088d94eda98887610a0ad3da4] to required type [LTN.CS.BLService.DO.Interface.IDOOR_SHOWINFO_Service] for property 'openInfo_Service'., Inner Exception: Spring.Core.TypeMismatchException: Cannot convert property value of type [CompositionAopProxy_8844c8a088d94eda98887610a0ad3da4] to required type [LTN.CS.BLService.DO.Interface.IDOOR_SHOWINFO_Service] for property 'openInfo_Service'.
+   在 Spring.Core.TypeConversion.TypeConversionUtils.ConvertValueIfNecessary(Type requiredType, Object newValue, String propertyName)]
+   在 Spring.Objects.ObjectWrapper.SetPropertyValues(IPropertyValues propertyValues, Boolean ignoreUnknown)
+   在 Spring.Objects.ObjectWrapper.SetPropertyValues(IPropertyValues pvs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ApplyPropertyValues(String name, RootObjectDefinition definition, IObjectWrapper wrapper, IPropertyValues properties)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.PopulateObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.ConfigureObject(String name, RootObjectDefinition definition, IObjectWrapper wrapper)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 171
+
+
+2025/3/12 10:47:31发生系统异常。
+System.Threading.SynchronizationLockException: 可升级锁定未经保持即被释放。
+   在 System.Threading.ReaderWriterLockSlim.ExitUpgradeableReadLock()
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessRecognitionResult(String channle, String plateNumber, String plateColor, DateTime recognitionTime) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 562
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessCommAlarm_ITSPlate(NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 408
+   在 LTN.CS.BLForm.BaseForm.MainForm.MSgCallback(Int32 lCommand, NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 366
+
+
+2025/3/12 10:51:14发生系统异常。
+System.Threading.SynchronizationLockException: 可升级锁定未经保持即被释放。
+   在 System.Threading.ReaderWriterLockSlim.ExitUpgradeableReadLock()
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessRecognitionResult(String channle, String plateNumber, String plateColor, DateTime recognitionTime) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 562
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessCommAlarm_ITSPlate(NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 408
+   在 LTN.CS.BLForm.BaseForm.MainForm.MSgCallback(Int32 lCommand, NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 366
+
+
+2025/9/23 15:13:51发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 201
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/9/23 15:48:22发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered. (D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForBaseDB' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 28' : Initialization of object failed : Cannot instantiate Type [LTN.CS.Core.BaseDao.BaseDataMapDaoFactory] using ctor [Void .ctor(System.String, Int32, Int32, System.Collections.Generic.IList`1[MyBatis.DataMapper.Configuration.Module.Module], System.Data.IsolationLevel)] : 'Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered.' ---> Spring.Util.FatalReflectionException: Cannot instantiate Type [LTN.CS.Core.BaseDao.BaseDataMapDaoFactory] using ctor [Void .ctor(System.String, Int32, Int32, System.Collections.Generic.IList`1[MyBatis.DataMapper.Configuration.Module.Module], System.Data.IsolationLevel)] : 'Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered.' ---> System.TypeLoadException: Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered.
+   在 MyBatis.Common.Contracts.Contract.ThrowAnException(String message) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Contracts\Contract.cs:行号 153
+   在 MyBatis.Common.Contracts.ContractMessage.When(String message) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Contracts\ContractMessage.cs:行号 68
+   在 MyBatis.Common.Utilities.TypesResolver.TypeResolver.ResolveType(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypesResolver\TypeResolver.cs:行号 173
+   在 MyBatis.Common.Utilities.TypesResolver.TypeResolver.Resolve(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypesResolver\TypeResolver.cs:行号 81
+   在 MyBatis.Common.Utilities.TypesResolver.CachedTypeResolver.Resolve(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypesResolver\CachedTypeResolver.cs:行号 107
+   在 MyBatis.Common.Utilities.TypeUtils.ResolveType(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypeUtils.cs:行号 71
+   在 MyBatis.DataMapper.TypeHandlers.TypeHandlerFactory.GetType(String className) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\TypeHandlers\TypeHandlerFactory.cs:行号 520
+   在 MyBatis.DataMapper.Configuration.Serializers.ResultMapDeSerializer.Deserialize(IConfiguration config, DataExchangeFactory dataExchangeFactory, WaitResultPropertyResolution waitResultPropertyResolution, WaitDiscriminatorResolution waitDiscriminatorResolution) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\Serializers\ResultMapDeSerializer.cs:行号 74
+   在 MyBatis.DataMapper.Configuration.DefaultModelBuilder.BuildResultMaps(IConfigurationStore store) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\ModelBuilder\BuildResultMaps.cs:行号 41
+   在 MyBatis.DataMapper.Configuration.DefaultModelBuilder.BuildModel(ConfigurationSetting configurationSetting, IConfigurationStore store) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\DefaultModelBuilder.cs:行号 204
+   在 MyBatis.DataMapper.Configuration.DefaultConfigurationEngine.BuildMapperFactory() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\DefaultConfigurationEngine.cs:行号 209
+   在 LTN.CS.Core.BaseDao.BaseDataMapDao..ctor(String resourceUri, IList`1 modules) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseDataMapDao.cs:行号 79
+   在 LTN.CS.Core.BaseDao.BaseDataMapDaoFactory.Init(Int32 initConn) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseSqlMapDaoFactory.cs:行号 96
+   在 LTN.CS.Core.BaseDao.BaseDataMapDaoFactory..ctor(String keyStr, Int32 maxConn, Int32 initConn, IList`1 list, IsolationLevel isolationLevel) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseSqlMapDaoFactory.cs:行号 77
+   在 _dynamic_LTN.CS.Core.BaseDao.BaseDataMapDaoFactory..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Util.ObjectUtils.InstantiateType(ConstructorInfo constructor, Object[] arguments)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Util.ObjectUtils.InstantiateType(ConstructorInfo constructor, Object[] arguments)
+   在 Spring.Objects.Factory.Support.SimpleInstantiationStrategy.Instantiate(RootObjectDefinition definition, String name, IObjectFactory factory, ConstructorInfo constructor, Object[] arguments)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 171
+
+
+2025/9/23 16:52:22发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered. (D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForBaseDB' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 28' : Initialization of object failed : Cannot instantiate Type [LTN.CS.Core.BaseDao.BaseDataMapDaoFactory] using ctor [Void .ctor(System.String, Int32, Int32, System.Collections.Generic.IList`1[MyBatis.DataMapper.Configuration.Module.Module], System.Data.IsolationLevel)] : 'Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered.' ---> Spring.Util.FatalReflectionException: Cannot instantiate Type [LTN.CS.Core.BaseDao.BaseDataMapDaoFactory] using ctor [Void .ctor(System.String, Int32, Int32, System.Collections.Generic.IList`1[MyBatis.DataMapper.Configuration.Module.Module], System.Data.IsolationLevel)] : 'Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered.' ---> System.TypeLoadException: Object reference should not be equal to null when resolving type name: SM_MATERIEL_LEVELTWO. Cause: A type alias for this type is not registered.
+   在 MyBatis.Common.Contracts.Contract.ThrowAnException(String message) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Contracts\Contract.cs:行号 153
+   在 MyBatis.Common.Contracts.ContractMessage.When(String message) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Contracts\ContractMessage.cs:行号 68
+   在 MyBatis.Common.Utilities.TypesResolver.TypeResolver.ResolveType(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypesResolver\TypeResolver.cs:行号 173
+   在 MyBatis.Common.Utilities.TypesResolver.TypeResolver.Resolve(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypesResolver\TypeResolver.cs:行号 81
+   在 MyBatis.Common.Utilities.TypesResolver.CachedTypeResolver.Resolve(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypesResolver\CachedTypeResolver.cs:行号 107
+   在 MyBatis.Common.Utilities.TypeUtils.ResolveType(String typeName) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Utilities\TypeUtils.cs:行号 71
+   在 MyBatis.DataMapper.TypeHandlers.TypeHandlerFactory.GetType(String className) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\TypeHandlers\TypeHandlerFactory.cs:行号 520
+   在 MyBatis.DataMapper.Configuration.Serializers.ResultMapDeSerializer.Deserialize(IConfiguration config, DataExchangeFactory dataExchangeFactory, WaitResultPropertyResolution waitResultPropertyResolution, WaitDiscriminatorResolution waitDiscriminatorResolution) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\Serializers\ResultMapDeSerializer.cs:行号 74
+   在 MyBatis.DataMapper.Configuration.DefaultModelBuilder.BuildResultMaps(IConfigurationStore store) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\ModelBuilder\BuildResultMaps.cs:行号 41
+   在 MyBatis.DataMapper.Configuration.DefaultModelBuilder.BuildModel(ConfigurationSetting configurationSetting, IConfigurationStore store) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\DefaultModelBuilder.cs:行号 204
+   在 MyBatis.DataMapper.Configuration.DefaultConfigurationEngine.BuildMapperFactory() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\DefaultConfigurationEngine.cs:行号 209
+   在 LTN.CS.Core.BaseDao.BaseDataMapDao..ctor(String resourceUri, IList`1 modules) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseDataMapDao.cs:行号 79
+   在 LTN.CS.Core.BaseDao.BaseDataMapDaoFactory.Init(Int32 initConn) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseSqlMapDaoFactory.cs:行号 96
+   在 LTN.CS.Core.BaseDao.BaseDataMapDaoFactory..ctor(String keyStr, Int32 maxConn, Int32 initConn, IList`1 list, IsolationLevel isolationLevel) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseSqlMapDaoFactory.cs:行号 77
+   在 _dynamic_LTN.CS.Core.BaseDao.BaseDataMapDaoFactory..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Util.ObjectUtils.InstantiateType(ConstructorInfo constructor, Object[] arguments)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Util.ObjectUtils.InstantiateType(ConstructorInfo constructor, Object[] arguments)
+   在 Spring.Objects.Factory.Support.SimpleInstantiationStrategy.Instantiate(RootObjectDefinition definition, String name, IObjectFactory factory, ConstructorInfo constructor, Object[] arguments)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 171
+
+
+2025/9/23 17:01:10发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 202
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/9/23 17:11:03发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 202
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/9/24 9:04:24发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': 根级别上的数据无效。 第 1 行，位置 40。 (D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectDefinitionStoreException: Line 1 in XML document from assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Module_BL.xml] is not well formed.  根级别上的数据无效。 第 1 行，位置 40。 ---> System.Xml.XmlException: 根级别上的数据无效。 第 1 行，位置 40。
+   在 System.Xml.XmlTextReaderImpl.Throw(Exception e)
+   在 System.Xml.XmlTextReaderImpl.Throw(String res, String arg)
+   在 System.Xml.XmlTextReaderImpl.ParseRootLevelWhitespace()
+   在 System.Xml.XmlTextReaderImpl.ParseDocumentContent()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XsdValidatingReader.Read()
+   在 System.Xml.XmlLoader.LoadDocSequence(XmlDocument parentDoc)
+   在 System.Xml.XmlLoader.Load(XmlDocument doc, XmlReader reader, Boolean preserveWhitespace)
+   在 System.Xml.XmlDocument.Load(XmlReader reader)
+   在 Spring.Util.ConfigXmlDocument.Load(XmlReader reader)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.DoLoadObjectDefinitions(Stream stream, IResource resource)
+   在 Spring.Objects.Factory.Xml.XmlObjectDefinitionReader.LoadObjectDefinitions(IResource resource)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String location)
+   在 Spring.Objects.Factory.Support.AbstractObjectDefinitionReader.LoadObjectDefinitions(String[] locations)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(XmlObjectDefinitionReader objectDefinitionReader)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.LoadObjectDefinitions(DefaultListableObjectFactory objectFactory)
+   在 Spring.Context.Support.AbstractXmlApplicationContext.RefreshObjectFactory()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 171
+
+
+2025/9/24 15:08:35发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.LEVELONE() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 2416
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 208
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/9/28 16:57:10发生系统异常。
+System.FormatException: 该字符串未被识别为有效的 DateTime。
+   在 System.DateTimeParse.ParseExact(String s, String format, DateTimeFormatInfo dtfi, DateTimeStyles style)
+   在 System.DateTime.ParseExact(String s, String format, IFormatProvider provider)
+   在 LTN.CS.BLForm.BaseForm.MainForm.DOOR_CARS_RECORD_FINISHED02025926() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 3664
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 209
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/9/30 14:02:17发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.DOOR_CARS_RECORD_FINISHED02025926() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 3710
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 209
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/10/9 16:25:21发生系统异常。
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LTN.CS.BLForm.BaseForm.MainForm.DOOR_CARS_RECORD_FINISHED02025926() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 3682
+   在 LTN.CS.BLForm.BaseForm.MainForm.OnLoad(EventArgs e) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 209
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ScrollableControl.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Form.WndProc(Message& m)
+   在 DevExpress.XtraEditors.XtraForm.WndProc(Message& msg)
+   在 DevExpress.XtraBars.Ribbon.RibbonForm.WndProc(Message& msg)
+   在 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   在 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+
+2025/10/22 15:16:19发生系统异常。
+System.Configuration.ConfigurationErrorsException: Error creating context 'spring.root': Object reference should not be equal to null when getting stream from assembly resource with name = [Maps.NEWIM_ErpMaterielInfoHis.xml] from assembly [LTN.CS.BLEntities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]. Uri specified is assembly://LTN.CS.BLEntities/Maps/NEWIM_ErpMaterielInfoHis.xml iBATIS.Net Uri syntax is 'assembly://assemblyName/namespace/resourceName'. (D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\LTN.CS.Entrance.exe.Config line 25) ---> Spring.Objects.Factory.ObjectCreationException: Error creating object with name 'BaseDataMapDaoFactoryForBaseDB' defined in 'assembly [LTN.CS.Resource, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null], resource [LTN.CS.Resource.SpringConfig.Main.xml] line 28' : Initialization of object failed : Cannot instantiate Type [LTN.CS.Core.BaseDao.BaseDataMapDaoFactory] using ctor [Void .ctor(System.String, Int32, Int32, System.Collections.Generic.IList`1[MyBatis.DataMapper.Configuration.Module.Module], System.Data.IsolationLevel)] : 'Object reference should not be equal to null when getting stream from assembly resource with name = [Maps.NEWIM_ErpMaterielInfoHis.xml] from assembly [LTN.CS.BLEntities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]. Uri specified is assembly://LTN.CS.BLEntities/Maps/NEWIM_ErpMaterielInfoHis.xml iBATIS.Net Uri syntax is 'assembly://assemblyName/namespace/resourceName'.' ---> Spring.Util.FatalReflectionException: Cannot instantiate Type [LTN.CS.Core.BaseDao.BaseDataMapDaoFactory] using ctor [Void .ctor(System.String, Int32, Int32, System.Collections.Generic.IList`1[MyBatis.DataMapper.Configuration.Module.Module], System.Data.IsolationLevel)] : 'Object reference should not be equal to null when getting stream from assembly resource with name = [Maps.NEWIM_ErpMaterielInfoHis.xml] from assembly [LTN.CS.BLEntities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]. Uri specified is assembly://LTN.CS.BLEntities/Maps/NEWIM_ErpMaterielInfoHis.xml iBATIS.Net Uri syntax is 'assembly://assemblyName/namespace/resourceName'.' ---> MyBatis.Common.Exceptions.ResourceException: Object reference should not be equal to null when getting stream from assembly resource with name = [Maps.NEWIM_ErpMaterielInfoHis.xml] from assembly [LTN.CS.BLEntities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]. Uri specified is assembly://LTN.CS.BLEntities/Maps/NEWIM_ErpMaterielInfoHis.xml iBATIS.Net Uri syntax is 'assembly://assemblyName/namespace/resourceName'.
+   在 MyBatis.Common.Contracts.Contract.ThrowAnException(String message) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Contracts\Contract.cs:行号 153
+   在 MyBatis.Common.Contracts.ContractMessage.When(String message) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Contracts\ContractMessage.cs:行号 68
+   在 MyBatis.Common.Resources.AssemblyResource.get_Stream() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\Resources\AssemblyResource.cs:行号 178
+   在 MyBatis.DataMapper.Configuration.Interpreters.Config.Xml.Processor.XmlConfigProcessor.ProcessSqlMapElement(Tag element, IConfigurationStore configurationStore) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\Interpreters\Config\Xml\Processor\Handlers\ProcessSqlMapElement.cs:行号 66
+   在 MyBatis.DataMapper.Configuration.Interpreters.Config.Xml.Processor.BaseXmlProcessor.Process(XmlTextReader reader, IConfigurationStore configurationStore) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\Interpreters\Config\Xml\Processor\BaseXmlProcessor.cs:行号 96
+   在 MyBatis.DataMapper.Configuration.Interpreters.Config.Xml.XmlConfigurationInterpreter.ProcessResource(IConfigurationStore configurationStore) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\Interpreters\Config\Xml\XmlConfigurationInterpreter.cs:行号 111
+   在 MyBatis.DataMapper.Configuration.DefaultConfigurationEngine.BuildMapperFactory() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.DataMapper\Configuration\DefaultConfigurationEngine.cs:行号 158
+   在 LTN.CS.Core.BaseDao.BaseDataMapDao..ctor(String resourceUri, IList`1 modules) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseDataMapDao.cs:行号 79
+   在 LTN.CS.Core.BaseDao.BaseDataMapDaoFactory.Init(Int32 initConn) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseSqlMapDaoFactory.cs:行号 96
+   在 LTN.CS.Core.BaseDao.BaseDataMapDaoFactory..ctor(String keyStr, Int32 maxConn, Int32 initConn, IList`1 list, IsolationLevel isolationLevel) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\BaseDao\BaseSqlMapDaoFactory.cs:行号 77
+   在 _dynamic_LTN.CS.Core.BaseDao.BaseDataMapDaoFactory..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Util.ObjectUtils.InstantiateType(ConstructorInfo constructor, Object[] arguments)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Util.ObjectUtils.InstantiateType(ConstructorInfo constructor, Object[] arguments)
+   在 Spring.Objects.Factory.Support.SimpleInstantiationStrategy.Instantiate(RootObjectDefinition definition, String name, IObjectFactory factory, ConstructorInfo constructor, Object[] arguments)
+   在 Spring.Objects.Factory.Support.ConstructorResolver.AutowireConstructor(String objectName, RootObjectDefinition rod, ConstructorInfo[] chosenCtors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.AutowireConstructor(String name, RootObjectDefinition definition, ConstructorInfo[] ctors, Object[] explicitArgs)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.CreateObjectInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Spring.Objects.Factory.Support.AbstractAutowireCapableObjectFactory.InstantiateObject(String name, RootObjectDefinition definition, Object[] arguments, Boolean allowEagerCaching, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.CreateAndCacheSingletonInstance(String objectName, RootObjectDefinition objectDefinition, Object[] arguments)
+   在 Spring.Objects.Factory.Support.AbstractObjectFactory.GetObjectInternal(String name, Type requiredType, Object[] arguments, Boolean suppressConfigure)
+   在 Spring.Objects.Factory.Support.DefaultListableObjectFactory.PreInstantiateSingletons()
+   在 Spring.Context.Support.AbstractApplicationContext.Refresh()
+   在 Spring.Context.Support.XmlApplicationContext..ctor(XmlApplicationContextArgs args)
+   在 _dynamic_Spring.Context.Support.XmlApplicationContext..ctor(Object[] )
+   在 Spring.Reflection.Dynamic.SafeConstructor.Invoke(Object[] arguments)
+   在 Spring.Context.Support.ContextHandler.RootContextInstantiator.InvokeContextConstructor(ConstructorInfo ctor)
+   在 Spring.Context.Support.ContextHandler.ContextInstantiator.InstantiateContext()
+   在 Spring.Context.Support.ContextHandler.InstantiateContext(IApplicationContext parentContext, Object configContext, String contextName, Type contextType, Boolean caseSensitive, IList`1 resources)
+   在 Spring.Context.Support.ContextHandler.Create(Object parent, Object configContext, XmlNode section)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 LTN.CS.Core.Helper.MySpringHelper.GetObject[T](String name) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\Helper\MySpringHelper.cs:行号 143
+   在 LTN.CS.Entrance.Program.StartApp(String downloadPath) 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 103
+   在 LTN.CS.Entrance.Program.Main() 位置 D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\Program.cs:行号 171
+
+
+2026/3/27 14:20:56发生系统异常。
+System.InvalidOperationException: 可为空的对象必须具有一个值。
+   在 System.ThrowHelper.ThrowInvalidOperationException(ExceptionResource resource)
+   在 System.Nullable`1.get_Value()
+   在 LTN.CS.BLForm.BaseForm.MainForm.CaptureCarTempPhoto_New(NET_ITS_PLATE_RESULT struAlarmInfoV30, String plateNumber, String Channel) 位置 D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 3092
+   在 LTN.CS.BLForm.BaseForm.MainForm.ProcessCommAlarm_ITSPlate(NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 494
+   在 LTN.CS.BLForm.BaseForm.MainForm.MSgCallback(Int32 lCommand, NET_DVR_ALARMER& pAlarmer, IntPtr pAlarmInfo, UInt32 dwBufLen, IntPtr pUser) 位置 D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.BLForm\BaseForm\MainForm.cs:行号 451
+
+

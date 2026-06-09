@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<objects xmlns="http://www.springframework.net"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.springframework.net http://www.springframework.net/schema/objects/spring-objects-1.3.xsd
+          http://www.springframework.net http://www.springframework.net/schema/aop/spring-aop-1.1.xsd
+         ">
+	<!-- ***********************  Dao配置 -bgin***************************-->
+	<!-- 用户-->
+
+
+	<!-- ***********************  Dao配置 -end***************************-->
+
+	<!-- ***********************  Service配置 -bgin***************************-->
+	<!-- 用户-->
+	<!-- 主画面-->
+	<object id="MainForm" type="LTN.CS.BLForm.BaseForm.MainForm,LTN.CS.BLForm"  singleton="true"  >
+		<property name="DEVICE_Service" ref="DOOR_DISCERN_DEVICE_Service"></property>
+		<property name="INRECORD_Service" ref="DOOR_CARS_INRECORD_Service"></property>
+		<property name="OUTRECORD_Service" ref="DOOR_CARS_OUTRECORD_Service"></property>
+		<property name="AreaService" ref="DOOR_AREA_MSG_Service"></property>
+		<property name="MANAGE_Service" ref="DOOR_BASE_MANAGE_Service"></property>
+		<property name="RECORD_FINISHED_Service" ref="DOOR_CARS_RECORD_FINISHED_Service"></property>
+		<property name="RECORD_UNFINISHED_Service" ref="DOOR_CARS_RECORD_UNFINISHED_Service"></property>
+		<property name="AUTHORIZATION_MAIN_Service" ref="CAR_AUTHORIZATION_MAIN_Service"></property>
+		<property name="CarBase_Service" ref="CAR_BASE_MANAGE_Service"></property>
+		<property name="Bill_Cars_Service" ref="PM_Bill_Cars_Service"></property>
+		<property name="MATERIELLEVELONE_Service" ref="SM_MATERIEL_LEVELONE_Service"></property>
+		<property name="MATERIELLEVELTWO_Service" ref="SM_MATERIEL_LEVELTWO_Service"></property>
+		<property name="ErpMaterielInfoHis_Service" ref="NEWIM_ErpMaterielInfoHis_Service"></property>
+		<property name="CARRESULT_Service" ref="DOOR_CARRESULT_Service"></property>
+		<property name="DETAIL_Service" ref="CAR_AUTHORIZATION_DETAIL_Service"></property>
+		<property name="ExceptionInfoService" ref="CM_CarExceptionInfo_Service"></property>
+		<property name="WZCarsInfo_Service" ref="CM_WZCarsInfo_Service"></property>
+
+		<property name="blackService" ref="BLACK_LIST_Service"></property>
+		<property name="openInfo_Service" ref="DOOR_OpenInfo_Service"></property>
+
+
+		<property name="materielService" ref="SM_MaterielInfo_Service"></property>
+		<property name="EmsionInfoService" ref="Door_CarEmsionInfoService"></property>
+		<property name="origialService" ref="CAR_DISPATCH_ORIGINAL_Service"></property>
+		<property name="msgPoolService" ref="DRIVER_MSG_POOL_Service"></property>
+		<property name="pondBillService" ref="PM_Pond_Bill_Cars_Service"></property>
+		<property name="showInfoService" ref="DOOR_SHOWINFO_Service"></property>
+		<property name="BUSINESSInfoService" ref="CM_BASIC_BUSINESS_Service"></property>
+	</object>
+
+
+	<!-- ***********************  ReUI配置 -bgin***************************-->
+	<object id="BM_User_Form_ReUI" type="LTN.CS.BaseForm.BM.ReQuery.BM_User_Form_ReUI, LTN.CS.BaseForm" lazy-init="true">
+	</object>
+	<object id="BM_Service_Form_ReUI" type="LTN.CS.BaseForm.BM.ReQuery.BM_Service_Form_ReUI, LTN.CS.BaseForm" lazy-init="true">
+	</object>
+
+</objects>

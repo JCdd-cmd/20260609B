@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_CARS_INRECORD"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_CARS_INRECORD" class="DOOR_CARS_INRECORD">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="AREA_ID" column="AREA_ID" dbType="VarChar"/>
+			<result property="AUTHORIZATION_ID" column="AUTHORIZATION_ID" dbType="VarChar"/>
+			<result property="CARS_NO" column="CARS_NO" dbType="VarChar"  nullValue="-1"/>
+			<result property="IN_CARS_DETAILTYPE" column="IN_CARS_DETAILTYPE" dbType="VarChar"/>
+			<result property="IN_RECORD_STATUS" column="IN_RECORD_STATUS" dbType="VarChar"/>
+			<result property="IN_CONTROLLER_ID" column="IN_CONTROLLER_ID" dbType="Varchar"  nullValue="-1"/>
+			<result property="IN_CHANNEL_NO" column="IN_CHANNEL_NO" dbType="Varchar"  nullValue="-1"/>
+			<result property="IN_CHANNEL_NAME" column="IN_CHANNEL_NAME" dbType="VarChar"/>
+			<result property="IN_TIME" column="IN_TIME" />
+			<result property="IN_MEDIUM" column="IN_MEDIUM" dbType="int"/>
+			<result property="IN_CARS_NO" column="IN_CARS_NO" dbType="int"/>
+			<result property="IN_CARS_PLATECOLOR" column="IN_CARS_PLATECOLOR" dbType="VarChar"/>
+			<result property="IN_CARS_PICPATH" column="IN_CARS_PICPATH" dbType="VarChar"/>
+			<result property="INTISACTIVE" column="INTISACTIVE" dbType="int"/>
+			<result property="INTISDELETE" column="INTISDELETE" dbType="int"/>
+			<result property="CREATEUSERID" column="CREATEUSERID" dbType="VarChar"/>
+			<result property="CREATEDATETIME" column="CREATEDATETIME" />
+			<result property="UPDATEUSERID" column="UPDATEUSERID" />
+			<result property="UPDATEDATETIME" column="UPDATEDATETIME" />
+			<result property="COMPANYID" column="COMPANY_ID" />
+			<result property="MATERIAL" column="MATERIAL" />
+			<result property="ISMATCH" column="ISMATCH" />
+
+			<result property="MG_NO" column="MG_NO" />
+			<result property="DZ_NO" column="DZ_NO" />
+ 
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<!--新增入厂记录-->
+		<insert id="DOOR_CARS_INRECORD.Insert" parameterClass="DOOR_CARS_INRECORD">
+			<selectKey property="ID" type="pre" resultClass="int">
+				select  DOOR_CARS_INRECORD_ID.NEXTVAL as ID from dual
+			</selectKey>
+			INSERT INTO DOOR_CARS_INRECORD (
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, IN_CARS_DETAILTYPE
+			, IN_RECORD_STATUS
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			, IN_TIME
+			,IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			,IN_CARS_PICPATHNEW
+			,MATERIAL
+			,ISMATCH
+			,MG_NO
+			,DZ_NO
+			) VALUES (
+			#ID#
+			,#AREA_ID#
+			,#AUTHORIZATION_ID#
+			,#CARS_NO#
+			,#IN_CARS_DETAILTYPE#
+			,#IN_RECORD_STATUS#
+			,#IN_CONTROLLER_ID#
+			,#IN_CHANNEL_NO#
+			,#IN_CHANNEL_NAME#
+			,SYSDATE
+			,#IN_MEDIUM#
+			,#IN_CARS_NO#
+			,#IN_CARS_PLATECOLOR#
+			,#IN_CARS_PICPATH#
+			,#INTISACTIVE#
+			,#INTISDELETE#
+			,#CREATEUSERID#
+			,SYSDATE
+			,#UPDATEUSERID#
+			,SYSDATE
+			,#COMPANYID#
+			,#IN_CARS_PICPATHNEW#
+			,#MATERIAL#
+			,#ISMATCH#
+			,#MG_NO#
+			,#DZ_NO#
+			)
+		</insert>
+
+
+		<select id="DOOR_CARS_INRECORD.QueryByCarNo" resultMap="Select_DOOR_CARS_INRECORD" parameterClass="string">
+			SELECT
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, IN_CARS_DETAILTYPE
+			, IN_RECORD_STATUS
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			, IN_TIME
+			,IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			，IN_CARS_PICPATHNEW
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			,MATERIAL
+			,ISMATCH
+			,MG_NO
+			,DZ_NO
+			FROM
+			(select * from  DOOR_CARS_INRECORD where  CARS_NO=#value# order by in_time desc )
+			where rownum =1
+		</select>
+
+
+
+		<select id="DOOR_CARS_INRECORD.SelectTopByCarNo" resultMap="Select_DOOR_CARS_INRECORD" parameterClass="string">
+			SELECT
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, IN_CARS_DETAILTYPE
+			, IN_RECORD_STATUS
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			, IN_TIME
+			,IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			, IN_CARS_PICPATHNEW
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			,MATERIAL
+			,ISMATCH
+			,MG_NO
+			,DZ_NO
+			FROM
+			(select * from  DOOR_CARS_INRECORD where  CARS_NO like '%$value$%' order by in_time desc )
+			where rownum =1
+		</select>
+
+		<select id="DOOR_CARS_INRECORD.SelectTopInRecord" resultMap="Select_DOOR_CARS_INRECORD" parameterClass="CarQueryCondition">
+			SELECT
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, IN_CARS_DETAILTYPE
+			, IN_RECORD_STATUS
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			, IN_TIME
+			,IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			，IN_CARS_PICPATHNEW
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			，MATERIAL
+			,ISMATCH
+			,MG_NO
+			,DZ_NO
+			FROM (select * from DOOR_CARS_INRECORD
+			where 1=1
+			<isNotEmpty property="DoorName"> and  IN_CHANNEL_NAME =#DoorName# </isNotEmpty>
+			order by IN_TIME DESC
+			)
+			where rownum =1
+		</select>
+
+		<select id="DOOR_CARS_INRECORD.SelectTopInRecord" resultMap="Select_DOOR_CARS_INRECORD" parameterClass="CarQueryCondition">
+			SELECT
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, IN_CARS_DETAILTYPE
+			, IN_RECORD_STATUS
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			, IN_TIME
+			,IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			，IN_CARS_PICPATHNEW
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			，UPLoadFlag
+			，MATERIAL
+			,ISMATCH
+			,MG_NO
+			,DZ_NO
+			FROM (select * from DOOR_CARS_INRECORD
+			where 1=1
+			<isNotEmpty property="DoorName"> and  IN_CHANNEL_NAME =#DoorName# </isNotEmpty>
+			order by IN_TIME DESC
+			)
+			where rownum =1
+		</select>
+
+		<select id="DOOR_CARS_INRECORD.SelectById" resultMap="Select_DOOR_CARS_INRECORD" parameterClass="QueryParamsCondition">
+			SELECT
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, IN_CARS_DETAILTYPE
+			, IN_RECORD_STATUS
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			, IN_TIME
+			,IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			，IN_CARS_PICPATHNEW
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			，UPLoadFlag
+			，MATERIAL
+			,ISMATCH
+			,MG_NO
+			,DZ_NO
+			FROM DOOR_CARS_INRECORD
+			where AUTHORIZATION_ID = #Id# AND IN_TIME BETWEEN TO_DATE(#InTime#, 'YYYY-MM-DD HH24:MI:SS')
+			AND TO_DATE(#OutTime#, 'YYYY-MM-DD HH24:MI:SS')
+		</select>
+
+
+
+		<select id="DOOR_CARS_INRECORD.SelectByIdAndData" resultMap="Select_DOOR_CARS_INRECORD" parameterClass="QueryParamsCondition">
+			SELECT
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, IN_CARS_DETAILTYPE
+			, IN_RECORD_STATUS
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			, IN_TIME
+			,IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			，IN_CARS_PICPATHNEW
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			，UPLoadFlag
+			，MATERIAL
+			,ISMATCH
+			,MG_NO
+			,DZ_NO
+			FROM DOOR_CARS_INRECORD
+			where CARS_NO = #Id# AND IN_TIME = TO_DATE(#InTime#, 'YYYY-MM-DD HH24:MI:SS')
+			
+		</select>
+	</statements>
+
+
+
+</sqlMap>

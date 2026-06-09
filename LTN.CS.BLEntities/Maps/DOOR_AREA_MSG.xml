@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_AREA_MSG"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_AREA_MSG" class="DOOR_AREA_MSG">
+			<result property="Id" column="ID" dbType="Int"/>
+			<result property="AREA_NO" column="AREA_NO" dbType="VarChar"/>
+			<result property="AREA_NAME" column="AREA_NAME" dbType="VarChar"/>
+			<result property="AREA_DESC" column="AREA_DESC" dbType="VarChar"  nullValue="-1"/>
+			<result property="INTISACTIVE" column="INTISACTIVE" dbType="int"/>
+			<result property="INTISDELETE" column="INTISDELETE" dbType="int"/>
+			<result property="CREATEUSERID" column="CREATEUSERID" dbType="Varchar"  nullValue="-1"/>
+			<result property="UPDATEUSERID" column="UPDATEUSERID" dbType="Varchar"  nullValue="-1"/>
+			<result property="COMPANYID" column="COMPANYID" dbType="VarChar"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<select id="DOOR_AREA_MSG.QueryForList" resultMap="Select_DOOR_AREA_MSG">
+			SELECT
+			a.ID
+			, a.AREA_NO
+			, a.AREA_DESC
+			,a.AREA_NAME
+			, a.INTISACTIVE
+			, a.INTISDELETE
+			, a.CREATEUSERID
+			, a.UPDATEUSERID
+			, a.COMPANYID
+			FROM DOOR_AREA_MSG a
+			<![CDATA[WHERE ROWNUM <= 3 order by a.ID desc ]]>
+		</select>
+
+
+		<select id="DOOR_AREA_MSG.QueryByAreaId" resultMap="Select_DOOR_AREA_MSG" parameterClass="string">
+			SELECT
+			a.ID
+			, a.AREA_NO
+			, a.AREA_DESC
+			, a.AREA_NAME
+			, a.INTISACTIVE
+			, a.INTISDELETE
+			, a.CREATEUSERID
+			, a.UPDATEUSERID
+			, a.COMPANYID
+			FROM DOOR_AREA_MSG a
+			where a.ID=#value#
+		</select>
+	</statements>
+
+
+
+</sqlMap>

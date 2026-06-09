@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_CARS_OUTRECORD"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_CARS_OUTRECORD" class="DOOR_CARS_OUTRECORD">
+			<result property="ID" column="ID"  />
+			<result property="CARS_NO" column="CARS_NO"/>
+			<result property="OUT_CHANNEL_NAME" column="OUT_CHANNEL_NAME"/>
+			<result property="OUT_TIME" column="OUT_TIME" />
+			<result property="OUT_CARS_NO" column="OUT_CARS_NO"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<!--新增入厂记录-->
+		<insert id="DOOR_CARS_OUTRECORD.Insert" parameterClass="DOOR_CARS_OUTRECORD">
+			<selectKey property="ID" type="pre" resultClass="int">
+				select  DOOR_CARS_OUTRECORD_ID.NEXTVAL as ID from dual
+			</selectKey>
+			INSERT INTO DOOR_CARS_OUTRECORD (
+			ID
+			, AREA_ID
+			, AUTHORIZATION_ID
+			,CARS_NO
+			, OUT_CARS_DETAILTYPE
+			, OUT_RECORD_STATUS
+			, OUT_CONTROLLER_ID
+			, OUT_CHANNEL_NO
+			, OUT_CHANNEL_NAME
+			, OUT_TIME
+			,OUT_MEDIUM
+			, OUT_CARS_NO
+			, OUT_CARS_PLATECOLOR
+			, OUT_CARS_PICPATH
+			, INTISACTIVE
+			, INTISDELETE
+			, CREATEUSERID
+			,CREATEDATETIME
+			, UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANY_ID
+			,OUT_CARS_PICPATHNEW
+			,MG_NO
+			,DZ_NO
+			,MATERIAL
+			) VALUES (
+			#ID#
+			,#AREA_ID#
+			,#AUTHORIZATION_ID#
+			,#CARS_NO#
+			,#OUT_CARS_DETAILTYPE#
+			,#OUT_RECORD_STATUS#
+			,#OUT_CONTROLLER_ID#
+			,#OUT_CHANNEL_NO#
+			,#OUT_CHANNEL_NAME#
+			,SYSDATE
+			,#OUT_MEDIUM#
+			,#OUT_CARS_NO#
+			,#OUT_CARS_PLATECOLOR#
+			,#OUT_CARS_PICPATH#
+			,#INTISACTIVE#
+			,#INTISDELETE#
+			,#CREATEUSERID#
+			,SYSDATE
+			,#UPDATEUSERID#
+			,SYSDATE
+			,#COMPANYID#
+			,#OUT_CARS_PICPATHNEW#
+			,#MG_NO#
+			,#DZ_NO#
+			,#MATERIAL#
+			)
+		</insert>
+
+
+		<select id="DOOR_CARS_OUTRECORD.SelectOutRecordTopByCondition" resultMap="Select_DOOR_CARS_OUTRECORD" parameterClass="CarQueryCondition">
+			SELECT
+			ID
+			,CARS_NO
+			,OUT_CHANNEL_NAME
+			,OUT_TIME
+			,OUT_CARS_NO
+			FROM (select  ID
+			,CARS_NO
+			,OUT_CHANNEL_NAME
+			,OUT_TIME
+			,OUT_CARS_NO from DOOR_CARS_OUTRECORD
+			where 1=1
+			<isNotEmpty property="CarNo"> and  CARS_NO like '%$CarNo$%' </isNotEmpty>
+			<isNotEmpty property="DoorName"> and  OUT_CHANNEL_NAME like '%$DoorName$%'</isNotEmpty>
+			order by OUT_TIME DESC
+			)
+			where rownum =1
+		</select>
+	</statements>
+
+
+
+</sqlMap>

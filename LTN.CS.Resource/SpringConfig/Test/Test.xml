@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<objects xmlns="http://www.springframework.net"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.springframework.net http://www.springframework.net/schema/objects/spring-objects-1.3.xsd
+          http://www.springframework.net http://www.springframework.net/schema/aop/spring-aop-1.1.xsd
+         ">
+  <object name="TestAccountDao"
+         type="LTN.CS.TestEntrance.Common.TestAccountDao, LTN.CS.TestEntrance" parent="BaseDaoForTestDB" singleton="false" >
+  </object>
+  <object name="TestAccountService"
+    type="LTN.CS.TestEntrance.Common.TestAccountService, LTN.CS.TestEntrance" singleton="false">
+    <property name="MainDao" ref="TestAccountDao" />
+    <property name="UserDao" ref="BM_UserDao" />
+  </object>
+  <object name="TestForm"
+    type="LTN.CS.TestEntrance.Common.TestForm, LTN.CS.TestEntrance" singleton="false" >
+    <property name="Service" ref="TestAccountService" />
+  </object>
+</objects>

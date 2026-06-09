@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<objects xmlns="http://www.springframework.net"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.springframework.net http://www.springframework.net/schema/objects/spring-objects-1.3.xsd
+          http://www.springframework.net http://www.springframework.net/schema/aop/spring-aop-1.1.xsd
+         ">
+
+	<!-- **********************  数据库连接工厂-begin   **********************  -->
+	<!-- BaseDataMapDaoFactoryForDBMain Spring 数据库连接工厂 -->
+	<object id="BaseDataMapDaoFactoryForDBMain" type="LTN.CS.Core.BaseDao.BaseDataMapDaoFactory,LTN.CS.Core" singleton="true"  >
+		<!-- keyStr Spring 资源文件中配置的MyBatis的URI -->
+		<constructor-arg  name="keyStr" value="sqlMapMain_FilePath"></constructor-arg>
+		<!-- maxConn 最大连接数 -->
+		<constructor-arg  name="maxConn"  value="50"></constructor-arg>
+		<!-- initConn 初始化连接数 -->
+		<constructor-arg  name="initConn"  value="20"></constructor-arg>
+		<!-- MyBatis的别名配置,配置后XML中无需再注册别名 -->
+		<constructor-arg  name="list"  >
+			<list>
+				<ref object="AliasModule"/>
+			</list>
+		</constructor-arg>
+		<!--  MyBatis的默认事务级别 ReadUncommitted ReadCommitted RepeatableRead  Serializable   -->
+		<constructor-arg  name="isolationLevel"  value="ReadCommitted"></constructor-arg>
+	</object>
+
+	<!-- BaseDataMapDaoFactoryForBaseDB Spring 数据库连接工厂 -->
+	<object id="BaseDataMapDaoFactoryForBaseDB" type="LTN.CS.Core.BaseDao.BaseDataMapDaoFactory,LTN.CS.Core" singleton="true"  >
+		<!-- keyStr Spring 资源文件中配置的MyBatis的URI -->
+		<constructor-arg  name="keyStr" value="sqlMapBaseDB_FilePath"></constructor-arg>
+		<!-- maxConn 最大连接数 -->
+		<constructor-arg  name="maxConn"  value="50"></constructor-arg>
+		<!-- initConn 初始化连接数 -->
+		<constructor-arg  name="initConn"  value="20"></constructor-arg>
+		<!-- MyBatis的别名配置,配置后XML中无需再注册别名 -->
+		<constructor-arg  name="list"  >
+			<list>
+				<!--<ref object="BaseEntityModule"/>-->
+				<ref object="BLEntityModule"/>
+			</list>
+		</constructor-arg>
+		<!--  MyBatis的默认事务级别 ReadUncommitted ReadCommitted RepeatableRead  Serializable   -->
+		<constructor-arg  name="isolationLevel"  value="ReadCommitted"></constructor-arg>
+	</object>
+
+	<!-- 配置计量数据库链接 -->
+	<object id="BaseDataMapDaoFactoryForNGMORA" type="LTN.CS.Core.BaseDao.BaseDataMapDaoFactory,LTN.CS.Core" singleton="true"  >
+		<!-- keyStr Spring 资源文件中配置的MyBatis的URI -->
+		<constructor-arg  name="keyStr" value="sqlMapORA_FilePath"></constructor-arg>
+		<!-- maxConn 最大连接数 -->
+		<constructor-arg  name="maxConn"  value="6"></constructor-arg>
+		<!-- initConn 初始化连接数 -->
+		<constructor-arg  name="initConn"  value="2"></constructor-arg>
+		<!-- MyBatis的别名配置,配置后XML中无需再注册别名 -->
+		<constructor-arg  name="list"  >
+			<list>
+				<ref object="BLEntityModule"/>
+			</list>
+		</constructor-arg>
+		<!--  MyBatis的默认事务级别 ReadUncommitted ReadCommitted RepeatableRead  Serializable   -->
+		<constructor-arg  name="isolationLevel"  value="ReadCommitted"></constructor-arg>
+	</object>
+
+	<!-- **********************  数据库连接工厂-end   **********************  -->
+
+	<!-- **********************  Dao抽象类配置-begin **********************-->
+	<object id="BaseDaoForTestDB" type="LTN.CS.Core.BaseDao.BaseDaoImp,LTN.CS.Core"  abstract="true" >
+		<property name="BasedaoFactory" ref="BaseDataMapDaoFactoryForDBMain" />
+	</object>
+
+	<object id="BaseDaoForBaseDB" type="LTN.CS.Core.BaseDao.BaseDaoImp,LTN.CS.Core"  abstract="true" >
+		<property name="BasedaoFactory" ref="BaseDataMapDaoFactoryForBaseDB" />
+	</object>
+
+	<object id="BaseDaoForORADB" type="LTN.CS.Core.BaseDao.BaseDaoImp,LTN.CS.Core"  abstract="true" >
+		<property name="BasedaoFactory" ref="BaseDataMapDaoFactoryForNGMORA" />
+	</object>
+	<!-- **********************  Dao抽象类配置-end **********************-->
+
+
+	<!-- **********************  别名注册类-begin **********************-->
+	<object id="AliasModule" type="LTN.CS.BLEntities.Domain.AliasModule,LTN.CS.BLEntities" singleton="true" >
+	</object>
+	<!--<object id="BaseEntityModule" type="LTN.CS.BaseEntities.BaseEntityModule,LTN.CS.BaseEntities" singleton="true" >
+  </object>-->
+	<object id="BLEntityModule" type="LTN.CS.BLEntities.BLEntityModule,LTN.CS.BLEntities" singleton="true" >
+	</object>
+	<!-- **********************  别名注册类-end **********************-->
+
+
+	<!-- **********************  事务切面 -begin   **********************  -->
+	<!-- 处理异常并将异常转换为自定义错误-->
+	<object id="DataMapDaoAroundAdvice" type="LTN.CS.Core.Aspects.DataMapDaoAroundAdvice, LTN.CS.Core">
+		<!--<property name="LogWriteService" ref="BM_Advice_LogService"/>-->
+	</object>
+	<!-- 开启事务切面-->
+	<object id="DataMapDaoBeforeAdvice" type="LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice, LTN.CS.Core"/>
+	<!-- 关闭事务切面-->
+	<object id="DataMapDaoAfterAdvice" type="LTN.CS.Core.Aspects.DataMapDaoAfterAdvice, LTN.CS.Core"/>
+	<!-- 异常回滚事务切面-->
+	<object id="DataMapDaoThrowAdvice" type="LTN.CS.Core.Aspects.DataMapDaoThrowAdvice, LTN.CS.Core"/>
+
+	<!-- 切面代理:DataMapDaoAroundAdvice -->
+	<object id="DataMapDaoAroundAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop">
+		<property name="Advice" ref="DataMapDaoAroundAdvice"/>
+		<property name="Attribute"
+                  value="LTN.CS.Core.BaseDao.ServicesTransactionAttribute, LTN.CS.Core" />
+		<property name="Order" value="1"/>
+	</object>
+
+	<!-- 切面代理:DataMapDaoBeforeAdvice -->
+	<object id="DataMapDaoBeforeAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop">
+		<property name="Advice" ref="DataMapDaoBeforeAdvice"/>
+		<property name="Attribute"
+                  value="LTN.CS.Core.BaseDao.ServicesTransactionAttribute, LTN.CS.Core" />
+	</object>
+
+	<!-- 切面代理:DataMapDaoAfterAdvice -->
+	<object id="DataMapDaoAfterAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop">
+		<property name="Advice" ref="DataMapDaoAfterAdvice"/>
+		<property name="Attribute"
+				  value="LTN.CS.Core.BaseDao.ServicesTransactionAttribute, LTN.CS.Core" />
+	</object>
+
+	<!-- 切面代理:DataMapDaoThrowAdvice -->
+	<object id="DataMapDaoThrowAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop">
+		<property name="Advice" ref="DataMapDaoThrowAdvice"/>
+		<property name="Attribute"
+				  value="LTN.CS.Core.BaseDao.ServicesTransactionAttribute, LTN.CS.Core" />
+	</object>
+
+	<!-- 切面代理工厂:事务管理切面 -->
+	<object id="DataMapDaoProxyFactoryObject" type="Spring.Aop.Framework.AutoProxy.AttributeAutoProxyCreator,Spring.Aop" >
+		<property name="AttributeTypes">
+			<list>
+				<value>LTN.CS.Core.BaseDao.ServicesAttribute, LTN.CS.Core</value>
+
+			</list>
+		</property>
+		<property name="InterceptorNames">
+			<list>
+				<value>DataMapDaoAroundAdvisor</value>
+				<value>DataMapDaoBeforeAdvisor</value>
+				<value>DataMapDaoAfterAdvisor</value>
+				<value>DataMapDaoThrowAdvisor</value>
+
+			</list>
+		</property>
+	</object>
+	<!-- **********************  事务切面-end   **********************  -->
+
+	<!-- **********************  日志切面-end   **********************  -->
+	<!-- 处理异常并将异常转换为自定义错误-->
+	<!--<object id="LogAroundAdvice" type="LTN.CS.Base.AdviceLog.LogAroundAdvice, LTN.CS.Base">
+    <property name="LogWriteService" ref="BM_Advice_LogService"/>
+  </object>
+  
+  -->
+	<!-- 切面代理:DataMapDaoAroundAdvice -->
+	<!--
+  <object id="LogAroundAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop" >
+    <property name="Advice" ref="LogAroundAdvice"/>
+    <property name="Attribute"
+              value="LTN.CS.Base.AdviceLog.LogPointAttribute, LTN.CS.Base" />
+  </object>-->
+
+	<!--<object id="LogBeforeAdvice" type="LTN.CS.Base.AdviceLog.LogBeforeAdvice, LTN.CS.Base">
+    <property name="LogWriteService" ref="BM_Advice_LogService"/>
+  </object>
+  
+  -->
+	<!-- 切面代理:DataMapDaoAroundAdvice -->
+	<!--
+  <object id="LogBeforeAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop" >
+    <property name="Advice" ref="LogBeforeAdvice"/>
+    <property name="Attribute"
+              value="LTN.CS.Base.AdviceLog.LogPointAttribute, LTN.CS.Base" />
+    <property name="Order" value="5"/>
+  </object>
+  
+  
+  <object id="LogAfterAdvice" type="LTN.CS.Base.AdviceLog.LogAfterAdvice, LTN.CS.Base">
+    <property name="LogWriteService" ref="BM_Advice_LogService"/>
+  </object>
+  
+  -->
+	<!-- 切面代理:DataMapDaoAroundAdvice -->
+	<!--
+  <object id="LogAfterAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop" >
+    <property name="Advice" ref="LogAfterAdvice"/>
+    <property name="Attribute"
+              value="LTN.CS.Base.AdviceLog.LogPointAttribute, LTN.CS.Base" />
+    <property name="Order" value="5"/>
+  </object>
+  
+  <object id="LogThrowAdvice" type="LTN.CS.Base.AdviceLog.LogThrowAdvice, LTN.CS.Base">
+    <property name="LogWriteService" ref="BM_Advice_LogService"/>
+  </object>
+  
+  -->
+	<!-- 切面代理:DataMapDaoAroundAdvice -->
+	<!--
+  <object id="LogThrowAdvisor" type="Spring.Aop.Support.AttributeMatchMethodPointcutAdvisor, Spring.Aop" >
+    <property name="Advice" ref="LogThrowAdvice"/>
+    <property name="Attribute"
+              value="LTN.CS.Base.AdviceLog.LogPointAttribute, LTN.CS.Base" />
+    <property name="Order" value="5"/>
+  </object>-->
+
+	<!-- 切面代理工厂:事务管理切面 -->
+	<object id="LogProxyFactoryObject" type="Spring.Aop.Framework.AutoProxy.AttributeAutoProxyCreator,Spring.Aop" >
+		<property name="AttributeTypes">
+			<list>
+				<value>LTN.CS.Base.AdviceLog.LogAdviceAttribute, LTN.CS.Base</value>
+			</list>
+		</property>
+		<property name="InterceptorNames">
+			<list>
+				<value>LogAroundAdvisor</value>
+			</list>
+		</property>
+	</object>
+	<!-- **********************  日志切面-end   **********************  -->
+</objects>

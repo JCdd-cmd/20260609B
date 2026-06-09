@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="BLACK_LIST" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap id="SelectBLACK_LIST" class="BLACK_LIST">
+			<result property="ID" column="ID" />
+			<result property="CAR_NO" column="CAR_NO"/>
+			<result property="STATUS" column="STATUS" />
+		</resultMap>
+	</resultMaps>
+
+	<!--statement配置-->
+	<statements>
+
+		<select id="BLACK_LIST.selectByCarNo"  resultMap="SelectBLACK_LIST" parameterClass="string">
+			select
+			a.ID
+			,a.CAR_NO
+			,a.STATUS
+			from BLACK_LIST a
+			where a.CAR_NO like '%$Value$%' and a.STATUS=1
+			order by  a.ID desc
+		</select>
+
+
+	</statements>
+</sqlMap>

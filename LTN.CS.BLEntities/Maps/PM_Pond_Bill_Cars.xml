@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="PM_Pond_Bill_Cars" xmlns="http://ibatis.apache.org/mapping"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+
+	<resultMaps>
+		<resultMap id="SelectPM_Pond_Bill_CarsAllResult" class="PM_Pond_Bill_Cars">
+			<result property="IntId" column="I_IntId" />
+			<result property="BillId" column="I_BillId"/>
+			<result property="TareWeight" column="I_TareWeight"/>
+			<result property="GrossDateTime" column="D_GrossDateTime"/>
+			<result property="GrossWeight" column="I_GrossWeight"/>
+			<result property="NetDateTime" column="D_NetDateTime"/>
+			<result property="NetWeight" column="I_NetWeight" />
+			<result property="MaterielName" column="C_MaterielName" />
+		</resultMap>
+
+		<resultMap id="SelectPM_Pond_Bill_CarsAllResult2" class="PM_Pond_Bill_Cars">
+			<result property="IntId" column="I_IntId" />
+			<result property="BillId" column="I_BillId"/>
+			<result property="TareWeight" column="I_TareWeight"/>
+			<result property="GrossDateTime" column="D_GrossDateTime"/>
+			<result property="GrossWeight" column="I_GrossWeight"/>
+			<result property="NetDateTime" column="D_NetDateTime"/>
+			<result property="NetWeight" column="I_NetWeight" />
+			<result property="MaterielName" column="C_MaterielName" />
+			<result property="I_BBusinessId" column="I_BBusinessId" />
+			<result property="D_BillCreateTime" column="D_BillCreateTime" />
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<select id="selectPM_Pond_Bill_CarsAllByCarNo"
+				parameterClass="string"
+				resultMap="SelectPM_Pond_Bill_CarsAllResult">
+			SELECT TOP 1
+			a.I_IntId,
+			a.I_BillId,
+			a.I_TareWeight,
+			a.D_GrossDateTime,
+			a.I_GrossWeight,
+			a.D_NetDateTime,
+			a.I_NetWeight,
+			h.C_MaterielName
+			
+			FROM PM_Pond_Bill_Cars a
+			LEFT JOIN pm_bill_cars h ON a.i_billid = h.i_intid
+			WHERE h.c_carsno = #value#
+			ORDER BY a.I_IntId DESC
+		</select>
+
+		<!-- 修改后的查询 -->
+		<select id="selectPM_Pond_Bill_CarsByCarNoAndDate"
+				parameterClass="Hashtable"
+			resultMap="SelectPM_Pond_Bill_CarsAllResult">
+			SELECT
+			a.I_IntId,
+			a.I_BillId,
+			a.I_TareWeight,
+			a.D_GrossDateTime,
+			a.I_GrossWeight,
+			a.D_NetDateTime,
+			a.I_NetWeight,
+			h.C_MaterielName
+			
+			FROM PM_Pond_Bill_Cars a
+			LEFT JOIN pm_bill_cars h ON a.i_billid = h.i_intid
+			WHERE
+			h.c_carsno = #CarNo#
+			AND a.D_NetDateTime BETWEEN
+			#StartDate#
+			AND GETDATE()
+			ORDER BY a.I_IntId DESC
+		</select>
+
+		<select id="selectPM_Pond_Bill_CarsByNetDateTime"
+    parameterClass="Hashtable"
+    resultMap="SelectPM_Pond_Bill_CarsAllResult">
+			SELECT
+			a.I_IntId,
+			a.I_BillId,
+			a.I_TareWeight,
+			a.D_GrossDateTime,
+			a.I_GrossWeight,
+			a.D_NetDateTime,
+			a.I_NetWeight,
+			h.C_MaterielName
+			
+			FROM PM_Pond_Bill_Cars a
+			LEFT JOIN pm_bill_cars h ON a.i_billid = h.i_intid
+			WHERE
+			h.c_carsno = #CarNo#
+			AND D_NetDateTime >=   #InTime#
+			AND D_NetDateTime &lt;= #OutTime#
+		</select>
+
+		<select id="selectPM_Pond_Bill_CarsByNetDateTime" resultMap="SelectPM_Pond_Bill_CarsAllResult2" parameterClass="PmPondBillContition">
+			SELECT
+			a.I_IntId,
+			a.I_BillId,
+			a.I_TareWeight,
+			a.D_GrossDateTime,
+			a.I_GrossWeight,
+			a.D_NetDateTime,
+			a.I_NetWeight,
+			h.C_MaterielName,
+			h.I_BBusinessId,
+			h.D_BillCreateTime
+			FROM PM_Pond_Bill_Cars a
+			LEFT JOIN pm_bill_cars h ON a.i_billid = h.i_intid
+
+			where 1=1
+			<isNotEmpty  property="CarNo"> AND h.c_carsno = '$CarNo$' </isNotEmpty>
+			<isNotEmpty property="InTime"> AND D_NetDateTime >=  '$InTime$' </isNotEmpty>
+			<isNotEmpty property="OutTime"> AND D_NetDateTime &lt;= '$OutTime$' </isNotEmpty>
+		</select>
+	</statements>
+</sqlMap>

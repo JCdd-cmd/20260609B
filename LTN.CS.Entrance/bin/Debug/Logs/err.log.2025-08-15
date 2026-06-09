@@ -1,0 +1,9 @@
+2025-08-15 09:28:08,868 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-08-15 09:28:15,406 [LTN.CS.BLForm.CM.VideoForm] [1] ERROR LTN.CS.BLForm.CM.VideoForm - 没有找到相机
+2025-08-15 09:29:05,705 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-08-15 09:29:09,237 [LTN.CS.BLForm.CM.VideoForm] [1] ERROR LTN.CS.BLForm.CM.VideoForm - 没有找到相机
+2025-08-15 09:31:05,347 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-08-15 09:31:12,885 [LTN.CS.BLForm.CM.VideoForm] [1] ERROR LTN.CS.BLForm.CM.VideoForm - 没有找到相机
+2025-08-15 09:36:57,235 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-08-15 09:38:43,026 [LTN.CS.BLForm.CM.VideoForm] [1] ERROR LTN.CS.BLForm.CM.VideoForm - 没有找到相机
+2025-08-15 10:22:29,429 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".

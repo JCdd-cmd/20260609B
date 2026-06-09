@@ -1,0 +1,1 @@
+2025-08-05 15:55:00,839 [LTN.CS.BLService.DO.Implement.PM_Bill_Cars_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.PM_Bill_Cars_ServiceImpl - Unable to open connection to "Microsoft SQL Server , provider V4.0.30319.0 in framework .NET V4.0".

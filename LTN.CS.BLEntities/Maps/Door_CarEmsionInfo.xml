@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="Door_CarEmsionInfo" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap id="SelectDoor_CarEmsionInfo" class="Door_CarEmsionInfo">
+			<result property="CarNo" column="Cars_No" />
+			<result property="Result" column="Return_Result"/>
+		</resultMap>
+	</resultMaps>
+
+	<!--statement配置-->
+	<statements>
+		<select id="Door_CarEmsionInfo.selectByCarNo"  resultMap="SelectDoor_CarEmsionInfo" parameterClass="string">
+			select
+			a.Cars_No,
+			a.Return_Result
+			from DOOR_CARSEMISSIONS_RECORD a
+			where a.Cars_No=#value#
+			order by a.CreateTime desc
+		</select>
+	</statements>
+</sqlMap>

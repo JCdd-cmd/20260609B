@@ -1,0 +1,104 @@
+2026-03-27 08:24:20,561 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 10:09:27,248 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 10:12:46,048 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DBV068--20260327101228.jpg)
+2026-03-27 10:12:46,049 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:12:47,259 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DBV068--20260327101246.jpg)
+2026-03-27 10:12:47,261 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:12:50,348 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [3] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DBV068--20260327101250.jpg)
+2026-03-27 10:12:50,348 [LTN.CS.BLForm.BaseForm.MainForm] [3] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:12:50,497 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [3] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DBV068--20260327101250.jpg)
+2026-03-27 10:12:50,497 [LTN.CS.BLForm.BaseForm.MainForm] [3] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:13:07,888 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [13] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--鲁H292X7--20260327101307768.jpg)
+2026-03-27 10:13:07,888 [LTN.CS.BLForm.BaseForm.MainForm] [13] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:13:07,892 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--鲁H292X7--20260327101307768.jpg)
+2026-03-27 10:13:07,892 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:13:07,992 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--鲁H292X7--20260327101307892.jpg)
+2026-03-27 10:13:07,993 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:13:08,002 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [13] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--鲁H292X7--20260327101307888.jpg)
+2026-03-27 10:13:08,002 [LTN.CS.BLForm.BaseForm.MainForm] [13] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:14:08,262 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [8] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DFF762--20260327101407.jpg)
+2026-03-27 10:14:08,262 [LTN.CS.BLForm.BaseForm.MainForm] [8] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:14:08,262 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBC598--20260327101407226.jpg)
+2026-03-27 10:14:08,262 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:14:08,377 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [8] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DFF762--20260327101408.jpg)
+2026-03-27 10:14:08,378 [LTN.CS.BLForm.BaseForm.MainForm] [8] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:14:10,050 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBC598--20260327101408265.jpg)
+2026-03-27 10:14:10,050 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:14:10,050 [LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice] [16] ERROR LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice - DOOR_CARRESULT_ServiceImpl Affairs_Insert 开启事务失败
+2026-03-27 10:14:10,050 [LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice] [16] ERROR LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice - 未能找到文件“D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\sqlMapORA_FilePath”。
+2026-03-27 10:14:14,621 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [3] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBC598--20260327101413721.jpg)
+2026-03-27 10:14:14,621 [LTN.CS.BLForm.BaseForm.MainForm] [3] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:14:15,580 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [3] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBC598--20260327101414624.jpg)
+2026-03-27 10:14:15,580 [LTN.CS.BLForm.BaseForm.MainForm] [3] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:14:21,206 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DFF762--20260327101419.jpg)
+2026-03-27 10:14:59,754 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:14:59,882 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DFF762--20260327101459.jpg)
+2026-03-27 10:14:59,882 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:14:59,901 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBY040--20260327101459794.jpg)
+2026-03-27 10:14:59,901 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:14:59,943 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [19] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBY040--20260327101459807.jpg)
+2026-03-27 10:14:59,943 [LTN.CS.BLForm.BaseForm.MainForm] [19] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:15:00,057 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBY040--20260327101459903.jpg)
+2026-03-27 10:15:00,057 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:15:00,067 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [19] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DBY040--20260327101459945.jpg)
+2026-03-27 10:15:00,067 [LTN.CS.BLForm.BaseForm.MainForm] [19] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:15:00,121 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [18] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DDD890--20260327101459.jpg)
+2026-03-27 10:15:00,121 [LTN.CS.BLForm.BaseForm.MainForm] [18] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:15:00,242 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [18] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DDD890--20260327101500.jpg)
+2026-03-27 10:15:00,242 [LTN.CS.BLForm.BaseForm.MainForm] [18] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:15:04,768 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [3] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DFH750--20260327101504.jpg)
+2026-03-27 10:15:04,768 [LTN.CS.BLForm.BaseForm.MainForm] [3] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:15:04,931 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [3] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DFH750--20260327101504.jpg)
+2026-03-27 10:15:04,931 [LTN.CS.BLForm.BaseForm.MainForm] [3] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:16:07,433 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DJM553--20260327101607302.jpg)
+2026-03-27 10:16:07,433 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:16:07,608 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DJM553--20260327101607435.jpg)
+2026-03-27 10:16:07,608 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:16:08,059 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DJM553--20260327101607911.jpg)
+2026-03-27 10:16:08,059 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:16:08,224 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [16] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏DJM553--20260327101608065.jpg)
+2026-03-27 10:16:08,224 [LTN.CS.BLForm.BaseForm.MainForm] [16] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:16:48,514 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [18] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏EAW194--20260327101648350.jpg)
+2026-03-27 10:16:48,514 [LTN.CS.BLForm.BaseForm.MainForm] [18] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:16:48,636 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [18] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏EAW194--20260327101648515.jpg)
+2026-03-27 10:16:48,636 [LTN.CS.BLForm.BaseForm.MainForm] [18] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:16:49,740 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [18] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏EAW194--20260327101649591.jpg)
+2026-03-27 10:16:49,740 [LTN.CS.BLForm.BaseForm.MainForm] [18] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:16:49,858 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [18] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureIN--苏EAW194--20260327101649742.jpg)
+2026-03-27 10:16:49,859 [LTN.CS.BLForm.BaseForm.MainForm] [18] ERROR LTN.CS.BLForm.BaseForm.MainForm - 进口抓拍失败
+2026-03-27 10:17:05,547 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [25] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DQ5E59--20260327101705.jpg)
+2026-03-27 10:17:05,547 [LTN.CS.BLForm.BaseForm.MainForm] [25] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:17:05,709 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [25] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DQ5E59--20260327101705.jpg)
+2026-03-27 10:17:05,709 [LTN.CS.BLForm.BaseForm.MainForm] [25] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:17:05,737 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DQ5E59--20260327101705.jpg)
+2026-03-27 10:17:05,737 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 10:17:05,898 [LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl] [11] ERROR LTN.CS.BLHardSDK.SDKInterface.VideoOperateImpl - 抓拍失败: SDK错误 23 (通道:1, 路径:D:\本地车牌相机抓拍图片\tempcarcaptureOUT--苏DQ5E59--20260327101705.jpg)
+2026-03-27 10:17:05,898 [LTN.CS.BLForm.BaseForm.MainForm] [11] ERROR LTN.CS.BLForm.BaseForm.MainForm - 出口抓拍失败
+2026-03-27 11:26:58,955 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 11:28:50,094 [LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice] [7] ERROR LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice - DOOR_CARRESULT_ServiceImpl Affairs_Insert 开启事务失败
+2026-03-27 11:28:50,094 [LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice] [7] ERROR LTN.CS.Core.Aspects.DataMapDaoBeforeAdvice - 未能找到文件“D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Entrance\bin\Debug\sqlMapORA_FilePath”。
+2026-03-27 14:12:28,231 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 14:20:14,357 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 14:20:56,396 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [7] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:24:39,330 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 14:28:19,449 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [11] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:28:19,500 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [11] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:28:19,545 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [13] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:28:19,560 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [13] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:29:39,538 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [13] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:29:39,552 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [13] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:29:40,904 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [4] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:29:40,920 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [4] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:32:26,298 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 14:38:02,059 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [6] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:38:02,072 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [6] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:38:02,547 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [14] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:38:02,561 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [14] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:39:04,175 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [4] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:39:04,188 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [4] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:39:04,656 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [4] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:39:04,670 [LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl] [4] ERROR LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl - The DataMapper does not contain a MappedStatement named Common.DBDate
+2026-03-27 14:40:29,570 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 14:59:41,594 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 15:43:23,979 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2026-03-27 15:58:33,598 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)

@@ -1,0 +1,32 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "es",
+    "da",
+    "de",
+    "fr",
+    "it",
+    "ja-JP",
+    "ko",
+    "nl",
+    "pl",
+    "ru",
+    "sk",
+    "sv",
+    "zh",
+    "zh-tw"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "es",
+    "da",
+    "neutral-value"
+  ]
+}

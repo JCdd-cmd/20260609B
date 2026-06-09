@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0733D205-8273-41F5-98A4-5437B7A23061}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LTN.CS.BLDao</RootNamespace>
+    <AssemblyName>LTN.CS.BLDao</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Logging, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.3.4.1\lib\net40\Common.Logging.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Common.Logging.Core, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.Core.3.4.1\lib\net40\Common.Logging.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CM\Implement\CM_CarExceptionInfo_DaoImpl.cs" />
+    <Compile Include="CM\Implement\CM_BASIC_BUSINESS_DaoImpl.cs" />
+    <Compile Include="CM\Implement\CM_WZCarsInfo_DaoImpl.cs" />
+    <Compile Include="CM\Interface\ICM_CarExceptionInfo_Dao.cs" />
+    <Compile Include="CM\Interface\ICM_BASIC_BUSINESS_Dao.cs" />
+    <Compile Include="CM\Interface\ICM_WZCarsInfo_Dao.cs" />
+    <Compile Include="DO\Implement\BLACK_LISTDaoImpl.cs" />
+    <Compile Include="DO\Implement\CAR_AUTHORIZATION_DETAILDaoImpl.cs" />
+    <Compile Include="DO\Implement\NEWIM_ErpMaterielInfoHisDaoImpl.cs" />
+    <Compile Include="DO\Implement\SM_MATERIEL_LEVELONEDaoImpl.cs" />
+    <Compile Include="DO\Implement\SM_MATERIEL_LEVELTWODaoImpl.cs" />
+    <Compile Include="DO\Implement\CAR_AUTHORIZATION_MAINDaoImpl.cs" />
+    <Compile Include="DO\Implement\CAR_BASE_MANAGEDaoImpl.cs" />
+    <Compile Include="DO\Implement\CAR_DISPATCH_ORIGINALDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_BASE_MANAGEDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_AREA_MSGDaoImpl.cs" />
+    <Compile Include="DO\Implement\Door_CarEmsionInfoDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARRESULTDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_RECORD_UNFINISHEDDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_RECORD_FINISHEDDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_OUTRECORDDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_INRECORDDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_DISCERN_DEVICEDaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_SHOWINFODaoImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_OpenInfoDaoImpl.cs" />
+    <Compile Include="DO\Implement\DRIVER_MSG_POOLDaoImpl.cs" />
+    <Compile Include="DO\Implement\PM_Bill_CarsDaoImpl.cs" />
+    <Compile Include="DO\Interface\IBLACK_LISTDao.cs" />
+    <Compile Include="DO\Interface\ICAR_AUTHORIZATION_DETAILDao.cs" />
+    <Compile Include="DO\Interface\INEWIM_ErpMaterielInfoHisDao.cs" />
+    <Compile Include="DO\Interface\ISM_MATERIEL_LEVELONEDao.cs" />
+    <Compile Include="DO\Interface\ISM_MATERIEL_LEVELTWODao.cs" />
+    <Compile Include="DO\Interface\ICAR_AUTHORIZATION_MAINDao.cs" />
+    <Compile Include="DO\Interface\ICAR_BASE_MANAGEDao.cs" />
+    <Compile Include="DO\Interface\ICAR_DISPATCH_ORIGINALDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_SHOWINFODao.cs" />
+    <Compile Include="DO\Interface\IDOOR_BASE_MANAGEDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_AREA_MSGDao.cs" />
+    <Compile Include="Demo\Implement\TS_EmployeeDaoImpl.cs" />
+    <Compile Include="Demo\Interface\ITS_EmployeeDao.cs" />
+    <Compile Include="DO\Interface\IDoor_CarEmsionInfoDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARRESULTDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_RECORD_UNFINISHEDDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_RECORD_FINISHEDDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_OUTRECORDDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_INRECORDDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_DISCERN_DEVICEDao.cs" />
+    <Compile Include="DO\Interface\IDOOR_OpenInfoDao.cs" />
+    <Compile Include="DO\Interface\IDRIVER_MSG_POOLDao.cs" />
+    <Compile Include="DO\Interface\IPM_Bill_CarsDao.cs" />
+    <Compile Include="SM\Implement\SM_MaterielInfo_DaoImpl.cs" />
+    <Compile Include="SM\Interface\ISM_MaterielInfo_Dao.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PM\Implement\PM_Pond_Bill_Cars_DaoImpl.cs" />
+    <Compile Include="PM\Interface\IPM_Pond_Bill_Cars_Dao.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LTN.CS.BLEntities\LTN.CS.BLEntities.csproj">
+      <Project>{3cb6b2b4-9ce7-4c94-bc6f-50d214288f83}</Project>
+      <Name>LTN.CS.BLEntities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.Core\LTN.CS.Core.csproj">
+      <Project>{4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5}</Project>
+      <Name>LTN.CS.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MyBatis.DataMapper\MyBatis.DataMapper.csproj">
+      <Project>{f3e45f39-3224-4ead-b138-eb5cc0e32824}</Project>
+      <Name>MyBatis.DataMapper</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

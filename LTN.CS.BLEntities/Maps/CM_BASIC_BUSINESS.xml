@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="CM_BASIC_BUSINESS"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_CM_BASIC_BUSINESS" class="CM_BASIC_BUSINESS">
+			<result property="I_IntId" column="I_IntId" dbType="Int"/>
+			<result property="C_PondSiteType" column="C_PondSiteType"/>
+			<result property="C_BusinessName" column="C_BusinessName" />
+		</resultMap>
+	</resultMaps>
+
+	<!--statement配置-->
+	<statements>
+
+		<select id="CM_BUSINESS.selectByID"  resultMap="Select_CM_BASIC_BUSINESS" parameterClass="int">
+			select
+			a.I_IntId
+			,a.C_PondSiteType
+			,a.C_BusinessName
+			from CM_BASIC_BUSINESS a
+			where I_IntId = #value#
+			order by  a.I_IntId desc
+		</select>
+
+
+	</statements>
+
+
+</sqlMap>

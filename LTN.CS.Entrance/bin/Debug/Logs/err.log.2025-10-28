@@ -1,0 +1,67 @@
+2025-10-28 08:27:30,035 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:27:35,047 [LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl] [1] ERROR LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl - 关键字 'and' 附近有语法错误。
+2025-10-28 08:28:02,262 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:28:44,543 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:28:51,620 [LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl] [1] ERROR LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl - 无法将类型为“System.Int32”的对象强制转换为类型“System.String”。
+2025-10-28 08:29:10,129 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:31:40,026 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:35:28,144 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:37:04,082 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:38:19,579 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:40:41,059 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:42:59,323 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:43:18,881 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:44:44,830 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:46:07,128 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:46:14,047 [LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl] [1] ERROR LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl - 无法将类型为“System.Int32”的对象强制转换为类型“System.String”。
+2025-10-28 08:46:26,752 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:48:06,111 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 08:58:16,454 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 09:00:18,223 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 09:03:34,024 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - ORA-12899: 列 "DFTG"."DOOR_CARS_RECORD_FINISHED"."IN_WEIGHT" 的值太大 (实际值: 55, 最大值: 50)
+2025-10-28 09:18:41,110 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 09:36:37,122 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 09:39:46,892 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - ORA-12899: 列 "DFTG"."DOOR_CARS_RECORD_FINISHED"."IN_WEIGHT" 的值太大 (实际值: 55, 最大值: 50)
+2025-10-28 09:42:20,071 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 09:48:09,146 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 09:55:40,593 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 10:01:23,208 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 10:05:14,034 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 10:07:07,406 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 10:25:01,620 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 10:59:07,360 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 11:18:34,287 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 12:20:04,932 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 13:30:21,324 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 13:56:12,803 [LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl] [1] ERROR LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl - Unable to open connection to "Microsoft SQL Server , provider V4.0.30319.0 in framework .NET V4.0".
+2025-10-28 13:56:28,028 [LTN.CS.BLService.DO.Implement.CAR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-28 13:57:14,614 [LTN.CS.BLService.PM.Implement.PM_Pond_Bill_Cars_ServiceImpl] [1] ERROR LTN.CS.BLService.PM.Implement.PM_Pond_Bill_Cars_ServiceImpl - Unable to open connection to "Microsoft SQL Server , provider V4.0.30319.0 in framework .NET V4.0".
+2025-10-28 14:10:51,354 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 14:48:13,168 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 15:26:44,431 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 15:47:21,742 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 16:19:44,179 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 16:35:33,986 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 17:00:42,334 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 17:01:21,011 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 17:02:21,754 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 17:33:31,485 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 17:33:34,474 [LTN.CS.BLService.PM.Implement.PM_Pond_Bill_Cars_ServiceImpl] [1] ERROR LTN.CS.BLService.PM.Implement.PM_Pond_Bill_Cars_ServiceImpl - 关键字 'FROM' 附近有语法错误。
+2025-10-28 17:57:43,706 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 17:58:14,007 [LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl - ORA-00933: SQL 命令未正确结束
+2025-10-28 17:58:14,841 [LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl - ORA-00933: SQL 命令未正确结束
+2025-10-28 17:58:16,696 [LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl - ORA-00933: SQL 命令未正确结束
+2025-10-28 17:58:28,268 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 17:58:32,715 [LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl - ORA-00933: SQL 命令未正确结束
+2025-10-28 17:59:03,866 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:01:39,569 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:03:38,703 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:04:48,366 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:06:45,715 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:09:03,220 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:09:07,864 [LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl - ORA-01861: 文字与格式字符串不匹配
+2025-10-28 18:09:08,797 [LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl - ORA-01861: 文字与格式字符串不匹配
+2025-10-28 18:09:10,739 [LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl - ORA-01861: 文字与格式字符串不匹配
+2025-10-28 18:09:37,717 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:10:17,424 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-28 18:12:23,137 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)

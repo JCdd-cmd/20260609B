@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_SHOWINFO"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_SHOWINFO" class="DOOR_SHOWINFO">
+			<result property="ID" column="ID"/>
+			<result property="CARNO" column="CARNO"/>
+			<result property="CAREMMISION" column="CAREMMISION"/>
+			<result property="CARINOUTENABLE" column="CARINOUTENABLE"/>
+			<result property="CARINOUTTIME" column="CARINOUTTIME"/>
+			<result property="REASON" column="REASON"/>
+			<result property="INOUTSTATUS" column="INOUTSTATUS"/>
+			<result property="DOORINFO" column="DOORINFO" />
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+ 
+		<select id="Select_DOOR_SHOWINFOByDoorInfo" resultMap="Select_DOOR_SHOWINFO" parameterClass="string">
+			SELECT
+			a.ID
+			,a.CARNO
+			,a.CAREMMISION
+			,a.CARINOUTENABLE
+			,a.CARINOUTTIME
+			,a.REASON
+			,a.INOUTSTATUS
+			,a.DOORINFO
+			FROM DOOR_SHOWINFO a
+			where a.DOORINFO = #value#
+		</select>
+
+		<update id="UpdateByDoorInfo" parameterClass="DOOR_SHOWINFO">
+			UPDATE DOOR_SHOWINFO SET
+			CARNO = #CARNO#,
+			CAREMMISION = #CAREMMISION#,
+			CARINOUTENABLE = #CARINOUTENABLE#,
+			CARINOUTTIME = #CARINOUTTIME#,
+			REASON = #REASON#
+			WHERE
+			ID= #ID#
+		</update>
+	</statements>
+
+
+
+</sqlMap>

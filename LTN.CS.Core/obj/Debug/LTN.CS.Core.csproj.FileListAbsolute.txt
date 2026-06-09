@@ -1,0 +1,282 @@
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csprojResolveAssemblyReference.cache
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csprojResolveAssemblyReference.cache
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+E:\项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CopyComplete
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CopyComplete
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CopyComplete
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.C.ECE3BE2D.Up2Date
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.C.ECE3BE2D.Up2Date
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.C.ECE3BE2D.Up2Date
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.C.ECE3BE2D.Up2Date
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.AssemblyReference.cache
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CopyComplete
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll.config
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\LTN.CS.Core.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Aop.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Core.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Data.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Spring.Services.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.xml
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Common.Logging.Core.xml
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.Common.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\MyBatis.DataMapper.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.Core.xml
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\bin\Debug\Castle.DynamicProxy2.xml
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csprojAssemblyReference.cache
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CoreCompileInputs.cache
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.csproj.CopyComplete
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\LTN.CS.Core\obj\Debug\LTN.CS.Core.pdb

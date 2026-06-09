@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{35DF8463-37D7-4DAA-A571-A1755AB39B8A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LTN.CS.BLForm</RootNamespace>
+    <AssemblyName>LTN.CS.BLForm</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="Common.Logging, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.3.4.1\lib\net40\Common.Logging.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Common.Logging.Core, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.Core.3.4.1\lib\net40\Common.Logging.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.BonusSkins.v16.2" />
+    <Reference Include="DevExpress.Data.v16.2" />
+    <Reference Include="DevExpress.Utils.v16.2" />
+    <Reference Include="DevExpress.Sparkline.v16.2.Core" />
+    <Reference Include="DevExpress.XtraBars.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v16.2" />
+    <Reference Include="DevExpress.Printing.v16.2.Core" />
+    <Reference Include="DevExpress.XtraGrid.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v16.2, Version=16.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="FastDFS.Client, Version=1.0.0.3, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\FastDFS.1.0.3\lib\FastDFS.Client.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="FtdAdapter">
+      <HintPath>..\MyLib\FtdAdapter.dll</HintPath>
+    </Reference>
+    <Reference Include="Modbus">
+      <HintPath>..\MyLib\Modbus.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.11.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Spring.Aop, Version=2.0.0.40001, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MyLib\Spring.Aop.dll</HintPath>
+    </Reference>
+    <Reference Include="Spring.Core, Version=2.0.0.40001, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MyLib\Spring.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Spring.Services">
+      <HintPath>..\MyLib\Spring.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BaseForm\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BaseForm\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BaseForm\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BaseForm\MainForm.designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CM\LPR_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CM\LPR_Form.designer.cs">
+      <DependentUpon>LPR_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CM\VideoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CM\VideoForm.Designer.cs">
+      <DependentUpon>VideoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\AlarmEntity.cs" />
+    <Compile Include="Common\AlarmInfo.cs" />
+    <Compile Include="Common\MessageJson.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Demo\ReQuery\TS_Emploee_Form_ReUI.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Demo\ReQuery\TS_Emploee_Form_ReUI.designer.cs">
+      <DependentUpon>TS_Emploee_Form_ReUI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VideoForm\SendMainForm.cs" />
+    <EmbeddedResource Include="BaseForm\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BaseForm\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CM\LPR_Form.resx">
+      <DependentUpon>LPR_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CM\VideoForm.resx">
+      <DependentUpon>VideoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Demo\ReQuery\TS_Emploee_Form_ReUI.resx">
+      <DependentUpon>TS_Emploee_Form_ReUI.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Dictionary_Detail.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Dictionary_Main.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Group.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Main_Assembly.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Menu_Group.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Menu_Group_Service.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Menu_Page.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_Service.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BaseEntities.BM.BM_User.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BLEntities.CR.CR_Cars_Result.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BLEntities.Demo.TS_Employee.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BLEntities.GI.GI_Cars_Guard_Controller.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.BLEntities.GI.GI_Cars_Guard_UpperPC.datasource" />
+    <None Include="Properties\DataSources\LTN.CS.Core.Common.EnumberEntity.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LTN.CS.Base\LTN.CS.Base.csproj">
+      <Project>{f1b89bf8-6920-4a22-a69d-6e6009c52fd2}</Project>
+      <Name>LTN.CS.Base</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.BLCustomUI\LTN.CS.BLCustomUI.csproj">
+      <Project>{342f61ab-ca38-4cf2-97a5-6a124b2f6fe1}</Project>
+      <Name>LTN.CS.BLCustomUI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.BLEntities\LTN.CS.BLEntities.csproj">
+      <Project>{3cb6b2b4-9ce7-4c94-bc6f-50d214288f83}</Project>
+      <Name>LTN.CS.BLEntities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.BLHardSDK\LTN.CS.BLHardSDK.csproj">
+      <Project>{3ccddc18-3c84-4d89-88f6-ce5965570ef2}</Project>
+      <Name>LTN.CS.BLHardSDK</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.BLService\LTN.CS.BLService.csproj">
+      <Project>{008bcaf8-e3d9-46be-adfc-ca21737de46b}</Project>
+      <Name>LTN.CS.BLService</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.Core\LTN.CS.Core.csproj">
+      <Project>{4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5}</Project>
+      <Name>LTN.CS.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.Resource\LTN.CS.Resource.csproj">
+      <Project>{8ee6da1a-dfcf-4991-89b1-735d96e385f3}</Project>
+      <Name>LTN.CS.Resource</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="CR\" />
+    <Folder Include="DataAnalyse\SendDataObject\" />
+    <Folder Include="GI\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

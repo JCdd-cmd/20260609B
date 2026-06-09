@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_OpenInfo"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_OpenInfo" class="DOOR_OpenInfo">
+			<result property="IntId" column="I_IntId" dbType="Int"/>
+			<result property="CarNo" column="C_CarNo"/>
+			<result property="RecIp" column="C_RecIp" />
+			<result property="InOutDoor" column="C_InOutDoor" />
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<!--新增入厂记录-->
+		<insert id="DOOR_OpenInfo.Insert" parameterClass="DOOR_OpenInfo">
+			<selectKey property="IntId" type="pre" resultClass="int">
+				select  DOOR_OpenInfo_ID.NEXTVAL as I_IntId from dual
+			</selectKey>
+			INSERT INTO DOOR_OpenInfo (
+			I_IntId
+			,C_CarNo
+			,C_RecIp
+			,C_InOutDoor
+			,D_CreateTime
+			,D_UpdateTime
+			) VALUES (
+			#IntId#
+			,#CarNo#
+			,#RecIp#
+			,#InOutDoor#
+			,SYSDATE
+			,SYSDATE
+			)
+		</insert>
+
+
+
+	</statements>
+
+
+
+</sqlMap>

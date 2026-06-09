@@ -1,0 +1,68 @@
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+E:\项目\新门禁\trunk\02.开发库\06.源代码\02.正式代码\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csprojResolveAssemblyReference.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.AssemblyReference.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机\管理平台\LTN.CS_MSSQL\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门岗上位机新\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+D:\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.AssemblyReference.cache
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.AssemblyReference.cache
+E:\新建文件夹\开发项目\东方特钢远程集中计量\02.开发库\06.源代码\02.正式代码\门禁服务\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.AssemblyReference.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.AssemblyReference.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+D:\360安全浏览器下载\AAA-东方特钢运维项目交接8-11\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+C:\Users\Administrator\Desktop\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.AssemblyReference.cache
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+D:\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\MyBatis.Common.pdb
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\bin\Debug\IBatisNet.Common.xml
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csprojAssemblyReference.cache
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.csproj.CoreCompileInputs.cache
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.dll
+D:\projects\东方特钢远程集中计量\02.开发库\06.源代码\05.正式代码 _2025_3\上位机\LTN.CS_MSSQL\JH4N-New\JH4N\MyBatis.Common\obj\Debug\MyBatis.Common.pdb

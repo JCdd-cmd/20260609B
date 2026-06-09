@@ -1,0 +1,323 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3CB6B2B4-9CE7-4C94-BC6F-50D214288F83}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LTN.CS.BLEntities</RootNamespace>
+    <AssemblyName>LTN.CS.BLEntities</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Logging, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.3.4.1\lib\net40\Common.Logging.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Common.Logging.Core, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.Core.3.4.1\lib\net40\Common.Logging.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.11.0.2\lib\net40\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NVelocity">
+      <HintPath>..\MyLib\NVelocity.dll</HintPath>
+    </Reference>
+    <Reference Include="Spring.Core, Version=2.0.0.40001, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MyLib\Spring.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLEntityModule.cs" />
+    <Compile Include="CM\CM_CarExceptionInfo.cs" />
+    <Compile Include="CM\CM_BASIC_BUSINESS.cs" />
+    <Compile Include="CM\CM_WZCarsInfo.cs" />
+    <Compile Include="Common\AuthContition2.cs" />
+    <Compile Include="Common\AuthContition.cs" />
+    <Compile Include="Common\CarBaseQueryCondition.cs" />
+    <Compile Include="Common\CarBusInfo.cs" />
+    <Compile Include="Common\CarQueryCondition.cs" />
+    <Compile Include="Common\CarResultBuffer.cs" />
+    <Compile Include="Common\CarResultStatus.cs" />
+    <Compile Include="Common\ImageInfo.cs" />
+    <Compile Include="Common\LoginInfoCarRec.cs" />
+    <Compile Include="Common\LoginInfoForCapture.cs" />
+    <Compile Include="Common\PmPondBillContition.cs" />
+    <Compile Include="Common\QueryParamsCondition.cs" />
+    <Compile Include="Common\QueryCondition.cs" />
+    <Compile Include="Demo\TS_Employee.cs" />
+    <Compile Include="Demo\TS_Model.cs" />
+    <Compile Include="Demo\TS_PrintEntity.cs" />
+    <Compile Include="Domain\AliasModule.cs" />
+    <Compile Include="Domain\Category.cs" />
+    <Compile Include="Domain\Document.cs" />
+    <Compile Include="Domain\HundredsTypeHandlerCallback.cs" />
+    <Compile Include="Domain\ListeEntiteMetier.cs" />
+    <Compile Include="Domain\NVelocityDynamicEngine.cs" />
+    <Compile Include="Domain\PersonType.cs" />
+    <Compile Include="Domain\SimpleSqlSource.cs" />
+    <Compile Include="Domain\SqlSourceWithInlineParameter.cs" />
+    <Compile Include="Domain\SqlSourceWithParameter.cs" />
+    <Compile Include="DO\BLACK_LIST.cs" />
+    <Compile Include="DO\CAR_AUTHORIZATION_DETAIL.cs" />
+    <Compile Include="DO\NEWIM_ErpMaterielInfoHis.cs" />
+    <Compile Include="DO\SM_MATERIEL_LEVELONE.cs" />
+    <Compile Include="DO\SM_MATERIEL_LEVELTWO.cs" />
+    <Compile Include="DO\CAR_BASE_MANAGE.cs" />
+    <Compile Include="DO\CAR_DISPATCH_ORIGINAL.cs" />
+    <Compile Include="DO\DOOR_AREA_MSG.cs" />
+    <Compile Include="DO\DOOR_BASE_MANAGE.cs" />
+    <Compile Include="DO\Door_CarEmsionInfo.cs" />
+    <Compile Include="DO\DOOR_CARRESULT.cs" />
+    <Compile Include="DO\DOOR_CARS_INRECORD.cs" />
+    <Compile Include="DO\DOOR_CARS_OUTRECORD.cs" />
+    <Compile Include="DO\DOOR_CARS_RECORD_FINISHED.cs" />
+    <Compile Include="DO\DOOR_CARS_RECORD_UNFINISHED.cs" />
+    <Compile Include="DO\CAR_AUTHORIZATION_MAIN.cs" />
+    <Compile Include="DO\DOOR_DISCERN_DEVICE.cs" />
+    <Compile Include="DO\DOOR_SHOWINFO.cs" />
+    <Compile Include="DO\DRIVER_MSG_POOL.cs" />
+    <Compile Include="DO\PM_Bill_Cars.cs" />
+    <Compile Include="DO\DOOR_OpenInfo.cs" />
+    <Compile Include="EnumComm\BlackListSourceType.cs" />
+    <Compile Include="EnumComm\CarEmissionStandards.cs" />
+    <Compile Include="EnumComm\CarsNoColorType.cs" />
+    <Compile Include="EnumComm\CarsPermissionsRules.cs" />
+    <Compile Include="EnumComm\CarsType.cs" />
+    <Compile Include="EnumComm\CarsTypeDetail.cs" />
+    <Compile Include="EnumComm\Category.cs" />
+    <Compile Include="EnumComm\ControllerStatusType.cs" />
+    <Compile Include="EnumComm\EnuUnLoadSiteType.cs" />
+    <Compile Include="EnumComm\FlowStatus.cs" />
+    <Compile Include="EnumComm\FlowType.cs" />
+    <Compile Include="EnumComm\GPSourceType.cs" />
+    <Compile Include="EnumComm\GPSStatue.cs" />
+    <Compile Include="EnumComm\IsSelfWorker.cs" />
+    <Compile Include="EnumComm\IsSelfWorkerType.cs" />
+    <Compile Include="EnumComm\MarkCardType.cs" />
+    <Compile Include="EnumComm\NoFlowType.cs" />
+    <Compile Include="EnumComm\OperationType.cs" />
+    <Compile Include="EnumComm\RecordStatusType.cs" />
+    <Compile Include="EnumComm\OutMediumType.cs" />
+    <Compile Include="EnumComm\ServiceArea.cs" />
+    <Compile Include="EnumComm\UpperPCStatusType.cs" />
+    <Compile Include="EnumComm\ViolateResultType.cs" />
+    <Compile Include="EnumComm\ViolateStatusType.cs" />
+    <Compile Include="EnumComm\DeptType.cs" />
+    <Compile Include="EnumComm\EnjoinMode.cs" />
+    <Compile Include="EnumComm\EnjoinType.cs" />
+    <Compile Include="EnumComm\IsVacationsType.cs" />
+    <Compile Include="EnumComm\ChannelIOType.cs" />
+    <Compile Include="EnumComm\COMNo.cs" />
+    <Compile Include="EnumComm\COMRate.cs" />
+    <Compile Include="EnumComm\ControllerLocationType.cs" />
+    <Compile Include="EnumComm\DataSourceType.cs" />
+    <Compile Include="EnumComm\FlowTypeType.cs" />
+    <Compile Include="EnumComm\Marriage.cs" />
+    <Compile Include="EnumComm\MediumType.cs" />
+    <Compile Include="EnumComm\Status.cs" />
+    <Compile Include="EnumComm\TransactStatusType.cs" />
+    <Compile Include="EnumComm\EducationType.cs" />
+    <Compile Include="EnumComm\FlowStatusType.cs" />
+    <Compile Include="EnumComm\Gender.cs" />
+    <Compile Include="EnumComm\ICCardType.cs" />
+    <Compile Include="EnumComm\ICState.cs" />
+    <Compile Include="EnumComm\IssuingState.cs" />
+    <Compile Include="EnumComm\MonitoringType.cs" />
+    <Compile Include="EnumComm\PSourceType.cs" />
+    <Compile Include="EnumComm\SourceType.cs" />
+    <Compile Include="EnumComm\GuardNodeType.cs" />
+    <Compile Include="PM\PM_Pond_Bill_Cars.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SM\SM_MaterielInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LTN.CS.Base\LTN.CS.Base.csproj">
+      <Project>{f1b89bf8-6920-4a22-a69d-6e6009c52fd2}</Project>
+      <Name>LTN.CS.Base</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.Core\LTN.CS.Core.csproj">
+      <Project>{4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5}</Project>
+      <Name>LTN.CS.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MyBatis.Common\MyBatis.Common.csproj">
+      <Project>{BBC8DA4A-EA88-41D9-8B93-929B8F3ADADE}</Project>
+      <Name>MyBatis.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MyBatis.DataMapper\MyBatis.DataMapper.csproj">
+      <Project>{f3e45f39-3224-4ead-b138-eb5cc0e32824}</Project>
+      <Name>MyBatis.DataMapper</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_CARS_INRECORD.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\TS_Employee.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_AREA_MSG.xml" />
+    <EmbeddedResource Include="Maps\DOOR_BASE_MANAGE.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_CARS_OUTRECORD.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_CARS_RECORD_FINISHED.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_CARS_RECORD_UNFINISHED.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_DISCERN_DEVICE.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\CAR_AUTHORIZATION_MAIN.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\CAR_AUTHORIZATION_DETAIL.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\CAR_BASE_MANAGE.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\PM_Bill_Cars.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_CARRESULT.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\CM_CarExceptionInfo.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Domain\TestConfig\Account.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\BLACK_LIST.xml" />
+    <EmbeddedResource Include="Maps\CM_WZCarsInfo.xml" />
+    <EmbeddedResource Include="Maps\CM_WZCarsInfoNew.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_OpenInfo.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\CAR_DISPATCH_ORIGINAL.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\Door_CarEmsionInfo.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DRIVER_MSG_POOL.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\SM_MaterielInfo.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\DOOR_SHOWINFO.xml" />
+    <EmbeddedResource Include="Maps\PM_Pond_Bill_Cars.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\SM_MATERIEL_LEVELTWO.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\SM_MATERIEL_LEVELONE.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\NEWIM_ErpMaterielInfoHis.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Maps\CM_BASIC_BUSINESS.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

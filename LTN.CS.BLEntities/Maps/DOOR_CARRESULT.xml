@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_CARRESULT"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_CARRESULT" class="DOOR_CARRESULT">
+			<result property="IntId" column="I_IntId" dbType="Int"/>
+			<result property="CarNo" column="C_CarNo" dbType="VarChar"/>
+			<result property="ReadChannel" column="C_ReadChannel" dbType="VarChar"/>
+			<result property="ReadTime" column="C_ReadTime" />
+			<result property="IP" column="C_IP" />
+			<result property="CarPlateColor" column="C_CarPlateColor" />
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<!--新增入厂记录-->
+		<insert id="DOOR_CARRESULT.Insert" parameterClass="DOOR_CARRESULT">
+			<selectKey property="IntId" type="pre" resultClass="int">
+				select  DOOR_CARRESULT_ID.NEXTVAL as I_IntId from dual
+			</selectKey>
+			INSERT INTO DOOR_CARRESULT (
+			I_IntId
+			, C_CarNo
+			, C_ReadChannel
+			,C_ReadTime
+			,C_IP
+			,C_CarPlateColor
+			) VALUES (
+			#IntId#
+			,#CarNo#
+			,#ReadChannel#
+			,SYSDATE
+			,#IP#
+			,#CarPlateColor#
+			)
+		</insert>
+
+
+
+		<select id="Select_QueryByCarNo" resultMap="Select_DOOR_CARRESULT" parameterClass="string">
+			SELECT
+			I_IntId
+			, C_CarNo
+			,C_ReadChannel
+			,C_ReadTime
+			,C_IP
+			,C_CarPlateColor
+			FROM (select * from  DOOR_CARRESULT  where C_CarNo like '%value%' and C_ReadTime > to_date('2021-8-15 00:00:00','yyyy-mm-dd hh24:mi:ss')
+			order by C_ReadTime asc )
+			where rownum =20
+		</select>
+
+
+	</statements>
+
+
+
+</sqlMap>

@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="CAR_DISPATCH_ORIGINAL"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_CAR_DISPATCH_ORIGINAL" class="CAR_DISPATCH_ORIGINAL">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="CAR_NO" column="CAR_NO"/>
+			<result property="DJ_ID" column="DJ_ID"/>
+			<result property="ERP_ID" column="ERP_ID"/>
+			<result property="DJ_NO" column="DJ_NO"/>
+			<result property="KB_NO" column="KB_NO"/>
+			<result property="MATERIAL_NAME" column="MATERIAL_NAME"/>
+			<result property="MATERIAL_CODE" column="MATERIAL_CODE" />
+			<result property="SPRC" column="SPRC"/>
+			<result property="WEIGHT" column="WEIGHT"/>
+			<result property="MEMO" column="MEMO" />
+			<result property="STORE_NAME" column="STORE_NAME" />
+			<result property="STORE_ID" column="STORE_ID" />
+			<result property="LOAD_NAMES" column="LOAD_NAMES" />
+			<result property="LOAD_IDS" column="LOAD_IDS" />
+			<result property="DOOR_NAMES" column="DOOR_NAMES" />
+			<result property="DOOR_IDS" column="DOOR_IDS" />
+			<result property="SIGN_TIME" column="SIGN_TIME" />
+			<result property="SIGN_DOOR" column="SIGN_DOOR" />
+			<result property="STATUS" column="STATUS" />
+			<result property="CREATEUSERID" column="CREATEUSERID"/>
+			<result property="CREATETIME" column="CREATEDATETIME"/>
+			<result property="UPDATEUSERID" column="UPDATEUSERID" />
+			<result property="UPDATETIME" column="UPDATEDATETIME"/>
+			<result property="COMPANYID" column="COMPANYID"/>
+			<result property="SIGN_REMARK" column="SIGN_REMARK"/>
+			<result property="DISPATCH_MAN" column="DISPATCH_MAN"/>
+			<result property="DISPATCH_DATE" column="DISPATCH_DATE"/>
+			<result property="DISPATCH_NO" column="DISPATCH_NO"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<insert id="CAR_DISPATCH_ORIGINAL_Insert" parameterClass="CAR_DISPATCH_ORIGINAL">
+			<selectKey property="ID" type="pre" resultClass="int">
+				select  CAR_DISPATCH_ORIGINAL_ID.NEXTVAL as ID from dual
+			</selectKey>
+			INSERT INTO CAR_DISPATCH_ORIGINAL (
+			ID
+			,CAR_NO
+			,DJ_ID
+			,ERP_ID
+			,DJ_NO
+			,KB_NO
+			,MATERIAL_NAME
+			,MATERIAL_CODE
+			,SPRC
+			,WEIGHT
+			,STATUS
+			,CREATEUSERID
+			,CREATEDATETIME
+			,UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANYID
+			,MEMO
+			,STORE_NAME
+			,STORE_ID
+			,LOAD_NAMES
+			,LOAD_IDS
+			,DOOR_NAMES
+			,DOOR_IDS
+			,SIGN_TIME
+			,SIGN_DOOR
+			,SIGN_REMARK
+			,DISPATCH_MAN
+			,DISPATCH_DATE
+			,DISPATCH_NO
+			) VALUES (
+			#ID#
+			,#CAR_NO#
+			,#DJ_ID#
+			,#ERP_ID#
+			,#DJ_NO#
+			,#KB_NO#
+			,#MATERIAL_NAME#
+			,#MATERIAL_CODE#
+			,#SPRC#
+			,#WEIGHT#
+			,#STATUS#
+			,#CREATEUSERID#
+			,SYSDATE
+			,#UPDATEUSERID#
+			,SYSDATE
+			,#COMPANYID#
+			,#MEMO#
+			,#STORE_NAME#
+			,#STORE_ID#
+			,#LOAD_NAMES#
+			,#LOAD_IDS#
+			,#DOOR_NAMES#
+			,#DOOR_IDS#
+			,#SIGN_TIME#
+			,#SIGN_DOOR#
+			,#SIGN_REMARK#
+			,#DISPATCH_MAN#
+			,#DISPATCH_DATE#
+			,#DISPATCH_NO#
+			)
+		</insert>
+
+
+
+
+		<select id="SelectCAR_DISPATCH_ORIGINALQueryByCarNo" resultMap="Select_CAR_DISPATCH_ORIGINAL" parameterClass="string">
+			SELECT
+			a.ID
+			,a.CAR_NO
+			,a.DJ_ID
+			,a.ERP_ID
+			,a.DJ_NO
+			,a.KB_NO
+			,a.MATERIAL_NAME
+			,a.MATERIAL_CODE
+			,a.SPRC
+			,a.WEIGHT
+			,a.STATUS
+			,a.CREATEUSERID
+			,a.CREATEDATETIME
+			,a.UPDATEUSERID
+			,a.UPDATEDATETIME
+			,a.COMPANYID
+			,a.MEMO
+			,a.STORE_NAME
+			,a.STORE_ID
+			,a.LOAD_NAMES
+			,a.LOAD_IDS
+			,a.DOOR_NAMES
+			,a.DOOR_IDS
+			,a.SIGN_TIME
+			,a.SIGN_DOOR
+			,a.SIGN_REMARK
+			,a.DISPATCH_MAN
+			,a.DISPATCH_DATE
+			,a.DISPATCH_NO
+			FROM CAR_DISPATCH_ORIGINAL a
+			where a.CAR_NO=#value# and a.STATUS=1
+			order by a.ID desc
+		</select>
+
+
+		<select id="SelectCAR_DISPATCH_ORIGINALQueryByKBNo" resultMap="Select_CAR_DISPATCH_ORIGINAL" parameterClass="string">
+			SELECT
+			a.ID
+			,a.CAR_NO
+			,a.DJ_ID
+			,a.ERP_ID
+			,a.DJ_NO
+			,a.KB_NO
+			,a.MATERIAL_NAME
+			,a.MATERIAL_CODE
+			,a.SPRC
+			,a.WEIGHT
+			,a.STATUS
+			,a.CREATEUSERID
+			,a.CREATEDATETIME
+			,a.UPDATEUSERID
+			,a.UPDATEDATETIME
+			,a.COMPANYID
+			,a.MEMO
+			,a.STORE_NAME
+			,a.STORE_ID
+			,a.LOAD_NAMES
+			,a.LOAD_IDS
+			,a.DOOR_NAMES
+			,a.DOOR_IDS
+			,a.SIGN_TIME
+			,a.SIGN_DOOR
+			,a.SIGN_REMARK
+			,a.DISPATCH_MAN
+			,a.DISPATCH_DATE
+			,a.DISPATCH_NO
+			FROM CAR_DISPATCH_ORIGINAL a
+			where a.KB_NO=#value#
+			order by a.ID desc
+		</select>
+
+
+		<select id="SelectCAR_DISPATCH_ORIGINALQueryByCondition" resultMap="Select_CAR_DISPATCH_ORIGINAL" parameterClass="QueryCondition">
+			SELECT
+			a.ID
+			,a.CAR_NO
+			,a.DJ_ID
+			,a.ERP_ID
+			,a.DJ_NO
+			,a.KB_NO
+			,a.MATERIAL_NAME
+			,a.MATERIAL_CODE
+			,a.SPRC
+			,a.WEIGHT
+			,a.STATUS
+			,a.CREATEUSERID
+			,a.CREATEDATETIME
+			,a.UPDATEUSERID
+			,a.UPDATEDATETIME
+			,a.COMPANYID
+			,a.MEMO
+			,a.STORE_NAME
+			,a.STORE_ID
+			,a.LOAD_NAMES
+			,a.LOAD_IDS
+			,a.DOOR_NAMES
+			,a.DOOR_IDS
+			,a.SIGN_TIME
+			,a.SIGN_DOOR
+			,a.SIGN_REMARK
+			,a.DISPATCH_MAN
+			,a.DISPATCH_DATE
+			,a.DISPATCH_NO
+			FROM CAR_DISPATCH_ORIGINAL a
+			where a.STATUS=1
+			<isNotEmpty property="CarNo"> and  a.CAR_NO =#CarNo# </isNotEmpty>
+			order by a.ID desc
+		</select>
+
+		<update id="CAR_DISPATCH_ORIGINAL.Update" parameterClass="CAR_DISPATCH_ORIGINAL">
+			UPDATE CAR_DISPATCH_ORIGINAL SET
+			STATUS = #STATUS#
+			WHERE
+			ID= #ID#
+		</update>
+
+
+	</statements>
+
+
+
+</sqlMap>

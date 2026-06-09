@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DRIVER_MSG_POOL"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DRIVER_MSG_POOL" class="DRIVER_MSG_POOL">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="CAR_NO" column="CAR_NO"/>
+			<result property="DATA_TYPE" column="DATA_TYPE"/>
+			<result property="MSG_BODY" column="MSG_BODY"/>
+			<result property="STATUS" column="STATUS"/>
+			<result property="CREATEUSERID" column="CREATEUSERID"/>
+			<result property="CREATETIME" column="CREATEDATETIME"/>
+			<result property="UPDATEUSERID" column="UPDATEUSERID" />
+			<result property="UPDATETIME" column="UPDATEDATETIME"/>
+			<result property="COMPANYID" column="COMPANYID"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<insert id="DRIVER_MSG_POOL.Insert" parameterClass="DRIVER_MSG_POOL">
+			<selectKey property="ID" type="pre" resultClass="int">
+				select  DRIVER_MSG_POOL_ID.NEXTVAL as ID from dual
+			</selectKey>
+			INSERT INTO DRIVER_MSG_POOL (
+			ID
+			,CAR_NO
+			,DATA_TYPE
+			,MSG_BODY
+			,STATUS
+			,CREATEUSERID
+			,CREATEDATETIME
+			,UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANYID
+			) VALUES (
+			#ID#
+			,#CAR_NO#
+			,#DATA_TYPE#
+			,#MSG_BODY#
+			,#STATUS#
+			,#CREATEUSERID#
+			,SYSDATE
+			,#UPDATEUSERID#
+			,SYSDATE
+			,#COMPANYID#
+			)
+		</insert>
+
+
+
+	</statements>
+
+
+
+</sqlMap>

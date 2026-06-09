@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="PM_Bill_Cars" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap id="SelectPM_Bill_CarsAllResult" class="PM_Bill_Cars">
+			<result property="IntId" column="I_IntId" />
+			<result property="BillStatus" column="I_BillStatus" />
+			<result property="CarsNo" column="C_CarsNo" />
+			<result property="BasicType" column="I_BasicType" />
+			<result property="FromDeptName" column="C_FromDeptName" />
+			<result property="MaterielNo" column="C_MaterielNo" />
+			<result property="MaterielName" column="C_MaterielName" />
+			<result property="BillCreateTime" column="D_BillCreateTime" />
+		</resultMap>
+
+		<!-- 新增的结果映射 --><!--
+		<resultMap id="SelectPondBillCarsResult" class="PondBillCarsResult">
+			<result property="IntId" column="I_IntId" />
+			<result property="BillId" column="I_BillId" />
+			<result property="TareWeight" column="I_TareWeight" />
+			<result property="GrossDateTime" column="D_GrossDateTime" />
+			<result property="GrossWeight" column="I_GrossWeight" />
+			<result property="NetDateTime" column="D_NetDateTime" />
+			<result property="NetWeight" column="I_NetWeight" />
+			<result property="MaterielName" column="C_MaterielName" />
+			<result property="CarNo" column="CarNo" />
+		</resultMap>-->
+	</resultMaps>
+	<!--statement配置-->
+	<statements>
+
+		<select id="PM_Bill_Cars.selectPM_Bill_CarsAllList"  resultMap="SelectPM_Bill_CarsAllResult" parameterClass="string">
+			select
+			top 1
+			a.I_IntId
+			,a.c_carsno
+			,a.i_billstatus
+			,a.I_BasicType
+			,a.C_FromDeptName
+			,a.C_MaterielNo
+			,a.C_MaterielName
+			,a.D_BillCreateTime
+			from PM_Bill_Cars a
+			where a.c_carsno =#value# and (a.i_billstatus=0 or a.i_billstatus=1)
+			order by  a.I_IntId desc
+		</select>
+
+		<select id="PM_Bill_Cars.selectPM_Bill_CarsAllListForType"  resultMap="SelectPM_Bill_CarsAllResult" parameterClass="string">
+			select
+			top 1
+			a.I_IntId
+			,a.c_carsno
+			,a.i_billstatus
+			,a.I_BasicType
+			,a.C_FromDeptName
+			,a.C_MaterielNo
+			,a.C_MaterielName
+			,a.D_BillCreateTime
+			from PM_Bill_Cars a
+			where a.c_carsno =#value#
+			order by  a.I_IntId desc
+		</select>
+
+		<select id="PM_Bill_Cars.selectPM_Bill_CarsById"  resultMap="SelectPM_Bill_CarsAllResult" parameterClass="string">
+			select
+			a.I_IntId
+			,a.c_carsno
+			,a.i_billstatus
+			,a.I_BasicType
+			,a.C_FromDeptName
+			,a.C_MaterielNo
+			,a.C_MaterielName
+			,a.D_BillCreateTime
+			from PM_Bill_Cars a
+			where a.I_BillId =#I_BillId#
+			order by  a.I_IntId desc
+		</select>
+	</statements>
+</sqlMap>

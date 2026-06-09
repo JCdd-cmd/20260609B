@@ -1,0 +1,1 @@
+using System;using System.Collections.Generic;using System.Linq;using System.Text;using System.Threading.Tasks;namespace LTN.CS.BLEntities.Common{    public class PmPondBillContition    {        public string CarNo { get; set; }        public DateTime InTime { get; set; }        public DateTime OutTime { get; set; }    }}

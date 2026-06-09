@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="CM_WZCarsInfo" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap id="SelectCM_WZCarsInfo" class="CM_WZCarsInfo">
+			<result property="IntId" column="I_IntId" />
+			<result property="CarNo" column="C_CarNo"/>
+			<result property="Type" column="I_Type" />
+		</resultMap>
+	</resultMaps>
+
+	<!--statement配置-->
+	<statements>
+
+		<select id="CM_WZCarsInfo.selectByCarNoNew"  resultMap="SelectCM_WZCarsInfo" parameterClass="string">
+			select
+			a.I_IntId
+			,a.C_CarNo
+			,a.I_Type
+			from CM_WZCars a
+			where a.C_CarNo like '%$Value$%' and a.I_Type=1
+			order by  a.I_IntId desc
+		</select>
+
+		<select id="CM_WZCarsInfo.selectByCarNoNewInfo"  resultMap="SelectCM_WZCarsInfo" parameterClass="string">
+			select
+			a.I_IntId
+			,a.C_CarNo
+			,a.I_Type
+			from CM_WZCars a
+			where a.C_CarNo like '%$Value$%' and a.I_Type=0
+			order by  a.I_IntId desc
+		</select>
+
+
+	</statements>
+</sqlMap>

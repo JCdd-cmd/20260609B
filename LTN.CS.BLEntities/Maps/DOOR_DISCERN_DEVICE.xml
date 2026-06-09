@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_DISCERN_DEVICE"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_DISCERN_DEVICE" class="DOOR_DISCERN_DEVICE">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="PAST_ID" column="PAST_ID" dbType="VarChar"/>
+			<result property="PAST_NO" column="PAST_NO" dbType="VarChar"/>
+			<result property="PAST_NAME" column="PAST_NAME" dbType="VarChar"  nullValue="-1"/>
+			<result property="CONTROLLER_NO" column="CONTROLLER_NO" dbType="int"/>
+			<result property="CONTROLLER_NAME" column="CONTROLLER_NAME" dbType="int"/>
+			<result property="CAMERA_TYPE" column="CAMERA_TYPE" dbType="Varchar"  nullValue="-1"/>
+			<result property="CAMERA_IP" column="CAMERA_IP" dbType="Varchar"  nullValue="-1"/>
+			<result property="CAMERA_NAME" column="CAMERA_NAME" dbType="VarChar"/>
+			<result property="CAMERA_PSW" column="CAMERA_PSW" dbType="int"/>
+			<result property="INTISONEINONEOUT" column="INTISONEINONEOUT" dbType="int"/>
+			<result property="USED_RESTRICTION" column="USED_RESTRICTION" dbType="int"  nullValue="-1"/>
+			<result property="INTISCHECK_STAY_TIME" column="INTISCHECK_STAY_TIME" dbType="int"  nullValue="-1"/>
+			<result property="NEED_CHECK_COUNT" column="NEED_CHECK_COUNT" dbType="int"/>
+			<result property="INTISACTIVE" column="INTISACTIVE" dbType="int"/>
+			<result property="INTISDELETE" column="INTISDELETE" dbType="int"/>
+			<result property="CREATEUSERID" column="CREATEUSERID" dbType="Varchar"  nullValue="-1"/>
+			<result property="DEVICE_TYPE" column="DEVICE_TYPE" dbType="Varchar"  nullValue="-1"/>
+			<result property="CREATEDATETIME" column="CREATEDATETIME" />
+			<result property="UPDATEUSERID" column="UPDATEUSERID" dbType="Varchar"  nullValue="-1"/>
+			<result property="UPDATEDATETIME" column="UPDATEDATETIME"/>
+			<result property="COMPANYID" column="COMPANYID" />
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<!--根据门岗ID查询监控设备-->
+		<select id="DOOR_DISCERN_DEVICE.QueryForListByPastId" resultMap="Select_DOOR_DISCERN_DEVICE" parameterClass="string">
+			SELECT
+			a.ID
+			, a.PAST_ID
+			, a.PAST_NO
+			,a.PAST_NAME
+			, a.CONTROLLER_NO
+			, a.CONTROLLER_NAME
+			, a.CAMERA_TYPE
+			, a.CAMERA_IP
+			, a.CAMERA_NAME
+			, a.CAMERA_PSW
+			, a.INTISONEINONEOUT
+			, a.USED_RESTRICTION
+			, a.INTISCHECK_STAY_TIME
+			, a.NEED_CHECK_COUNT
+			,a.INTISACTIVE
+			,a.INTISDELETE
+			,a.CREATEUSERID
+			,a.DEVICE_TYPE
+			,a.CREATEDATETIME
+			,a.UPDATEUSERID
+			,a.UPDATEDATETIME
+			,a.COMPANYID
+			FROM DOOR_DISCERN_DEVICE a
+			where a.PAST_ID=#value#
+		</select>
+	</statements>
+
+
+
+</sqlMap>

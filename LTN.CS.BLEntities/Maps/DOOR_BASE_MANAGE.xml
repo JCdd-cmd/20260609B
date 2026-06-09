@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_BASE_MANAGE"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_BASE_MANAGE" class="DOOR_BASE_MANAGE">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="AREA_ID" column="AREA_ID" dbType="VarChar"/>
+			<result property="PAST_NO" column="PAST_NO" dbType="VarChar"/>
+			<result property="PAST_NAME" column="PAST_NAME" dbType="VarChar"  nullValue="-1"/>
+			<result property="PAST_DESC" column="PAST_DESC" dbType="VarChar"/>
+			<result property="PAST_PC_IP" column="PAST_PC_IP" dbType="VarChar"/>
+			<result property="PAST_LED_IP" column="PAST_LED_IP" dbType="Varchar"  nullValue="-1"/>
+			<result property="PAST_VEDIO_IP" column="PAST_VEDIO_IP" dbType="Varchar"  nullValue="-1"/>
+			<result property="PAST_VEDIO_NAME" column="PAST_VEDIO_NAME" dbType="VarChar"/>
+			<result property="PAST_NUM" column="PAST_NUM" dbType="VarChar"/>
+			<result property="INTISACTIVE" column="INTISACTIVE" dbType="int"/>
+			<result property="INTISDELETE" column="INTISDELETE" dbType="int"/>
+			<result property="CREATEUSERID" column="CREATEUSERID" dbType="VarChar"/>
+			<result property="UPDATEUSERID" column="UPDATEUSERID" dbType="VarChar"/>
+			<result property="INT_IS_DOUBLE_DOOR" column="INT_IS_DOUBLE_DOOR" dbType="int"/>
+			<result property="INT_IS_CLOSED_LOOP" column="INT_IS_CLOSED_LOOP" dbType="int"/>
+			<result property="IN_DZ" column="IN_DZ"/>
+			<result property="OUT_DZ" column="OUT_DZ"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<select id="DOOR_BASE_MANAGE.QueryByPcIp" resultMap="Select_DOOR_BASE_MANAGE" parameterClass="string">
+			SELECT
+			a.ID
+			,a.AREA_ID
+			, a.PAST_NO
+			,a.PAST_NAME
+			, a.PAST_DESC
+			,a.PAST_PC_IP
+			, a.PAST_LED_IP
+			, a.PAST_VEDIO_IP
+			, a.PAST_VEDIO_NAME
+			, a.PAST_VEDIO_PSW
+			, a.PAST_NUM
+			,a.INTISACTIVE
+			,a.INTISDELETE
+			,a.CREATEUSERID
+			,a.UPDATEUSERID
+			,a.INT_IS_DOUBLE_DOOR
+			,a.INT_IS_CLOSED_LOOP
+			,a.IN_DZ
+			,a.OUT_DZ
+			FROM DOOR_BASE_MANAGE a			
+			where a.PAST_PC_IP=#value#
+		</select>
+
+ 
+	</statements>
+
+
+
+</sqlMap>

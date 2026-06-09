@@ -1,0 +1,289 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<objects xmlns="http://www.springframework.net"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns:wcf="http://www.springframework.net/wcf"
+         xsi:schemaLocation="http://www.springframework.net http://www.springframework.net/schema/objects/spring-objects-1.3.xsd
+          http://www.springframework.net http://www.springframework.net/schema/aop/spring-aop-1.1.xsd
+         ">
+	<!-- ***********************  Dao配置 -bgin***************************-->
+	<!-- 用户-->
+	<object name="BM_UserDao"
+		 type="LTN.CS.BaseDao.BM.Implement.BM_UserDaoImpl, LTN.CS.BaseDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+	<object name="TS_EmployeeDao"
+	   type="LTN.CS.BLDao.Demo.Implement.TS_EmployeeDaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+	<!-- 车辆门禁门岗管理-->
+	<object name="GI_Cars_Guard_PastDao"
+	type="LTN.CS.BLDao.GI.Implement.GI_Cars_Guard_PastDaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+
+	<object name="DOOR_AREA_MSGDao"
+	type="LTN.CS.BLDao.DO.Implement.DOOR_AREA_MSGDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="DOOR_BASE_MANAGEDao"
+  type="LTN.CS.BLDao.DO.Implement.DOOR_BASE_MANAGEDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="DOOR_CARS_INRECORDDao"
+  type="LTN.CS.BLDao.DO.Implement.DOOR_CARS_INRECORDDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="DOOR_CARS_OUTRECORDDao"
+  type="LTN.CS.BLDao.DO.Implement.DOOR_CARS_OUTRECORDDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="DOOR_CARS_RECORD_FINISHEDDao"
+  type="LTN.CS.BLDao.DO.Implement.DOOR_CARS_RECORD_FINISHEDDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="DOOR_CARS_RECORD_UNFINISHEDDao"
+  type="LTN.CS.BLDao.DO.Implement.DOOR_CARS_RECORD_UNFINISHEDDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+
+	<object name="DOOR_DISCERN_DEVICEDao"
+  type="LTN.CS.BLDao.DO.Implement.DOOR_DISCERN_DEVICEDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="CAR_AUTHORIZATION_MAINDao"
+  type="LTN.CS.BLDao.DO.Implement.CAR_AUTHORIZATION_MAINDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="CAR_AUTHORIZATION_DETAILDao"
+  type="LTN.CS.BLDao.DO.Implement.CAR_AUTHORIZATION_DETAILDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="CAR_BASE_MANAGEDao"
+  type="LTN.CS.BLDao.DO.Implement.CAR_BASE_MANAGEDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="DOOR_CARRESULTDao"
+  type="LTN.CS.BLDao.DO.Implement.DOOR_CARRESULTDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="PM_Bill_CarsDao"
+  type="LTN.CS.BLDao.DO.Implement.PM_Bill_CarsDaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+	<object name="SM_MATERIEL_LEVELONEDao"
+  type="LTN.CS.BLDao.DO.Implement.SM_MATERIEL_LEVELONEDaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+	<object name="SM_MATERIEL_LEVELTWODao"
+  type="LTN.CS.BLDao.DO.Implement.SM_MATERIEL_LEVELTWODaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+	<object name="NEWIM_ErpMaterielInfoHisDao"
+  type="LTN.CS.BLDao.DO.Implement.NEWIM_ErpMaterielInfoHisDaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+
+	<object name="CM_WZCarsInfo_Dao"
+type="LTN.CS.BLDao.CM.Implement.CM_WZCarsInfo_DaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+	<object name="CM_BASIC_BUSINESS_Dao"
+type="LTN.CS.BLDao.CM.Implement.CM_BASIC_BUSINESS_DaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+
+
+
+	<object name="CM_CarExceptionInfo_Dao"
+type="LTN.CS.BLDao.CM.Implement.CM_CarExceptionInfo_DaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+
+	<object name="BLACK_LISTDao"
+type="LTN.CS.BLDao.DO.Implement.BLACK_LISTDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+
+
+	<object name="DOOR_OpenInfoDao"
+type="LTN.CS.BLDao.DO.Implement.DOOR_OpenInfoDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+
+	<object name="SM_MaterielInfo_Dao"
+type="LTN.CS.BLDao.SM.Implement.SM_MaterielInfo_DaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+
+	<object name="PM_Pond_Bill_Cars_Dao"
+type="LTN.CS.BLDao.PM.Implement.PM_Pond_Bill_Cars_DaoImpl, LTN.CS.BLDao" parent="BaseDaoForBaseDB" singleton="false" >
+	</object>
+
+
+
+	<object name="Door_CarEmsionInfoDao"
+type="LTN.CS.BLDao.DO.Implement.Door_CarEmsionInfoDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+
+	<object name="CAR_DISPATCH_ORIGINALDao"
+type="LTN.CS.BLDao.DO.Implement.CAR_DISPATCH_ORIGINALDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+
+	<object name="DRIVER_MSG_POOLDao"
+type="LTN.CS.BLDao.DO.Implement.DRIVER_MSG_POOLDaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+
+	<object name="DOOR_SHOWINFODao"
+type="LTN.CS.BLDao.DO.Implement.DOOR_SHOWINFODaoImpl, LTN.CS.BLDao" parent="BaseDaoForORADB" singleton="false" >
+	</object>
+	<!-- ***********************  Dao配置 -end***************************-->
+
+	<!-- ***********************  Service配置 -bgin***************************-->
+
+
+	<object name="BLACK_LIST_Service"
+type="LTN.CS.BLService.DO.Implement.BLACK_LIST_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="BLACK_LISTDao"></property>
+	</object>
+
+
+	<object name="DOOR_CARRESULT_Service"
+  type="LTN.CS.BLService.DO.Implement.DOOR_CARRESULT_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_CARRESULTDao"></property>
+	</object>
+
+
+	<object name="PM_Bill_Cars_Service"
+  type="LTN.CS.BLService.DO.Implement.PM_Bill_Cars_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="PM_Bill_CarsDao"></property>
+	</object>
+
+	<object name="SM_MATERIEL_LEVELONE_Service"
+  type="LTN.CS.BLService.DO.Implement.SM_MATERIEL_LEVELONE_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="SM_MATERIEL_LEVELONEDao"></property>
+	</object>
+
+	<object name="SM_MATERIEL_LEVELTWO_Service"
+  type="LTN.CS.BLService.DO.Implement.SM_MATERIEL_LEVELTWO_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="SM_MATERIEL_LEVELTWODao"></property>
+	</object>
+
+	<object name="NEWIM_ErpMaterielInfoHis_Service"
+  type="LTN.CS.BLService.DO.Implement.NEWIM_ErpMaterielInfoHis_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="NEWIM_ErpMaterielInfoHisDao"></property>
+	</object>
+
+
+
+	<object name="CAR_BASE_MANAGE_Service"
+  type="LTN.CS.BLService.DO.Implement.CAR_BASE_MANAGE_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="CAR_BASE_MANAGEDao"></property>
+	</object>
+
+	<object name="CAR_AUTHORIZATION_DETAIL_Service"
+type="LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_DETAIL_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="CAR_AUTHORIZATION_DETAILDao"></property>
+	</object>
+
+	<object name="CAR_AUTHORIZATION_MAIN_Service"
+  type="LTN.CS.BLService.DO.Implement.CAR_AUTHORIZATION_MAIN_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="CAR_AUTHORIZATION_MAINDao"></property>
+	</object>
+
+
+	<object name="DOOR_DISCERN_DEVICE_Service"
+  type="LTN.CS.BLService.DO.Implement.DOOR_DISCERN_DEVICE_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_DISCERN_DEVICEDao"></property>
+	</object>
+
+
+	<object name="DOOR_CARS_RECORD_UNFINISHED_Service"
+  type="LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_UNFINISHED_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_CARS_RECORD_UNFINISHEDDao"></property>
+	</object>
+
+	<object name="DOOR_CARS_RECORD_FINISHED_Service"
+  type="LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_CARS_RECORD_FINISHEDDao"></property>
+	</object>
+
+	<object name="DOOR_CARS_OUTRECORD_Service"
+	type="LTN.CS.BLService.DO.Implement.DOOR_CARS_OUTRECORD_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_CARS_OUTRECORDDao"></property>
+	</object>
+
+	<object name="DOOR_CARS_INRECORD_Service"
+	type="LTN.CS.BLService.DO.Implement.DOOR_CARS_INRECORD_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_CARS_INRECORDDao"></property>
+	</object>
+
+	<object name="DOOR_BASE_MANAGE_Service"
+	type="LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_BASE_MANAGEDao"></property>
+	</object>
+
+	<object name="DOOR_AREA_MSG_Service"
+	  type="LTN.CS.BLService.DO.Implement.DOOR_AREA_MSG_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_AREA_MSGDao"></property>
+	</object>
+
+	<object name="CM_CarExceptionInfo_Service"
+    type="LTN.CS.BLService.CM.Implement.CM_CarExceptionInfo_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="CM_CarExceptionInfo_Dao"></property>
+	</object>
+
+	<object name="DOOR_OpenInfo_Service"
+type="LTN.CS.BLService.DO.Implement.DOOR_OpenInfo_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_OpenInfoDao"></property>
+	</object>
+
+	<object name="CM_WZCarsInfo_Service"
+        type="LTN.CS.BLService.CM.Implement.CM_WZCarsInfo_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="CM_WZCarsInfo_Dao"></property>
+	</object>
+
+	<object name="CM_BASIC_BUSINESS_Service"
+        type="LTN.CS.BLService.CM.Implement.CM_BASIC_BUSINESS_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="CM_BASIC_BUSINESS_Dao"></property>
+	</object>
+
+
+	<object name="SM_MaterielInfo_Service"
+	type="LTN.CS.BLService.SM.Implement.SM_MaterielInfo_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="SM_MaterielInfo_Dao"></property>
+	</object>
+
+	<object name="PM_Pond_Bill_Cars_Service"
+type="LTN.CS.BLService.PM.Implement.PM_Pond_Bill_Cars_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="PM_Pond_Bill_Cars_Dao"></property>
+	</object>
+
+
+	<object name="Door_CarEmsionInfoService"
+	type="LTN.CS.BLService.DO.Implement.Door_CarEmsionInfoServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="Door_CarEmsionInfoDao"></property>
+	</object>
+
+
+	<object name="CAR_DISPATCH_ORIGINAL_Service"
+	type="LTN.CS.BLService.DO.Implement.CAR_DISPATCH_ORIGINAL_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="CAR_DISPATCH_ORIGINALDao"></property>
+	</object>
+
+
+
+	<object name="DRIVER_MSG_POOL_Service"
+	type="LTN.CS.BLService.DO.Implement.DRIVER_MSG_POOL_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DRIVER_MSG_POOLDao"></property>
+	</object>
+
+
+	<object name="DOOR_SHOWINFO_Service"
+	type="LTN.CS.BLService.DO.Implement.DOOR_SHOWINFO_ServiceImpl, LTN.CS.BLService" singleton="false" >
+		<property name="MainDao" ref="DOOR_SHOWINFODao"></property>
+	</object>
+
+
+</objects>

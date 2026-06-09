@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<sqlMap namespace="Common" 
+xmlns="http://ibatis.apache.org/mapping" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<alias>
+		<typeAlias alias="BaseUserEntity" type="LTN.CS.Base.BaseComm.BaseUserEntity, LTN.CS.Base"/>  <!-- 基础用户类别名 -->
+    <typeAlias alias="BaseEntity" type="LTN.CS.Base.BaseComm.BaseEntity, LTN.CS.Base"/>         <!-- 实体基类别名 -->
+  </alias>  
+
+	<resultMaps>
+    <!-- baseUserEntity-create对照表 -->
+    <resultMap id="baseUserEntity-create" class="BaseUserEntity" keys="IntId">
+      <result property="IntId"	  column="I_CreateUserId" />
+      <result property="UserName"	  column="C_CreateUserName" />
+      <result property="UserNickName"	  column="C_CreateUserNickName" />
+    </resultMap>
+    <!-- baseUserEntity-update对照表 -->
+    <resultMap id="baseUserEntity-update" class="BaseUserEntity" keys="IntId">
+      <result property="IntId"	  column="I_UpdateUserId" />
+      <result property="UserName"	  column="C_UpdateUserName" />
+      <result property="UserNickName"	  column="C_UpdateUserNickName" />
+    </resultMap> 
+    <!-- 实体基类查询对照表-没有启用禁用 -->
+    <resultMap id="baseEntity-extends-NoDataFlag" class="BaseEntity">
+      <result property="CreateTime" column="D_CreateTime" />
+      <result property="UpdateTime" column="D_UpdateTime" />
+      <result property="CreateUser"	 resultMapping="Common.baseUserEntity-create" />
+      <result property="UpdateUser"	  resultMapping="Common.baseUserEntity-update" />
+    </resultMap>
+    <!-- 实体基类查询对照表-包含启用禁用 -->
+    <resultMap id="baseEntity-extends-HasDataFlag"  class="BaseEntity" extends="baseEntity-extends-NoDataFlag">
+      <result property="DataFlag" column="I_DataFlag" dbType="Bit" type="bool?"/>
+    </resultMap>
+  </resultMaps>
+
+ 
+  <statements>
+    <!-- Query for DataTable -->
+    <select id="Common.DBDate"  resultClass="DateTime" >
+      select GETDATE()
+    </select>
+
+    <!-- Query for DataTable -->
+    <select id="Common.QueryCountByCustomSQL"  resultClass="int"  parameterClass="Hashtable">
+      select  Count(1)  from $tableName$
+      <dynamic prepend="where">
+        <isParameterPresent>
+          <isNotEmpty prepend="and" property="condition" >
+            $condition$
+          </isNotEmpty>
+        </isParameterPresent>
+      </dynamic>
+    </select>
+
+    <procedure id="Common.ps_QueryData" parameterClass="Hashtable" resultClass="Hashtable">
+      $procedureName$
+      @{Param1,column=Param1,direction=Input},
+      @{Param2,column=Param2,direction=Input},
+      @{Param3,column=Param3,direction=Input},
+      @{Param4,column=Param4,direction=Input},
+      @{Param5,column=Param5,direction=Input},
+      @{Param6,column=Param6,direction=Input},
+      @{Param7,column=Param7,direction=Input},
+      @{Param8,column=Param8,direction=Input},
+      @{Param9,column=Param9,direction=Input},
+      @{Param10,column=Param10,direction=Input},
+    </procedure>
+
+    <procedure id="Common.ps_QueryDataForDataTable" parameterClass="Hashtable" resultClass="data">
+      $procedureName$
+      @{Param1,column=Param1,direction=Input},
+      @{Param2,column=Param2,direction=Input},
+      @{Param3,column=Param3,direction=Input},
+      @{Param4,column=Param4,direction=Input},
+      @{Param5,column=Param5,direction=Input},
+      @{Param6,column=Param6,direction=Input},
+      @{Param7,column=Param7,direction=Input},
+      @{Param8,column=Param8,direction=Input},
+      @{Param9,column=Param9,direction=Input},
+      @{Param10,column=Param10,direction=Input},
+    </procedure>
+	</statements>
+
+	<!--<parameterMaps>
+     
+     
+		
+	</parameterMaps>-->
+	
+</sqlMap>

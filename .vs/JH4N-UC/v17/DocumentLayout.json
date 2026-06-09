@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB6B2B4-9CE7-4C94-BC6F-50D214288F83}|LTN.CS.BLEntities\\LTN.CS.BLEntities.csproj|d:\\createnewgit\\dftgxxxx\\\u4E0A\u4F4D\u673A\\ltn.cs_mssql\\jh4n-new\\jh4n\\ltn.cs.blentities\\maps\\car_authorization_main.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3CB6B2B4-9CE7-4C94-BC6F-50D214288F83}|LTN.CS.BLEntities\\LTN.CS.BLEntities.csproj|solutionrelative:ltn.cs.blentities\\maps\\car_authorization_main.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DF8463-37D7-4DAA-A571-A1755AB39B8A}|LTN.CS.BLForm\\LTN.CS.BLForm.csproj|D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\ltn.cs.blform\\baseform\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DF8463-37D7-4DAA-A571-A1755AB39B8A}|LTN.CS.BLForm\\LTN.CS.BLForm.csproj|solutionrelative:ltn.cs.blform\\baseform\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB6B2B4-9CE7-4C94-BC6F-50D214288F83}|LTN.CS.BLEntities\\LTN.CS.BLEntities.csproj|D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\ltn.cs.blentities\\do\\door_cars_record_finished.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CB6B2B4-9CE7-4C94-BC6F-50D214288F83}|LTN.CS.BLEntities\\LTN.CS.BLEntities.csproj|solutionrelative:ltn.cs.blentities\\do\\door_cars_record_finished.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4A1B3D-A2FC-470E-AA4A-31C4F349C7F5}|LTN.CS.Core\\LTN.CS.Core.csproj|D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\ltn.cs.core\\baseservice\\baseserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4A1B3D-A2FC-470E-AA4A-31C4F349C7F5}|LTN.CS.Core\\LTN.CS.Core.csproj|solutionrelative:ltn.cs.core\\baseservice\\baseserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D0929A3-0370-40AE-83EF-DFE6FA142D84}|LTN.CS.Entrance\\LTN.CS.Entrance.csproj|D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\ltn.cs.entrance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D0929A3-0370-40AE-83EF-DFE6FA142D84}|LTN.CS.Entrance\\LTN.CS.Entrance.csproj|solutionrelative:ltn.cs.entrance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CAR_AUTHORIZATION_MAIN.xml",
+              "DocumentMoniker": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.BLEntities\\Maps\\CAR_AUTHORIZATION_MAIN.xml",
+              "RelativeDocumentMoniker": "LTN.CS.BLEntities\\Maps\\CAR_AUTHORIZATION_MAIN.xml",
+              "ToolTip": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.BLEntities\\Maps\\CAR_AUTHORIZATION_MAIN.xml",
+              "RelativeToolTip": "LTN.CS.BLEntities\\Maps\\CAR_AUTHORIZATION_MAIN.xml",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAswPYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-28T09:10:58.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.BLForm\\BaseForm\\MainForm.cs",
+              "RelativeDocumentMoniker": "LTN.CS.BLForm\\BaseForm\\MainForm.cs",
+              "ToolTip": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.BLForm\\BaseForm\\MainForm.cs",
+              "RelativeToolTip": "LTN.CS.BLForm\\BaseForm\\MainForm.cs",
+              "ViewState": "AgIAAFkNAAAAAAAAAAAgwGcNAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T06:11:23.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseServiceImpl.cs",
+              "DocumentMoniker": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.Core\\BaseService\\BaseServiceImpl.cs",
+              "RelativeDocumentMoniker": "LTN.CS.Core\\BaseService\\BaseServiceImpl.cs",
+              "ToolTip": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.Core\\BaseService\\BaseServiceImpl.cs",
+              "RelativeToolTip": "LTN.CS.Core\\BaseService\\BaseServiceImpl.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAcwNQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T01:13:39.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DOOR_CARS_RECORD_FINISHED.cs",
+              "DocumentMoniker": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.BLEntities\\DO\\DOOR_CARS_RECORD_FINISHED.cs",
+              "RelativeDocumentMoniker": "LTN.CS.BLEntities\\DO\\DOOR_CARS_RECORD_FINISHED.cs",
+              "ToolTip": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.BLEntities\\DO\\DOOR_CARS_RECORD_FINISHED.cs",
+              "RelativeToolTip": "LTN.CS.BLEntities\\DO\\DOOR_CARS_RECORD_FINISHED.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:06:15.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.Entrance\\Program.cs",
+              "RelativeDocumentMoniker": "LTN.CS.Entrance\\Program.cs",
+              "ToolTip": "D:\\CreateNewGit\\DFTGXXXX\\\u4E0A\u4F4D\u673A\\LTN.CS_MSSQL\\JH4N-New\\JH4N\\LTN.CS.Entrance\\Program.cs",
+              "RelativeToolTip": "LTN.CS.Entrance\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T07:32:12.866Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

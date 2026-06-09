@@ -1,0 +1,24 @@
+2025-10-22 14:31:53,857 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-22 14:31:55,942 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-22 15:16:19,607 [Spring.Objects.Factory.Support.DefaultListableObjectFactory] [1] ERROR Spring.Objects.Factory.Support.DefaultListableObjectFactory - GetObjectInternal: error obtaining object BaseDataMapDaoFactoryForBaseDB
+2025-10-22 15:16:57,057 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 15:16:59,996 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - 无法在结果集中找到指定的列
+2025-10-22 15:18:52,491 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 15:18:55,330 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - 无法在结果集中找到指定的列
+2025-10-22 15:19:52,486 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 15:19:55,543 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - 无法在结果集中找到指定的列
+2025-10-22 15:20:23,688 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 15:22:06,254 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 15:24:36,766 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 15:56:14,420 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 16:21:45,879 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 16:52:30,181 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 19:48:07,826 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 20:16:16,474 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 20:49:36,826 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 21:40:11,555 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 21:43:44,901 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 22:11:05,833 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 22:13:19,569 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 22:28:38,484 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-22 23:00:34,194 [LTN.CS.BLService.DO.Implement.CAR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.CAR_BASE_MANAGE_ServiceImpl - ORA-03135: 连接失去联系

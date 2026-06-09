@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="TS_Employee" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+  <cacheModels>
+    <cacheModel id="TS_Employee.lru-cache" type="FIFO" flushInterval="5" size="500" />     <!--源码中定时清理缓存时间单位为分钟,修改给秒级（李志勇）-->
+  </cacheModels>
+  <!--  查询对应关系 -->
+	<resultMaps>
+		<resultMap id="ts_employee" class="TS_Employee" extends="Common.baseEntity-extends-HasDataFlag">
+			<result property="IntId" column="I_IntId" />
+			<result property="EmpNo" column="C_EmpNO" />
+      <result property="EmpName" column="C_EmpName" />
+      <result property="Gender.IntValue" column="I_Gender" />
+      <result property="Birthday" column="D_Birthday" />
+      <result property="Education.IntValue" column="I_Enducation" nullValue="-1" />
+      <result property="PhoneNo" column="C_PhoneNo" />
+      <result property="WeChart" column="C_WeChart" />
+      <result property="WorkUnitId" column="I_WorkUnitId" />
+      <result property="WorkUnit" column="C_WorkUnit" />
+      <result property="Address" column="C_Address" />
+      <result property="Experience" column="C_Experience" />
+      <result property="DictionaryTest.IntId" column="I_DictionaryTestId" nullValue="0" />
+      <result property="DictionaryTest.StrDicFieldA" column="C_DictionaryTestStrDicFieldA" nullValue="" />
+		</resultMap>
+	</resultMaps>
+	<!--statement配置-->
+	<statements>
+     <!--查询所有人员-->
+		<select id="TS_Employee.QueryForList" resultMap="ts_employee" >
+      SELECT
+      a.I_IntId
+      , a.C_EmpNO
+      , a.C_EmpName
+      , a.I_Gender
+      , a.D_Birthday
+      , a.I_Enducation
+      , a.C_PhoneNo
+      , a.C_WeChart
+      , a.C_Address
+      , a.I_WorkUnitId
+      , a.C_WorkUnit
+      , a.C_Experience
+      ,a.D_CreateTime
+      ,a.I_CreateUserId
+      ,a.D_UpdateTime
+      ,a.I_UpdateUserId
+      ,a.I_DictionaryTestId
+      ,g.C_StrDicFieldA  C_DictionaryTestStrDicFieldA
+      ,a.I_DataFlag
+      ,e.C_UserName as C_CreateUserName
+      ,f.C_UserName as C_UpdateUserName
+      ,e.C_UserNickName as C_CreateUserNickName
+      ,f.C_UserNickName as C_UpdateUserNickName
+      FROM [dbo].[TS_Employee] a
+      left join [dbo].BM_USER e on a.I_CREATEUSERId = e.I_INTID
+      left join [dbo].BM_USER f on a.I_UPDATEUSERId = f.I_INTID
+      left join [dbo].BM_Dictionary_Detail g on a.I_DictionaryTestId = g.I_INTID
+      order by  a.I_IntId desc
+    </select>
+    
+    <!--  查询对象-根据人员工号 -->
+    <select id="TS_Employee.QueryForListByNo" resultMap="ts_employee" parameterClass="string"  >
+      SELECT
+      a.I_IntId
+      , a.C_EmpNO
+      , a.C_EmpName
+      , a.I_Gender
+      , a.D_Birthday
+      , a.I_Enducation
+      , a.C_PhoneNo
+      , a.C_WeChart
+      , a.C_Address
+      , a.I_WorkUnitId
+      , a.C_WorkUnit
+      , a.C_Experience
+      ,a.D_CreateTime
+      ,a.I_CreateUserId
+      ,a.D_UpdateTime
+      ,a.I_UpdateUserId
+      ,a.I_DictionaryTestId
+      ,g.C_StrDicFieldA  C_DictionaryTestStrDicFieldA
+      ,a.I_DataFlag
+      ,e.C_UserName as C_CreateUserName
+      ,f.C_UserName as C_UpdateUserName
+      ,e.C_UserNickName as C_CreateUserNickName
+      ,f.C_UserNickName as C_UpdateUserNickName
+      FROM [dbo].[TS_Employee] a
+      left join [dbo].BM_USER e on a.I_CREATEUSERId = e.I_INTID
+      left join [dbo].BM_USER f on a.I_UPDATEUSERId = f.I_INTID
+      left join [dbo].BM_Dictionary_Detail g on a.I_DictionaryTestId = g.I_INTID
+      where  a.C_EmpNO=#value#
+    </select>
+    
+
+    <!--进阶查询人员-->
+    <select id="TS_Employee.QueryForListByDic" resultMap="ts_employee"  parameterClass="Hashtable">
+      SELECT
+      a.I_IntId
+      , a.C_EmpNO
+      , a.C_EmpName
+      , a.I_Gender
+      , a.D_Birthday
+      , a.I_Enducation
+      , a.C_PhoneNo
+      , a.C_WeChart
+      , a.C_Address
+      , a.I_WorkUnitId
+      , a.C_WorkUnit
+      , a.C_Experience
+      ,a.D_CreateTime
+      ,a.I_CreateUserId
+      ,a.D_UpdateTime
+      ,a.I_UpdateUserId
+      ,a.I_DictionaryTestId
+      ,g.C_StrDicFieldA  C_DictionaryTestStrDicFieldA
+      ,a.I_DataFlag
+      ,e.C_UserName as C_CreateUserName
+      ,f.C_UserName as C_UpdateUserName
+      ,e.C_UserNickName as C_CreateUserNickName
+      ,f.C_UserNickName as C_UpdateUserNickName
+      FROM [dbo].[TS_Employee] a
+      left join [dbo].BM_USER e on a.I_CREATEUSERId = e.I_INTID
+      left join [dbo].BM_USER f on a.I_UPDATEUSERId = f.I_INTID
+      left join [dbo].BM_Dictionary_Detail g on a.I_DictionaryTestId = g.I_INTID
+      <dynamic prepend="where">
+        <isParameterPresent>
+          <isNotNull prepend="AND" property="EmpNo" >
+            C_EmpNO like '%$EmpNo$%'
+          </isNotNull>
+          <isNotNull prepend="AND" property="EmpName">
+            C_EmpName like '%$EmpName$%'
+          </isNotNull>
+        </isParameterPresent>
+      </dynamic>
+      order by  a.I_IntId desc
+    </select>
+    
+    <!--新增人员-->
+    <insert id="TS_Employee.Insert"  parameterClass="TS_Employee" >
+      <selectKey property="IntId" type="pre" resultClass="int">
+        select next value for Seq_TS_Employee
+      </selectKey>
+      INSERT INTO  [dbo].[TS_Employee]
+      (
+      [I_IntId]
+      ,[C_EmpNO]
+      ,[C_EmpName]
+      ,[I_Gender]
+      ,[D_Birthday]
+      ,[I_Enducation]
+      ,[C_PhoneNo]
+      ,[C_WeChart]
+      ,[I_WorkUnitId]
+      ,[C_WorkUnit]
+      ,[C_Address]
+      ,[C_Experience]
+      ,[I_DictionaryTestId]
+      ,[I_DataFlag]
+      ,D_CreateTime
+      ,I_CreateUserId
+      ,D_UpdateTime
+      ,I_UpdateUserId
+      )
+      VALUES
+      (
+      #IntId#
+      ,#EmpNo#
+      ,#EmpName#
+      ,#Gender.IntValue#
+      ,#Birthday#
+      ,#Education.IntValue,nullValue=-1#
+      ,#PhoneNo#
+      ,#WeChart#
+      ,#WorkUnitId#
+      ,#WorkUnit#
+      ,#Address#
+      ,#Experience#
+      ,#DictionaryTest.IntId#
+      ,#DataFlag#
+      ,Getdate()
+      ,#CreateUser.IntId#
+      ,Getdate()
+      ,#UpdateUser.IntId#
+      )
+    </insert>
+
+    <!--禁用-->
+    <update id="TS_Employee.Disabled"  parameterClass="TS_Employee">
+      update TS_Employee set
+      I_DataFlag = #DataFlag#
+      ,D_UpdateTime=Getdate()
+      ,I_UpdateUserId = #UpdateUser.IntId# where I_IntId = #IntId#
+    </update>
+    
+    <!--修改人员-->
+    <update  id="TS_Employee.Update" parameterClass="TS_Employee" >
+      UPDATE [dbo].[TS_Employee]
+      SET
+      [C_EmpNO] = #EmpNo#
+      ,[C_EmpName] =  #EmpName#
+      ,[I_Gender] = #Gender.IntValue#
+      ,[D_Birthday] = #Birthday#
+      ,[I_Enducation] = #Education.IntValue,nullValue=-1#
+      ,[C_PhoneNo] = #PhoneNo#
+      ,[C_WeChart] = #WeChart#
+      ,[I_WorkUnitId] = #WorkUnitId#
+      ,[C_WorkUnit] = #WorkUnit#
+      ,[C_Address] = #Address#
+      ,[C_Experience] = #Experience#
+      ,[I_DictionaryTestId] = #DictionaryTest.IntId#
+      ,D_UpdateTime=Getdate()
+      ,I_UpdateUserId = #UpdateUser.IntId#
+      where I_IntId= #IntId#
+    </update>
+    
+    <!--删除人员-->
+    <delete  id="TS_Employee.Delete" parameterClass="TS_Employee">
+      delete from  [dbo].[TS_Employee] where I_IntId= #IntId#
+    </delete>
+    
+    
+  </statements>
+</sqlMap>

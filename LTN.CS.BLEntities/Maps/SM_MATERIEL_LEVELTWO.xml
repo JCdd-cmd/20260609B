@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="SM_MATERIEL_LEVELTWO" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_SM_MATERIEL_LEVELTWO" class="SM_MATERIEL_LEVELTWO">
+			<result property="I_IntId" column="I_IntId" dbType="Int"/>
+			<result property="I_MainId" column="I_MainId" dbType="int"/>
+			<result property="C_MaterielCode" column="C_MaterielCode" dbType="VarChar"/>
+			<result property="C_MaterielName" column="C_MaterielName"/>
+			<result property="C_MaterielSpec" column="C_MaterielSpec" dbType="Varchar"/>
+			<result property="D_CreateTime" column="D_CreateTime"/>
+			<result property="D_UpDateTime" column="D_UpDateTime"/>
+		</resultMap>
+	</resultMaps>
+	
+
+	<statements>
+
+		
+
+		<select id="SM_MATERIEL_LEVELTWO.QueryByMaterielName" resultMap="Select_SM_MATERIEL_LEVELTWO" parameterClass="string">
+			SELECT
+			a.I_IntId
+			, a.I_MainId
+			, a.C_MaterielCode
+			,a.C_MaterielName
+			, a.C_MaterielSpec
+			, a.D_CreateTime
+			, a.D_UpDateTime
+			FROM SM_MATERIEL_LEVELTWO a
+			where a.C_MaterielName = #value#
+		</select>
+
+
+
+		
+	</statements>
+
+
+
+</sqlMap>

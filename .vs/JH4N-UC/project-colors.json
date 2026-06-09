@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "35df8463-37d7-4daa-a571-a1755ab39b8a": {
+      "ProjectGuid": "35df8463-37d7-4daa-a571-a1755ab39b8a",
+      "DisplayName": "LTN.CS.BLForm",
+      "ColorIndex": 0
+    },
+    "3cb6b2b4-9ce7-4c94-bc6f-50d214288f83": {
+      "ProjectGuid": "3cb6b2b4-9ce7-4c94-bc6f-50d214288f83",
+      "DisplayName": "LTN.CS.BLEntities",
+      "ColorIndex": 1
+    },
+    "008bcaf8-e3d9-46be-adfc-ca21737de46b": {
+      "ProjectGuid": "008bcaf8-e3d9-46be-adfc-ca21737de46b",
+      "DisplayName": "LTN.CS.BLService",
+      "ColorIndex": 2
+    },
+    "0733d205-8273-41f5-98a4-5437b7a23061": {
+      "ProjectGuid": "0733d205-8273-41f5-98a4-5437b7a23061",
+      "DisplayName": "LTN.CS.BLDao",
+      "ColorIndex": 3
+    },
+    "9d0929a3-0370-40ae-83ef-dfe6fa142d84": {
+      "ProjectGuid": "9d0929a3-0370-40ae-83ef-dfe6fa142d84",
+      "DisplayName": "LTN.CS.Entrance",
+      "ColorIndex": 4
+    },
+    "f1b89bf8-6920-4a22-a69d-6e6009c52fd2": {
+      "ProjectGuid": "f1b89bf8-6920-4a22-a69d-6e6009c52fd2",
+      "DisplayName": "LTN.CS.Base",
+      "ColorIndex": 5
+    },
+    "4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5": {
+      "ProjectGuid": "4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5",
+      "DisplayName": "LTN.CS.Core",
+      "ColorIndex": 6
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "杂项文件",
+      "ColorIndex": -1
+    },
+    "8ee6da1a-dfcf-4991-89b1-735d96e385f3": {
+      "ProjectGuid": "8ee6da1a-dfcf-4991-89b1-735d96e385f3",
+      "DisplayName": "LTN.CS.Resource",
+      "ColorIndex": 7
+    }
+  },
+  "NextColorIndex": 8
+}

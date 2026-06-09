@@ -1,0 +1,30 @@
+2025-10-27 09:14:07,683 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 09:51:42,454 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 09:51:45,164 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-27 09:51:47,269 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-27 10:12:00,367 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 10:12:03,001 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-27 10:12:05,128 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-27 10:13:06,694 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 10:13:09,361 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-27 10:13:17,789 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-27 10:13:42,177 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 10:13:44,690 [LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_BASE_MANAGE_ServiceImpl - Unable to open connection to "Oracle, ODP.NET Managed 4.121.2.0".
+2025-10-27 10:14:21,950 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 10:28:17,267 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 10:29:01,966 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 10:47:04,861 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 11:09:47,367 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 11:52:01,752 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 13:29:14,747 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 13:31:58,229 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 14:07:05,595 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 14:11:34,295 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 14:24:33,502 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 14:26:28,297 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 15:10:42,815 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 15:42:43,140 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 16:15:44,842 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 16:18:23,406 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 16:19:49,597 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)
+2025-10-27 16:26:58,019 [LTN.CS.BLForm.BaseForm.MainForm] [1] ERROR LTN.CS.BLForm.BaseForm.MainForm - main form  protected override void OnLoad(EventArgs e)

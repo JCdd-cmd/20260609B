@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="DOOR_CARS_RECORD_UNFINISHED"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_DOOR_CARS_RECORD_UNFINISHED" class="DOOR_CARS_RECORD_UNFINISHED">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="AUTHORIZATION_ID" column="AUTHORIZATION_ID" dbType="VarChar"/>
+			<result property="CARS_ID" column="CARS_ID" dbType="VarChar"/>
+			<result property="CARS_NO" column="CARS_NO" dbType="VarChar"  nullValue="-1"/>
+			<result property="RECORD_STATUS" column="RECORD_STATUS" dbType="VarChar"/>
+			<result property="IN_AREA_ID" column="IN_AREA_ID" dbType="VarChar"/>
+			<result property="IN_CONTROLLER_ID" column="IN_CONTROLLER_ID" dbType="Varchar"  nullValue="-1"/>
+			<result property="IN_CHANNEL_ID" column="IN_CHANNEL_ID" dbType="Varchar"  nullValue="-1"/>
+			<result property="IN_CHANNEL_NO" column="IN_CHANNEL_NO" dbType="VarChar"/>
+			<result property="IN_CHANNEL_NAME" column="IN_CHANNEL_NAME" />
+			<result property="IN_TIME" column="IN_TIME"/>
+			<result property="IN_MEDIUM" column="IN_MEDIUM" dbType="int"/>
+			<result property="IN_CARS_NO" column="IN_CARS_NO" dbType="VarChar"/>
+			<result property="IN_CARS_PLATECOLOR" column="IN_CARS_PLATECOLOR" dbType="VarChar"/>
+			<result property="IN_CARS_PICPATH" column="IN_CARS_PICPATH" dbType="VarChar"/>
+			<result property="OUT_AREA_ID" column="OUT_AREA_ID" dbType="VarChar"/>
+			<result property="OUT_CONTROLLER_ID" column="OUT_CONTROLLER_ID" dbType="VarChar"/>
+			<result property="OUT_CHANNEL_ID" column="OUT_CHANNEL_ID" />
+			<result property="OUT_CHANNEL_NO" column="OUT_CHANNEL_NO" />
+			<result property="OUT_CHANNEL_NAME" column="OUT_CHANNEL_NAME" />
+			<result property="OUT_TIME" column="OUT_TIME" />
+			<result property="OUT_MEDIUM" column="OUT_MEDIUM" />
+			<result property="OUT_CARS_NO" column="OUT_CARS_NO" />
+			<result property="OUT_CARS_PLATECOLOR" column="OUT_CARS_PLATECOLOR" />
+			<result property="OUT_CARS_PICPATH" column="OUT_CARS_PICPATH" />
+			<result property="INTISACTIVE" column="INTISACTIVE" />
+			<result property="INTISDELETE" column="INTISDELETE" />
+			<result property="CREATEUSERID" column="CREATEUSERID" />
+			<result property="CREATEDATETIME" column="CREATEDATETIME" />
+			<result property="UPDATEUSERID" column="UPDATEUSERID" />
+			<result property="UPDATEDATETIME" column="UPDATEDATETIME" />
+			<result property="COMPANYID" column="COMPANYID" />
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<!--新增入厂记录-->
+		<insert id="DOOR_CARS_RECORD_UNFINISHED.Insert" parameterClass="DOOR_CARS_RECORD_UNFINISHED">
+			<selectKey property="ID" type="pre" resultClass="int">
+				select  DOOR_CARS_RECORD_UNFINISHED_ID.NEXTVAL as ID from dual
+			</selectKey>
+			INSERT INTO DOOR_CARS_RECORD_UNFINISHED (
+			ID
+			, AUTHORIZATION_ID
+			,CARS_ID
+			, CARS_NO
+			, RECORD_STATUS
+			, IN_AREA_ID
+			, IN_CONTROLLER_ID
+			, IN_CHANNEL_ID
+			, IN_CHANNEL_NO
+			, IN_CHANNEL_NAME
+			,IN_TIME
+			, IN_MEDIUM
+			, IN_CARS_NO
+			, IN_CARS_PLATECOLOR
+			, IN_CARS_PICPATH
+			, OUT_AREA_ID
+			, OUT_CONTROLLER_ID
+			,OUT_CHANNEL_ID
+			, OUT_CHANNEL_NO
+			,OUT_CHANNEL_NAME
+			,OUT_TIME
+			,OUT_MEDIUM
+			,OUT_CARS_NO
+			,OUT_CARS_PLATECOLOR
+			,OUT_CARS_PICPATH
+			,INTISACTIVE
+			,INTISDELETE
+			,CREATEUSERID
+			,CREATEDATETIME
+			,UPDATEUSERID
+			,UPDATEDATETIME
+			,COMPANYID
+			) VALUES (
+			#ID#
+			,#AUTHORIZATION_ID#
+			,#CARS_ID#
+			,#CARS_NO#
+			,#RECORD_STATUS#
+			,#IN_AREA_ID#
+			,#IN_CONTROLLER_ID#
+			,#IN_CHANNEL_ID#
+			,#IN_CHANNEL_NO#
+			,#IN_CHANNEL_NAME#
+			,SYSDATE
+			,#IN_MEDIUM#
+			,#IN_CARS_NO#
+			,#IN_CARS_PLATECOLOR#
+			,#IN_CARS_PICPATH#
+			,#OUT_AREA_ID#
+			,#OUT_CONTROLLER_ID#
+			,#OUT_CHANNEL_ID#
+			,#OUT_CHANNEL_NO#
+			,#OUT_CHANNEL_NAME#
+			,#OUT_TIME#
+			,#OUT_MEDIUM#
+			,#OUT_CARS_NO#
+			,#OUT_CARS_PLATECOLOR#
+			,#OUT_CARS_PICPATH#
+			,#INTISACTIVE#
+			,#INTISDELETE#
+			,#CREATEUSERID#
+			,SYSDATE
+			,#UPDATEUSERID#
+			,SYSDATE
+			,#COMPANYID#
+			)
+		</insert>
+
+		<delete id="DeleteUnfishedRecordByAuthorizationID" parameterClass="string">
+			DELETE FROM DOOR_CARS_RECORD_UNFINISHED
+			WHERE
+			AUTHORIZATION_ID = #Vaule#
+		</delete>
+	</statements>
+
+
+
+</sqlMap>

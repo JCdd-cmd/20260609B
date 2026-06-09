@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="CAR_BASE_MANAGE"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_CAR_BASE_MANAGE" class="CAR_BASE_MANAGE">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="VEHICLES_NO" column="VEHICLES_NO" dbType="varchar"/>
+			<result property="CARS_NO" column="CARS_NO" dbType="varchar"/>
+			<result property="CARS_COLOR" column="CARS_COLOR"/>
+			<result property="CARS_TYPE" column="CARS_TYPE" dbType="varchar"/>
+			<result property="INTISACTIVE" column="INTISACTIVE"/>
+			<result property="IntIsCheck" column="INT_IS_CHECK" dbType="int"/>
+			<result property="TYPE_OF" column="TYPE_OF" dbType="int"/>
+			<result property="VEHICLE_EMISSIONS_SELF" column="VEHICLE_EMISSIONS_SELF" dbType="varchar"/>
+			<result property="VEHICLE_EMISSIONS_SYSTEM" column="VEHICLE_EMISSIONS_SYSTEM" dbType="varchar"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<select id="CAR_BASE_MANAGE.QueryByAuthorization" resultMap="Select_CAR_BASE_MANAGE" parameterClass="string">
+			SELECT
+			a.ID
+			, a.VEHICLES_NO
+			, a.CARS_NO
+			,a.CARS_COLOR
+			, a.CARS_TYPE
+			，a.INTISACTIVE
+			,a.INT_IS_CHECK
+			,a.TYPE_OF
+			,a.VEHICLE_EMISSIONS_SELF
+			,a.VEHICLE_EMISSIONS_SYSTEM
+			FROM CAR_BASE_MANAGE a
+			where a.CARS_NO=#value#
+			order by a.ID desc
+		</select>
+
+		<select id="CAR_BASE_MANAGE.QueryByCarNo" resultMap="Select_CAR_BASE_MANAGE" parameterClass="string">
+			SELECT
+			a.ID
+			, a.VEHICLES_NO
+			, a.CARS_NO
+			,a.CARS_COLOR
+			, a.CARS_TYPE
+			,a.INTISACTIVE
+			,a.INT_IS_CHECK
+			,a.TYPE_OF
+			,a.VEHICLE_EMISSIONS_SELF
+			,a.VEHICLE_EMISSIONS_SYSTEM
+			FROM CAR_BASE_MANAGE a
+			where a.CARS_NO  like  '%$value$%' and a.INT_IS_CHECK=1 and a.INTISACTIVE=1
+			order by a.ID desc
+		</select>
+    <select id="CAR_BASE_MANAGE.QueryByCarNo_S" resultMap="Select_CAR_BASE_MANAGE" parameterClass="string">
+      SELECT
+      ID
+      ,VEHICLES_NO
+      ,CARS_NO
+      ,CARS_COLOR
+      ,CARS_TYPE
+      ,INTISACTIVE
+      ,INT_IS_CHECK
+      ,TYPE_OF
+      ,VEHICLE_EMISSIONS_SELF
+      ,VEHICLE_EMISSIONS_SYSTEM FROM
+        (SELECT
+        a.ID
+        , a.VEHICLES_NO
+        , a.CARS_NO
+        ,a.CARS_COLOR
+        , a.CARS_TYPE
+        ,a.INTISACTIVE
+        ,a.INT_IS_CHECK
+        ,a.TYPE_OF
+        ,a.VEHICLE_EMISSIONS_SELF
+        ,a.VEHICLE_EMISSIONS_SYSTEM
+        ,COUNT(*) OVER() AS total_cnt
+        FROM CAR_BASE_MANAGE a
+        where a.CARS_NO  like  '%$value$%' and a.INT_IS_CHECK=1 and a.INTISACTIVE=1
+        order by a.ID desc)
+      WHERE total_cnt=1
+    </select>
+
+		<select id="SelectCarByCondition" resultMap="Select_CAR_BASE_MANAGE" parameterClass="CarBaseQueryCondition">
+			SELECT
+			 ID
+			,VEHICLES_NO
+			,CARS_NO
+			,CARS_COLOR
+			,CARS_TYPE
+			,INTISACTIVE
+			,INT_IS_CHECK
+			,TYPE_OF
+			,VEHICLE_EMISSIONS_SELF
+			,VEHICLE_EMISSIONS_SYSTEM
+			FROM  
+			(select * from CAR_BASE_MANAGE
+				 where  1=1
+				<isNotEmpty property="carNo"> and  CARS_NO like '%$carNo$%'</isNotEmpty>				 
+				and INT_IS_CHECK=1 and INTISACTIVE=1
+			)
+			where rownum =1
+		</select>
+    
+    <select id="SelectCarByCondition_S" resultMap="Select_CAR_BASE_MANAGE" parameterClass="CarBaseQueryCondition">
+      SELECT
+      ID
+      ,VEHICLES_NO
+      ,CARS_NO
+      ,CARS_COLOR
+      ,CARS_TYPE
+      ,INTISACTIVE
+      ,INT_IS_CHECK
+      ,TYPE_OF
+      ,VEHICLE_EMISSIONS_SELF
+      ,VEHICLE_EMISSIONS_SYSTEM
+      FROM
+        (SELECT
+        ID
+        ,VEHICLES_NO
+        ,CARS_NO
+        ,CARS_COLOR
+        ,CARS_TYPE
+        ,INTISACTIVE
+        ,INT_IS_CHECK
+        ,TYPE_OF
+        ,VEHICLE_EMISSIONS_SELF
+        ,VEHICLE_EMISSIONS_SYSTEM
+        ,COUNT(*) OVER() AS total_cnt
+        FROM
+        (select * from CAR_BASE_MANAGE
+        where  1=1
+        <isNotEmpty property="carNo"> and  CARS_NO like '%$carNo$%'</isNotEmpty>
+        and INT_IS_CHECK=1 and INTISACTIVE=1
+        )
+        )
+      WHERE total_cnt=1
+    </select>
+
+		 
+	</statements>
+
+
+
+</sqlMap>

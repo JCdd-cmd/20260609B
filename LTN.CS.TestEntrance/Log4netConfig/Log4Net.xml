@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<log4net>
+  <appender name="errorAppender" type="log4net.Appender.RollingFileAppender">
+    <filter type="log4net.Filter.LevelMatchFilter">
+      <levelToMatch value="ERROR" />
+    </filter>
+    <filter type="log4net.Filter.DenyAllFilter" />
+    <File value="Logs\err.log" />
+    <!--每个文件的大小-->
+    <param name="MaxSizeRollBackups" value="10" />
+    <!--每个文件的大小-->
+    <param name="MaximumFileSize" value="1MB"/>
+    <!--<PreserveLogFileNameExtension value="true" />-->
+    <appendToFile value="true" />
+    <rollingStyle value="Composite" />
+    <datePattern value="yyyyMMdd" />
+    <param name="StaticLogFileName" value="true"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="%date [%c] [%thread] %-5level %logger - %message%newline" />
+    </layout>
+  </appender>
+  <appender name="infoAppender" type="log4net.Appender.RollingFileAppender">
+    <filter type="log4net.Filter.LevelMatchFilter">
+      <levelToMatch value="INFO" />
+    </filter>
+    <filter type="log4net.Filter.DenyAllFilter" />
+    <File value="Logs\info.log" />
+    <!--每个文件的大小-->
+    <param name="MaxSizeRollBackups" value="20" />
+    <!--每个文件的大小-->
+    <param name="MaximumFileSize" value="1MB"/>
+    <!--<PreserveLogFileNameExtension value="true" />-->
+    <appendToFile value="true" />
+    <rollingStyle value="Composite" />
+    <datePattern value="yyyyMMdd" />
+    <param name="StaticLogFileName" value="true"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="%date  [%c] [%thread] %-5level %logger - %message%newline" />
+    </layout>
+  </appender>
+
+  <appender name="debugAppender" type="log4net.Appender.RollingFileAppender">
+    <filter type="log4net.Filter.LevelMatchFilter">
+      <levelToMatch value="DEBUG" />
+    </filter>
+    <filter type="log4net.Filter.DenyAllFilter" />
+    <File value="Logs\debug.log" />
+    <!--每个文件的大小-->
+    <param name="MaxSizeRollBackups" value="200" />
+    <!--每个文件的大小-->
+    <param name="MaximumFileSize" value="1MB"/>
+    <!--<PreserveLogFileNameExtension value="true" />-->
+    <appendToFile value="true" />
+    <rollingStyle value="Composite" />
+    <datePattern value="yyyyMMdd" />
+    <param name="StaticLogFileName" value="true"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="%date [%c] [%thread] %-5level %logger - %message%newline" />
+    </layout>
+  </appender>
+
+  <appender name="perfAppender" type="log4net.Appender.RollingFileAppender">
+    <filter type="log4net.Filter.LevelMatchFilter">
+      <levelToMatch value="INFO" />
+    </filter>
+    <filter type="log4net.Filter.DenyAllFilter" />
+    <File value="Logs\perf.log" />
+    <!--每个文件的大小-->
+    <param name="MaxSizeRollBackups" value="10" />
+    <!--每个文件的大小-->
+    <param name="MaximumFileSize" value="1MB"/>
+    <!--<PreserveLogFileNameExtension value="true" />-->
+    <appendToFile value="true" />
+    <rollingStyle value="Composite" />
+    <datePattern value="yyyyMMdd" />
+    <param name="StaticLogFileName" value="true"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="%date  [%c] [%thread] %-5level %logger - %message%newline" />
+    </layout>
+  </appender>
+  <root>
+    <level value="ALL" />
+    <appender-ref ref="errorAppender" />
+    <appender-ref ref="infoAppender" />
+    <appender-ref ref="debugAppender" />
+  </root>
+  <logger name="Performance" additivity="false">
+    <level value="ALL" />
+    <appender-ref ref="perfAppender" />
+  </logger>
+</log4net>

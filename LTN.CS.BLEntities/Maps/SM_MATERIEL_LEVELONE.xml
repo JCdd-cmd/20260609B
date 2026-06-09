@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="SM_MATERIEL_LEVELONE" xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_SM_MATERIEL_LEVELONE" class="SM_MATERIEL_LEVELONE">
+			<result property="I_IntId" column="I_IntId" dbType="Int"/>
+			<result property="I_MainId" column="I_MainId" dbType="int"/>
+			<result property="C_MaterielCode" column="C_MaterielCode" dbType="VarChar"/>
+			<result property="C_MaterielName" column="C_MaterielName"/>
+			<result property="I_CreateUser" column="I_CreateUser"/>
+			<result property="D_CreateTime" column="D_CreateTime"/>
+			<result property="I_UpDateUser" column="I_UpDateUser"/>
+			<result property="D_UpDateTime" column="D_UpDateTime"/>
+		</resultMap>
+	</resultMaps>
+	
+
+	<statements>
+
+		
+
+		<select id="SM_MATERIEL_LEVELONE.QueryById" resultMap="Select_SM_MATERIEL_LEVELONE" parameterClass="string">
+			SELECT
+			a.I_IntId
+			, a.I_MainId
+			, a.C_MaterielCode
+			, a.C_MaterielName
+			, a.I_CreateUser
+			, a.D_CreateTime
+			, a.I_UpDateUser
+			, a.D_UpDateTime
+			FROM SM_MATERIEL_LEVELONE a
+			where a.I_IntId = #value#
+		</select>
+
+
+
+		
+	</statements>
+
+
+
+</sqlMap>

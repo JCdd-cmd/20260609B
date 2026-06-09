@@ -1,0 +1,5 @@
+2025-09-30 11:11:54,480 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - ORA-01747: user.table.column, table.column 或列说明无效
+2025-09-30 11:13:35,245 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - ORA-01747: user.table.column, table.column 或列说明无效
+2025-09-30 11:14:43,097 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - ORA-01747: user.table.column, table.column 或列说明无效
+2025-09-30 14:55:34,945 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - ORA-01747: user.table.column, table.column 或列说明无效
+2025-09-30 16:37:38,337 [LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl] [1] ERROR LTN.CS.BLService.DO.Implement.DOOR_CARS_RECORD_FINISHED_ServiceImpl - ORA-01747: user.table.column, table.column 或列说明无效

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="CAR_AUTHORIZATION_DETAIL"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_CAR_AUTHORIZATION_DETAIL" class="CAR_AUTHORIZATION_DETAIL">
+			<result property="ID" column="ID" dbType="Int"/>
+			<result property="AUTHORIZATIONID" column="AUTHORIZATIONID" dbType="int"/>
+			<result property="CARNO" column="CARNO" dbType="varchar"/>
+			<result property="PASTID" column="PASTID"/>
+			<result property="PASTNO" column="PASTNO" dbType="varchar"/>
+			<result property="AUTHORIZATIONSTATUS" column="AUTHORIZATIONSTATUS" dbType="int"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<select id="CAR_AUTHORIZATION_DETAIL.QueryAuthorizationByContition" resultMap="Select_CAR_AUTHORIZATION_DETAIL" parameterClass="AuthContition">
+			SELECT
+			a.ID
+			,a.AUTHORIZATIONID
+			, a.CARNO
+			,a.PASTID
+			, a.PASTNO
+			, a.AUTHORIZATIONSTATUS
+			FROM CAR_AUTHORIZATION_DETAIL a
+			left join CAR_AUTHORIZATION_MAIN b
+			on a.AUTHORIZATIONID=b.ID
+			where 1=1
+			<isNotEmpty  property="PastId"> and a.PASTID like '%$PastId$%' </isNotEmpty>
+			<isNotEmpty property="CarNo"> and  a.CARNO like '%$CarNo$%' </isNotEmpty>
+			<isNotEmpty property="MainId"> and  a.AUTHORIZATIONID like '%$MainId$%'  </isNotEmpty>
+		</select>
+	</statements>
+
+
+
+</sqlMap>

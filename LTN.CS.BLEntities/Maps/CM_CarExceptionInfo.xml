@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sqlMap namespace="CM_CarExceptionInfo"
+xmlns="http://ibatis.apache.org/mapping"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+	<resultMaps>
+		<resultMap  id="Select_CM_CarExceptionInfo" class="CM_CarExceptionInfo">
+			<result property="IntId" column="I_IntId" dbType="Int"/>
+			<result property="CarNo" column="C_CarNo" dbType="varchar"/>
+			<result property="Channel" column="C_Channel" dbType="varchar"/>
+			<result property="Reason" column="C_Reason"/>
+			<result property="CreateDate" column="D_CreateDate"/>
+		</resultMap>
+	</resultMaps>
+
+	<statements>
+		<insert id="CM_CarExceptionInfo.Insert"  parameterClass="CM_CarExceptionInfo">
+			<selectKey property="IntId" type="pre" resultClass="int">
+				select  CM_CAREXCEPTION_ID.NEXTVAL as IntId from dual
+			</selectKey>
+			INSERT INTO CM_CAREXCEPTIONINFO
+			(I_IntId
+			,C_CarNo
+			,C_Channel
+			,C_Reason
+			,D_CreateDate)
+			VALUES
+			(#IntId#,
+			#CarNo#,
+			#Channel#,
+			#Reason#,
+			SYSDATE
+			)
+		</insert>
+
+	</statements>
+
+
+
+</sqlMap>

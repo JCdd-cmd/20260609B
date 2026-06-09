@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{008BCAF8-E3D9-46BE-ADFC-CA21737DE46B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LTN.CS.BLService</RootNamespace>
+    <AssemblyName>LTN.CS.BLService</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Logging, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.3.4.1\lib\net40\Common.Logging.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Common.Logging.Core, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Common.Logging.Core.3.4.1\lib\net40\Common.Logging.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CM\Implement\CM_BASIC_BUSINESS_ServiceImpl.cs" />
+    <Compile Include="CM\Implement\CM_WZCarsInfo_ServiceImpl.cs" />
+    <Compile Include="CM\Implement\CM_CarExceptionInfo_ServiceImpl.cs" />
+    <Compile Include="CM\Interface\ICM_BASIC_BUSINESS_Service.cs" />
+    <Compile Include="CM\Interface\ICM_WZCarsInfo_Service.cs" />
+    <Compile Include="CM\Interface\ICM_CarExceptionInfo_Service.cs" />
+    <Compile Include="Demo\Implement\TS_EmployeeServiceImpl.cs" />
+    <Compile Include="Demo\Interface\ITS_EmployeeService.cs" />
+    <Compile Include="DO\Implement\CAR_AUTHORIZATION_DETAIL_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\NEWIM_ErpMaterielInfoHis_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\SM_MATERIEL_LEVELONE_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\SM_MATERIEL_LEVELTWO_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\CAR_AUTHORIZATION_MAIN_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\CAR_BASE_MANAGE_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\BLACK_LIST_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\CAR_DISPATCH_ORIGINAL_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_BASE_MANAGE_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_AREA_MSG_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\Door_CarEmsionInfoServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARRESULT_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_RECORD_UNFINISHED_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_RECORD_FINISHED_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_OUTRECORD_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_CARS_INRECORD_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_DISCERN_DEVICE_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_SHOWINFO_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DOOR_OpenInfo_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\DRIVER_MSG_POOL_ServiceImpl.cs" />
+    <Compile Include="DO\Implement\PM_Bill_Cars_ServiceImpl.cs" />
+    <Compile Include="DO\Interface\ICAR_AUTHORIZATION_DETAIL_Service.cs" />
+    <Compile Include="DO\Interface\INEWIM_ErpMaterielInfoHis_Service.cs" />
+    <Compile Include="DO\Interface\ISM_MATERIEL_LEVELONE_Service.cs" />
+    <Compile Include="DO\Interface\ISM_MATERIEL_LEVELTWO_Service.cs" />
+    <Compile Include="DO\Interface\ICAR_AUTHORIZATION_MAIN_Service.cs" />
+    <Compile Include="DO\Interface\ICAR_BASE_MANAGE_Service.cs" />
+    <Compile Include="DO\Interface\IBLACK_LIST_Service.cs" />
+    <Compile Include="DO\Interface\ICAR_DISPATCH_ORIGINAL_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_BASE_MANAGE_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_AREA_MSG_Service.cs" />
+    <Compile Include="DO\Interface\IDoor_CarEmsionInfoService.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARRESULT_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_RECORD_UNFINISHED_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_RECORD_FINISHED_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_OUTRECORD_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_CARS_INRECORD_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_DISCERN_DEVICE_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_SHOWINFO_Service.cs" />
+    <Compile Include="DO\Interface\IDOOR_OpenInfo_Service.cs" />
+    <Compile Include="DO\Interface\IDRIVER_MSG_POOL_Service.cs" />
+    <Compile Include="DO\Interface\IPM_Bill_Cars_Service.cs" />
+    <Compile Include="PM\Implement\PM_Pond_Bill_Cars_ServiceImpl.cs" />
+    <Compile Include="PM\Interface\IPM_Pond_Bill_Cars_Service.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SM\Implement\SM_MaterielInfo_ServiceImpl.cs" />
+    <Compile Include="SM\Interface\ISM_MaterielInfo_Service.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LTN.CS.BLDao\LTN.CS.BLDao.csproj">
+      <Project>{0733d205-8273-41f5-98a4-5437b7a23061}</Project>
+      <Name>LTN.CS.BLDao</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.BLEntities\LTN.CS.BLEntities.csproj">
+      <Project>{3cb6b2b4-9ce7-4c94-bc6f-50d214288f83}</Project>
+      <Name>LTN.CS.BLEntities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LTN.CS.Core\LTN.CS.Core.csproj">
+      <Project>{4c4a1b3d-a2fc-470e-aa4a-31c4f349c7f5}</Project>
+      <Name>LTN.CS.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
